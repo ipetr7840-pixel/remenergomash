@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ООО «Ремэнергомаш» — Механическая металлообработка и производство промышленного оборудования (г. Барнаул)</title>
+  <meta name="description" content="Машиностроительное предприятие ООО «Ремэнергомаш», г. Барнаул. Механическая обработка металлов по чертежам заказчика, установки индукционного нагрева ТВЧ и промышленные комплексы ультразвуковой очистки.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       ДВУХЪЯРУСНАЯ ИНЖЕНЕРНАЯ ШАПКА (.top-bar 36px + .main-header 72px)
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="top-bar">
+      <div class="container top-bar__inner">
+        <div class="top-bar__left">
+          <span class="top-bar__item mono">ИНН 2224164175</span>
+          <span class="top-bar__divider"></span>
+          <span class="top-bar__item mono">ОГРН 1132224007574</span>
+          <span class="top-bar__divider"></span>
+          <span class="top-bar__item mono">ОКВЭД 28.29</span>
+        </div>
+        <div class="top-bar__right">
+          <span class="top-bar__item">Офис и ПТО: г. Барнаул, ул. П. С. Кулагина, 28, оф. 555</span>
+          <span class="top-bar__divider"></span>
+          <span class="top-bar__item">Цех: ул. П. С. Кулагина, 28/7А</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-header">
+      <div class="container main-header__inner">
+        <a href="#home" class="brand-mark" data-route="home" aria-label="ООО Ремэнергомаш — На главную">
+          <span class="brand-mark__name">Ремэнергомаш</span>
+          <span class="brand-mark__sub">Машиностроительное предприятие • Барнаул</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Основная навигация">
+          <ul class="nav-list" id="main-nav-list">
+            <li><a href="#home" class="nav-link is-active" data-route="home">Предприятие</a></li>
+            <li><a href="#machining" class="nav-link" data-route="machining">Металлообработка</a></li>
+            <li><a href="#equipment" class="nav-link" data-route="equipment">Оборудование ТВЧ и УЗ</a></li>
+            <li><a href="#production" class="nav-link" data-route="production">Производство и ОТК</a></li>
+            <li><a href="#contacts" class="nav-link" data-route="contacts">Контакты и ПТО</a></li>
+          </ul>
+          <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+        </nav>
+
+        <div class="header-contacts">
+          <a href="tel:+73852529020" class="header-phone">+7 (3852) 52-90-20</a>
+          <button type="button" class="btn btn--primary btn--sm" data-route="contacts">
+            <span>Передать чертёж в ПТО</span>
+            <span class="arrow">→</span>
+          </button>
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Мобильная выдвижная панель -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link is-active" data-route="home"><span>Предприятие</span><span class="mono">01</span></a></li>
+        <li><a href="#machining" class="mobile-nav-link" data-route="machining"><span>Металлообработка</span><span class="mono">02</span></a></li>
+        <li><a href="#equipment" class="mobile-nav-link" data-route="equipment"><span>Оборудование ТВЧ и УЗ</span><span class="mono">03</span></a></li>
+        <li><a href="#production" class="mobile-nav-link" data-route="production"><span>Производство и ОТК</span><span class="mono">04</span></a></li>
+        <li><a href="#contacts" class="mobile-nav-link" data-route="contacts"><span>Контакты и ПТО</span><span class="mono">05</span></a></li>
+      </ul>
+      <div class="mobile-drawer__meta">
+        <div class="mono">ИНН 2224164175 • КПП 222401001</div>
+        <div>Офис и ПТО: г. Барнаул, ул. П. С. Кулагина, зд. 28, оф. 555</div>
+        <div>Цех: г. Барнаул, ул. П. С. Кулагина, 28/7А</div>
+        <a href="tel:+73852529020" class="mono" style="font-weight: 600; color: var(--accent-blue);">+7 (3852) 52-90-20</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       ОСНОВНАЯ РАБОЧАЯ СЦЕНА (5 НЕЗАВИСИМЫХ СТРАНИЦ .page-view)
+       ======================================================================== -->
+  <main class="main-stage" id="main-stage">
+
+    <!-- ======================================================================
+         СТРАНИЦА 1: ГЛАВНАЯ (#view-home)
+         Сетка: Асимметричный разворот 5/7 без коробки + Редакционные полосы
+         ====================================================================== -->
+    <section id="view-home" class="page-view is-active is-visible" aria-labelledby="home-title">
+      <div class="hero-editorial">
+        <div class="container">
+          <div class="hero-grid">
+            <!-- 5 колонок: лаконичный инженерный блок без дублирования адресов -->
+            <div class="hero-col-text reveal-item">
+              <div class="hero-col-text__top">
+                <div class="hero-meta-line mono" style="font-size: 0.78rem; color: var(--text-muted);">
+                  <span>ООО «Ремэнергомаш»</span>
+                  <span>•</span>
+                  <span>Основано 30.12.2013</span>
+                  <span>•</span>
+                  <span>Барнаул</span>
+                </div>
+                <h1 id="home-title" class="h1-display">Механическая обработка металлов и выпуск промышленного оборудования</h1>
+                <p class="lead-text">
+                  Полный цикл механообработки деталей и узлов по чертежам ЕСКД в Барнауле. Разработка и выпуск промышленных установок ТВЧ, электротермии и ультразвуковой очистки.
+                </p>
+                <div class="hero-actions">
+                  <button type="button" class="btn btn--primary" data-route="machining">
+                    <span>Технологические переделы</span>
+                    <span class="arrow">→</span>
+                  </button>
+                  <button type="button" class="btn btn--outline" data-route="equipment">
+                    <span>Каталог установок ТВЧ и УЗ</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 7 колонок: бесшовный 3D-стенд на чистом фоне с чертёжной линейкой -->
+            <div class="hero-col-stage reveal-item">
+              <div class="viewport-3d-stand" aria-label="Интерактивный 3D-стенд промышленного узла">
+                <div class="viewport-hud-top">
+                  <div class="hud-telemetry">
+                    <span>СБОРОЧНЫЙ УЗЕЛ: ШЛИЦЕВОЙ ВАЛ-ШЕСТЕРНЯ С ИНДУКТОРОМ ТВЧ</span>
+                  </div>
+                  <div class="hud-telemetry">
+                    <span id="hud-mode-label">РЕЖИМ: ТВЕРДОТЕЛЬНЫЙ</span>
+                  </div>
+                </div>
+
+                <div class="viewport-canvas-wrap" id="three-canvas-container"></div>
+
+                <div class="viewport-hud-bottom">
+                  <div class="viewport-controls" role="group" aria-label="Управление режимами 3D-стенда">
+                    <button type="button" class="hud-btn is-active" data-3d-mode="solid">Твердотельный режим</button>
+                    <button type="button" class="hud-btn" data-3d-mode="wireframe">Каркасный режим</button>
+                    <button type="button" class="hud-btn" data-3d-mode="explode">Взрыв-схема</button>
+                    <button type="button" class="hud-btn" data-3d-mode="reset">Исходное положение</button>
+                  </div>
+                  <div class="hud-telemetry">
+                    <span>ВРАЩЕНИЕ: ЛКМ / КАСАНИЕ</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Документальная лента фактических сведений о предприятии -->
+      <div class="metrics-ribbon">
+        <div class="container">
+          <div class="metrics-grid">
+            <div class="metric-cell reveal-item">
+              <span class="metric-cell__value">30.12.2013</span>
+              <span class="metric-cell__label">Дата государственной регистрации</span>
+              <span class="metric-cell__note">ОГРН 1132224007574</span>
+            </div>
+            <div class="metric-cell reveal-item">
+              <span class="metric-cell__value">28.29</span>
+              <span class="metric-cell__label">Код основного вида деятельности</span>
+              <span class="metric-cell__note">Машины и оборудование спецназначения</span>
+            </div>
+            <div class="metric-cell reveal-item">
+              <span class="metric-cell__value">ЕСКД / ГОСТ</span>
+              <span class="metric-cell__label">Работа по чертежам и техническим заданиям</span>
+              <span class="metric-cell__note">Приёмка отделом технического контроля</span>
+            </div>
+            <div class="metric-cell reveal-item">
+              <span class="metric-cell__value">2 площадки</span>
+              <span class="metric-cell__label">Инженерный офис ПТО и цех механообработки</span>
+              <span class="metric-cell__note">Промзона ул. П. С. Кулагина, г. Барнаул</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Широкие горизонтальные редакционные развороты направлений -->
+      <div class="section-pad bg-surface">
+        <div class="container">
+          <div class="editorial-section-head reveal-item">
+            <div>
+              <div class="mono" style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 8px;">СТРУКТУРА ПРОИЗВОДСТВЕННОЙ ДЕЯТЕЛЬНОСТИ</div>
+              <h2 class="h2-section">Два базовых дивизиона ООО «Ремэнергомаш»</h2>
+            </div>
+            <p style="max-width: 480px; font-size: 0.92rem;">
+              Сочетание собственной механообрабатывающей базы и электротехнического участка позволяет изготавливать как отдельные партии деталей по кооперации, так и законченные технологические комплексы.
+            </p>
+          </div>
+
+          <div class="editorial-rows">
+            <!-- Разворот 01: Металлообработка -->
+            <div class="editorial-row reveal-item" data-route="machining" role="button" tabindex="0">
+              <div class="editorial-row__num">01</div>
+              <div>
+                <h3 class="editorial-row__title">Механическая и термическая обработка металлов</h3>
+              </div>
+              <div class="editorial-row__desc">
+                Изготовление деталей вращения, корпусных узлов, зубчатых передач, шлицевых валов и нестандартного крепежа по чертежам или образцам заказчика с поверхностной закалкой ТВЧ и финишной шлифовкой.
+              </div>
+              <div class="editorial-row__specs">
+                <span class="tech-tag">Токарно-фрезерная ЧПУ</span>
+                <span class="tech-tag">Зубонарезка</span>
+                <span class="tech-tag">Закалка ТВЧ</span>
+                <span class="tech-tag">Круглая и плоская шлифовка</span>
+              </div>
+              <div class="editorial-row__action">
+                <span class="arrow-icon">→</span>
+              </div>
+            </div>
+
+            <!-- Разворот 02: Оборудование ТВЧ и УЗ -->
+            <div class="editorial-row reveal-item" data-route="equipment" role="button" tabindex="0">
+              <div class="editorial-row__num">02</div>
+              <div>
+                <h3 class="editorial-row__title">Выпуск установок ТВЧ, электротермических и ультразвуковых комплексов</h3>
+              </div>
+              <div class="editorial-row__desc">
+                Разработка и сборка транзисторных генераторов индукционного нагрева ТВЧ, специализированного электротермического оборудования, промышленных ультразвуковых ванн и кавитационных линий очистки деталей.
+              </div>
+              <div class="editorial-row__specs">
+                <span class="tech-tag">Нагрев ТВЧ 10–66 кГц</span>
+                <span class="tech-tag">Электротермия</span>
+                <span class="tech-tag">УЗ-ванны 22–44 кГц</span>
+                <span class="tech-tag">УЗ-генераторы</span>
+              </div>
+              <div class="editorial-row__action">
+                <span class="arrow-icon">→</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Дополнительный двухколоночный инженерный разворот о порядке работы с заказчиками -->
+          <div style="display: grid; grid-template-columns: repeat(12, 1fr); gap: 32px; margin-top: 48px;" class="reveal-item">
+            <div style="grid-column: span 5; background-color: var(--bg-canvas); border: 1px solid var(--border-line); padding: 28px;">
+              <div class="mono" style="font-size: 0.75rem; color: var(--accent-blue); margin-bottom: 10px;">ОРГАНИЗАЦИЯ ПРОИЗВОДСТВА</div>
+              <h3 class="h3-block" style="margin-bottom: 12px;">Прямое взаимодействие с производственно-техническим отделом</h3>
+              <p style="font-size: 0.9rem; margin-bottom: 20px;">
+                Все запросы рассматриваются инженерами ПТО по адресу г. Барнаул, ул. П. С. Кулагина, зд. 28, оф. 555. Технологи проверяют конструкторскую документацию на технологичность, согласовывают марки сталей, допуски посадок и карту термообработки до запуска проката в цех на ул. Кулагина, 28/7А.
+              </p>
+              <a href="#production" class="link-arrow" data-route="production">
+                <span>Регламент приёмки и контроля ОТК</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+
+            <div style="grid-column: span 7; background-color: var(--bg-surface); border: 1px solid var(--border-line); padding: 28px;">
+              <div class="mono" style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 10px;">ОБРАБАТЫВАЕМЫЕ КОНСТРУКЦИОННЫЕ И СПЕЦИАЛЬНЫЕ МАТЕРИАЛЫ</div>
+              <table class="spec-table">
+                <thead>
+                  <tr>
+                    <th>Группа материалов</th>
+                    <th>Применяемые марки по ГОСТ</th>
+                    <th>Назначение узлов</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Углеродистые и легированные стали</td>
+                    <td>Ст20, Ст45, 40Х, 40ХН2МА, 09Г2С, 30ХГСА</td>
+                    <td style="font-family: var(--font-sans); font-weight: 400;">Валы, шестерни, оси, муфты, корпуса</td>
+                  </tr>
+                  <tr>
+                    <td>Инструментальные и штамповые стали</td>
+                    <td>У8А, Х12МФ, 9ХС, 5ХНМ, 65Г</td>
+                    <td style="font-family: var(--font-sans); font-weight: 400;">Ножи, пуансоны, матрицы, втулки износа</td>
+                  </tr>
+                  <tr>
+                    <td>Коррозионностойкие и жаропрочные сплавы</td>
+                    <td>12Х18Н10Т, 14Х17Н2, 20Х13, 40Х13</td>
+                    <td style="font-family: var(--font-sans); font-weight: 400;">Емкости УЗ-ванн, штоки, пищевые и хим. узлы</td>
+                  </tr>
+                  <tr>
+                    <td>Цветные металлы и чугунное литьё</td>
+                    <td>БрАЖ9-4, БрОЦС5-5-5, Л63, М1, СЧ20</td>
+                    <td style="font-family: var(--font-sans); font-weight: 400;">Индукторы ТВЧ, вкладыши скольжения, венцы</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         СТРАНИЦА 2: МЕТАЛЛООБРАБОТКА (#view-machining)
+         Сетка: Смещённая сетка 4 колонки липкий блок / 8 колонок реестр
+         ====================================================================== -->
+    <section id="view-machining" class="page-view" aria-labelledby="machining-title">
+      <div class="page-hero-strip">
+        <div class="container page-hero-strip__grid">
+          <div>
+            <div class="mono" style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 8px;">ДИВИЗИОН 01 • ЦЕХ УЛ. П. С. КУЛАГИНА, 28/7А</div>
+            <h1 id="machining-title" class="h1-display">Механическая и термическая обработка металлов по чертежам</h1>
+          </div>
+          <div>
+            <p class="lead-text">
+              Выполнение технологических переделов по документации заказчика (ЕСКД) или по предоставленным образцам изделий с разработкой рабочих чертежей в ПТО.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-pad">
+        <div class="container">
+          <div class="offset-registry-grid">
+            <!-- 4 колонки: липкий паспорт технологического маршрута -->
+            <aside class="offset-col-sticky">
+              <div class="mono" style="font-size: 0.75rem; color: var(--accent-blue); font-weight: 600;">РЕГЛАМЕНТ МЕХАНООБРАБОТКИ</div>
+              <h2 class="h3-block">Комплексный маршрут внутри одного цеха</h2>
+              <p style="font-size: 0.875rem;">
+                Деталь проходит заготовительный, токарно-фрезерный, зуборезный, термический и шлифовальный участки без межзаводской логистики, что исключает потерю баз при переустановке.
+              </p>
+
+              <div style="border-top: 1px solid var(--border-line); padding-top: 16px; display: flex; flex-direction: column; gap: 12px;">
+                <div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted);">Форматы принимаемой КД</div>
+                  <div class="mono" style="font-size: 0.85rem; font-weight: 500;">.PDF, .STEP, .DXF, .DWG, .CDW</div>
+                </div>
+                <div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted);">Серийность заказов</div>
+                  <div class="mono" style="font-size: 0.85rem; font-weight: 500;">От единичных узлов до серийных партий</div>
+                </div>
+                <div>
+                  <div style="font-size: 0.75rem; color: var(--text-muted);">Телефон инженерного отдела ПТО</div>
+                  <a href="tel:+73852529020" class="mono" style="font-size: 0.9rem; font-weight: 600; color: var(--accent-blue);">+7 (3852) 52-90-20</a>
+                </div>
+              </div>
+
+              <button type="button" class="btn btn--primary" style="width: 100%;" data-scroll-to="machining-route-form">
+                <span>Сформировать маршрут</span>
+                <span class="arrow">→</span>
+              </button>
+            </aside>
+
+            <!-- 8 колонок: технический реестр переделов с аккордеонами и эскизами SVG -->
+            <div class="offset-col-registry">
+              <div class="registry-block">
+                <div class="registry-block__header">
+                  <span class="h4-title">Технологический классификатор операций цеха</span>
+                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">5 ОСНОВНЫХ ПЕРЕДЕЛОВ</span>
+                </div>
+
+                <!-- Передел 01: Токарно-фрезерная ЧПУ -->
+                <div class="accordion-item is-open">
+                  <button type="button" class="accordion-trigger" aria-expanded="true">
+                    <span class="mono" style="color: var(--accent-blue); font-weight: 600;">01.1</span>
+                    <span class="h4-title">Токарно-фрезерная обработка с ЧПУ и универсальная группа</span>
+                    <span class="tech-tag">IT6–IT8 / Ra 0.8–3.2</span>
+                    <span class="accordion-icon">+</span>
+                  </button>
+                  <div class="accordion-collapse">
+                    <div class="accordion-body">
+                      <div class="accordion-body__inner">
+                        <p style="margin-bottom: 18px; font-size: 0.9rem;">
+                          Черновая и чистовая обработка тел вращения, нарезание метрических, трапецеидальных и упорных резьб, расточка ступенчатых отверстий, контурное фрезерование плоскостей, пазов и карманов по управляющим программам.
+                        </p>
+                        <div style="background-color: var(--bg-subtle); border: 1px solid var(--border-line); padding: 16px; margin-bottom: 18px;">
+                          <svg viewBox="0 0 680 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Эскиз ступенчатого фланцевого вала">
+                            <line x1="20" y1="75" x2="660" y2="75" stroke="#7A8491" stroke-width="1" stroke-dasharray="10 4 2 4"/>
+                            <rect x="70" y="45" width="110" height="60" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                            <rect x="180" y="25" width="46" height="100" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                            <rect x="226" y="38" width="210" height="74" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                            <rect x="436" y="50" width="140" height="50" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                            <rect x="465" y="65" width="85" height="20" rx="10" fill="#E8ECEF" stroke="#164E87" stroke-width="1.2"/>
+                            <line x1="70" y1="15" x2="70" y2="42" stroke="#164E87" stroke-width="1"/>
+                            <line x1="576" y1="15" x2="576" y2="47" stroke="#164E87" stroke-width="1"/>
+                            <line x1="70" y1="20" x2="576" y2="20" stroke="#164E87" stroke-width="1"/>
+                            <text x="295" y="15" fill="#164E87" font-family="JetBrains Mono, monospace" font-size="11">L ±0.05 (IT7)</text>
+                            <text x="275" y="79" fill="#121519" font-family="JetBrains Mono, monospace" font-size="11">Ø D h6 • Ra 1.6</text>
+                          </svg>
+                        </div>
+                        <table class="spec-table">
+                          <thead>
+                            <tr>
+                              <th>Вид обработки</th>
+                              <th>Конструктивные элементы</th>
+                              <th>Квалитет / Шероховатость</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Токарная обработка</td>
+                              <td>Втулки, фланцы, шкивы, штуцеры, переходники, кольца</td>
+                              <td>IT7–IT8 / Ra 1.6</td>
+                            </tr>
+                            <tr>
+                              <td>Фрезерная обработка</td>
+                              <td>Плиты, кронштейны, корпусные крышки, шпоночные пазы</td>
+                              <td>IT7–IT9 / Ra 1.6–3.2</td>
+                            </tr>
+                            <tr>
+                              <td>Координатно-расточные операции</td>
+                              <td>Посадочные гнёзда под подшипники качения и скольжения</td>
+                              <td>IT6–IT7 / Ra 0.8–1.6</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Передел 02: Зуборезные и шлицевые работы -->
+                <div class="accordion-item">
+                  <button type="button" class="accordion-trigger" aria-expanded="false">
+                    <span class="mono" style="color: var(--accent-blue); font-weight: 600;">01.2</span>
+                    <span class="h4-title">Зуборезные и шлицевые работы</span>
+                    <span class="tech-tag">ГОСТ 1643 / ГОСТ 1139</span>
+                    <span class="accordion-icon">+</span>
+                  </button>
+                  <div class="accordion-collapse">
+                    <div class="accordion-body">
+                      <div class="accordion-body__inner">
+                        <p style="margin-bottom: 18px; font-size: 0.9rem;">
+                          Нарезание цилиндрических прямозубых и косозубых зубчатых колёс, вал-шестерён, звёздочек цепных передач, зубчатых реек, а также прямобочных и эвольвентных шлицевых профилей методом обката и долбления.
+                        </p>
+                        <div style="background-color: var(--bg-subtle); border: 1px solid var(--border-line); padding: 16px; margin-bottom: 18px;">
+                          <svg viewBox="0 0 680 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Эскиз зубчатого венца и шлицевого профиля">
+                            <circle cx="150" cy="75" r="54" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                            <circle cx="150" cy="75" r="44" stroke="#164E87" stroke-width="1" stroke-dasharray="4 3"/>
+                            <circle cx="150" cy="75" r="22" fill="#E8ECEF" stroke="#121519" stroke-width="1.5"/>
+                            <line x1="80" y1="75" x2="220" y2="75" stroke="#7A8491" stroke-width="1" stroke-dasharray="6 3"/>
+                            <line x1="150" y1="10" x2="150" y2="140" stroke="#7A8491" stroke-width="1" stroke-dasharray="6 3"/>
+                            <rect x="290" y="32" width="60" height="86" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                            <line x1="290" y1="44" x2="350" y2="44" stroke="#164E87" stroke-width="1"/>
+                            <line x1="290" y1="106" x2="350" y2="106" stroke="#164E87" stroke-width="1"/>
+                            <rect x="350" y="52" width="190" height="46" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                            <line x1="420" y1="59" x2="530" y2="59" stroke="#164E87" stroke-width="1.2"/>
+                            <line x1="420" y1="68" x2="530" y2="68" stroke="#164E87" stroke-width="1.2"/>
+                            <line x1="420" y1="82" x2="530" y2="82" stroke="#164E87" stroke-width="1.2"/>
+                            <line x1="420" y1="91" x2="530" y2="91" stroke="#164E87" stroke-width="1.2"/>
+                            <text x="555" y="70" fill="#121519" font-family="JetBrains Mono, monospace" font-size="11">m = 1.5...8 мм</text>
+                            <text x="555" y="90" fill="#164E87" font-family="JetBrains Mono, monospace" font-size="11">ГОСТ 1139 / 6033</text>
+                          </svg>
+                        </div>
+                        <table class="spec-table">
+                          <thead>
+                            <tr>
+                              <th>Тип зацепления / соединения</th>
+                              <th>Нормативный стандарт</th>
+                              <th>Применение</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Цилиндрические зубчатые колёса и вал-шестерни</td>
+                              <td>ГОСТ 1643-81</td>
+                              <td>Редукторы, приводы спецтехники и станков</td>
+                            </tr>
+                            <tr>
+                              <td>Шлицевые валы и втулки (прямобочные и эвольвентные)</td>
+                              <td>ГОСТ 1139-80 / ГОСТ 6033-80</td>
+                              <td>Карданные передачи, полуоси, муфты</td>
+                            </tr>
+                            <tr>
+                              <td>Звёздочки приводных роликовых цепей</td>
+                              <td>ГОСТ 591-69</td>
+                              <td>Конвейерные и транспортёрные приводы</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Передел 03: Валы и корпусные узлы -->
+                <div class="accordion-item">
+                  <button type="button" class="accordion-trigger" aria-expanded="false">
+                    <span class="mono" style="color: var(--accent-blue); font-weight: 600;">01.3</span>
+                    <span class="h4-title">Изготовление валов, осей и корпусных сборочных узлов</span>
+                    <span class="tech-tag">ГОСТ 2.109</span>
+                    <span class="accordion-icon">+</span>
+                  </button>
+                  <div class="accordion-collapse">
+                    <div class="accordion-body">
+                      <div class="accordion-body__inner">
+                        <p style="margin-bottom: 18px; font-size: 0.9rem;">
+                          Производство приводных, эксцентриковых и полых валов, опорных роликов, букс, подшипниковых щитов и сварно-механических станин со снятием внутренних сварочных напряжений и чистовой обработкой посадочных плоскостей.
+                        </p>
+                        <div style="background-color: var(--bg-subtle); border: 1px solid var(--border-line); padding: 16px; margin-bottom: 18px;">
+                          <svg viewBox="0 0 680 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Эскиз корпусного подшипникового узла">
+                            <rect x="110" y="98" width="240" height="24" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                            <path d="M150 98 L168 30 L292 30 L310 98 Z" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                            <circle cx="230" cy="66" r="24" fill="#E8ECEF" stroke="#164E87" stroke-width="1.5"/>
+                            <line x1="90" y1="66" x2="370" y2="66" stroke="#7A8491" stroke-width="1" stroke-dasharray="8 3"/>
+                            <line x1="230" y1="15" x2="230" y2="132" stroke="#7A8491" stroke-width="1" stroke-dasharray="8 3"/>
+                            <text x="400" y="58" fill="#121519" font-family="JetBrains Mono, monospace" font-size="11">ДОПУСК СООСНОСТИ ОСЕЙ: 0.015 мм</text>
+                            <text x="400" y="82" fill="#164E87" font-family="JetBrains Mono, monospace" font-size="11">ПОСАДКА ПОДШИПНИКА: H7 / k6</text>
+                          </svg>
+                        </div>
+                        <table class="spec-table">
+                          <thead>
+                            <tr>
+                              <th>Номенклатурная группа</th>
+                              <th>Контролируемые параметры</th>
+                              <th>Базовая сталь</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Ступенчатые и шлицевые валы</td>
+                              <td>Радиальное биение шеек в центрах, цилиндричность</td>
+                              <td>Ст45, 40Х, 40ХН2МА</td>
+                            </tr>
+                            <tr>
+                              <td>Корпуса подшипников, буксы, кронштейны</td>
+                              <td>Соосность расточек, параллельность опорных подошв</td>
+                              <td>Ст20, 09Г2С, СЧ20</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Передел 04: Термообработка и закалка ТВЧ -->
+                <div class="accordion-item">
+                  <button type="button" class="accordion-trigger" aria-expanded="false">
+                    <span class="mono" style="color: var(--accent-blue); font-weight: 600;">01.4</span>
+                    <span class="h4-title">Термическая обработка и поверхностная закалка ТВЧ</span>
+                    <span class="tech-tag">45–62 HRC</span>
+                    <span class="accordion-icon">+</span>
+                  </button>
+                  <div class="accordion-collapse">
+                    <div class="accordion-body">
+                      <div class="accordion-body__inner">
+                        <p style="margin-bottom: 18px; font-size: 0.9rem;">
+                          Объёмная закалка с отпуском в электропечах, нормализация заготовок и высокочастотная поверхностная закалка ТВЧ на установках собственного производства. Позволяет получить высокую твёрдость рабочих шеек и зубьев при сохранении вязкой сердцевины детали.
+                        </p>
+                        <div style="background-color: var(--bg-subtle); border: 1px solid var(--border-line); padding: 16px; margin-bottom: 18px;">
+                          <svg viewBox="0 0 680 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Схема индукционной закалки ТВЧ">
+                            <rect x="80" y="48" width="320" height="54" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                            <rect x="170" y="48" width="140" height="8" fill="#164E87"/>
+                            <rect x="170" y="94" width="140" height="8" fill="#164E87"/>
+                            <rect x="195" y="28" width="22" height="14" fill="#FFFFFF" stroke="#164E87" stroke-width="1.5"/>
+                            <rect x="235" y="28" width="22" height="14" fill="#FFFFFF" stroke="#164E87" stroke-width="1.5"/>
+                            <rect x="275" y="28" width="22" height="14" fill="#FFFFFF" stroke="#164E87" stroke-width="1.5"/>
+                            <rect x="195" y="108" width="22" height="14" fill="#FFFFFF" stroke="#164E87" stroke-width="1.5"/>
+                            <rect x="235" y="108" width="22" height="14" fill="#FFFFFF" stroke="#164E87" stroke-width="1.5"/>
+                            <rect x="275" y="108" width="22" height="14" fill="#FFFFFF" stroke="#164E87" stroke-width="1.5"/>
+                            <text x="430" y="64" fill="#121519" font-family="JetBrains Mono, monospace" font-size="11">ЗАКАЛЁННЫЙ СЛОЙ ТВЧ: h = 1.2...4.5 мм</text>
+                            <text x="430" y="88" fill="#164E87" font-family="JetBrains Mono, monospace" font-size="11">ТВЁРДОСТЬ ПОВЕРХНОСТИ: 48...58 HRC</text>
+                          </svg>
+                        </div>
+                        <table class="spec-table">
+                          <thead>
+                            <tr>
+                              <th>Вид термической операции</th>
+                              <th>Назначение</th>
+                              <th>Диапазон твёрдости</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Поверхностная закалка токами высокой частоты (ТВЧ)</td>
+                              <td>Зубчатые венцы, шлицы, посадочные шейки валов, направляющие</td>
+                              <td>48–60 HRC</td>
+                            </tr>
+                            <tr>
+                              <td>Объёмная закалка и высокий отпуск (улучшение)</td>
+                              <td>Формирование однородной сорбитной структуры сердцевины</td>
+                              <td>26–34 HRC</td>
+                            </tr>
+                            <tr>
+                              <td>Отжиг и нормализация поковок и сварных узлов</td>
+                              <td>Снятие внутренних напряжений перед чистовой расточкой</td>
+                              <td>180–220 HB</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Передел 05: Шлифовка -->
+                <div class="accordion-item">
+                  <button type="button" class="accordion-trigger" aria-expanded="false">
+                    <span class="mono" style="color: var(--accent-blue); font-weight: 600;">01.5</span>
+                    <span class="h4-title">Круглая наружная, внутренняя и плоская шлифовка</span>
+                    <span class="tech-tag">Ra 0.4–0.8 мкм</span>
+                    <span class="accordion-icon">+</span>
+                  </button>
+                  <div class="accordion-collapse">
+                    <div class="accordion-body">
+                      <div class="accordion-body__inner">
+                        <p style="margin-bottom: 18px; font-size: 0.9rem;">
+                          Финишная абразивная доводка деталей после термической обработки. Обеспечивает геометрическую точность посадочных шеек под подшипники и манжетные уплотнения, а также плоскопараллельность плит, ножей и колец.
+                        </p>
+                        <div style="background-color: var(--bg-subtle); border: 1px solid var(--border-line); padding: 16px; margin-bottom: 18px;">
+                          <svg viewBox="0 0 680 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Схема финишной шлифовки">
+                            <circle cx="200" cy="52" r="34" fill="#E8ECEF" stroke="#164E87" stroke-width="1.5"/>
+                            <circle cx="200" cy="52" r="10" fill="#FFFFFF" stroke="#121519" stroke-width="1.2"/>
+                            <rect x="90" y="88" width="220" height="32" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                            <line x1="90" y1="88" x2="310" y2="88" stroke="#164E87" stroke-width="2.5"/>
+                            <text x="360" y="65" fill="#121519" font-family="JetBrains Mono, monospace" font-size="11">ШЕРОХОВАТОСТЬ: Ra 0.4...0.8 мкм</text>
+                            <text x="360" y="89" fill="#164E87" font-family="JetBrains Mono, monospace" font-size="11">ПОЛЕ ДОПУСКА: h5, h6, k6, js6</text>
+                          </svg>
+                        </div>
+                        <table class="spec-table">
+                          <thead>
+                            <tr>
+                              <th>Операция шлифования</th>
+                              <th>Обрабатываемые поверхности</th>
+                              <th>Шероховатость</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Круглое наружное шлифование в центрах</td>
+                              <td>Цилиндрические и конические ступени валов, штоки, пальцы</td>
+                              <td>Ra 0.4–0.8 мкм</td>
+                            </tr>
+                            <tr>
+                              <td>Внутреннее шлифование отверстий</td>
+                              <td>Втулки, гильзы, посадочные отверстия закалённых шестерён</td>
+                              <td>Ra 0.8 мкм</td>
+                            </tr>
+                            <tr>
+                              <td>Плоское периферийное и торцевое шлифование</td>
+                              <td>Штамповая оснастка, дистанционные кольца, планки, ножи</td>
+                              <td>Ra 0.4–1.6 мкм</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Инженерная форма комплектации технологического маршрута -->
+              <div class="inline-inquiry-panel" id="machining-route-form">
+                <div class="mono" style="font-size: 0.75rem; color: var(--accent-blue); margin-bottom: 6px;">ЗАПРОС ТЕХНОЛОГИЧЕСКОГО РАСЧЁТА</div>
+                <h3 class="h3-block">Комплектация маршрута обработки и передача чертежа</h3>
+                <p style="font-size: 0.875rem; margin-top: 6px;">
+                  Отметьте требуемые переделы и прикрепите файл конструкторской документации для оценки трудоёмкости и сроков в ПТО.
+                </p>
+
+                <form id="machining-calc-form" novalidate>
+                  <div class="inline-inquiry-grid">
+                    <label style="display: flex; align-items: center; gap: 10px; padding: 12px; border: 1px solid var(--border-line); background-color: var(--bg-canvas); cursor: pointer; font-size: 0.85rem;">
+                      <input type="checkbox" name="ops" value="Токарно-фрезерная ЧПУ" checked style="width: 16px; height: 16px; accent-color: var(--accent-blue);">
+                      <span>Токарно-фрезерная ЧПУ</span>
+                    </label>
+                    <label style="display: flex; align-items: center; gap: 10px; padding: 12px; border: 1px solid var(--border-line); background-color: var(--bg-canvas); cursor: pointer; font-size: 0.85rem;">
+                      <input type="checkbox" name="ops" value="Зуборезные / шлицевые" style="width: 16px; height: 16px; accent-color: var(--accent-blue);">
+                      <span>Зуборезные и шлицевые</span>
+                    </label>
+                    <label style="display: flex; align-items: center; gap: 10px; padding: 12px; border: 1px solid var(--border-line); background-color: var(--bg-canvas); cursor: pointer; font-size: 0.85rem;">
+                      <input type="checkbox" name="ops" value="Закалка ТВЧ и шлифовка" style="width: 16px; height: 16px; accent-color: var(--accent-blue);">
+                      <span>Закалка ТВЧ и шлифовка</span>
+                    </label>
+                  </div>
+
+                  <div class="form-grid-2" style="margin-top: 18px;">
+                    <div class="form-field">
+                      <label class="form-label" for="mach-company">Предприятие / Заказчик *</label>
+                      <input type="text" id="mach-company" class="form-input" placeholder="Наименование организации или ФИО" required>
+                    </div>
+                    <div class="form-field">
+                      <label class="form-label" for="mach-phone">Контактный телефон *</label>
+                      <input type="tel" id="mach-phone" class="form-input mono" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                  </div>
+
+                  <div class="form-grid-2">
+                    <div class="form-field">
+                      <label class="form-label" for="mach-steel">Марка материала и размер партии</label>
+                      <input type="text" id="mach-steel" class="form-input mono" placeholder="Напр.: 40Х, 50 шт. (прокат наш / давальческий)">
+                    </div>
+                    <div class="form-field">
+                      <label class="form-label" for="mach-file">Чертёж или 3D-модель (.PDF, .STEP, .DXF, .CDW)</label>
+                      <input type="file" id="mach-file" class="form-input" accept=".pdf,.step,.stp,.dxf,.dwg,.cdw">
+                    </div>
+                  </div>
+
+                  <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 8px;">
+                    <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">ПТО: г. Барнаул, ул. П. С. Кулагина, 28, оф. 555 • +7 (3852) 52-90-20</span>
+                    <button type="submit" class="btn btn--primary">
+                      <span>Зарегистрировать запрос в ПТО</span>
+                      <span class="arrow">→</span>
+                    </button>
+                  </div>
+                  <div class="form-status-box" id="machining-form-status" role="status"></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         СТРАНИЦА 3: ОБОРУДОВАНИЕ (#view-equipment)
+         Сетка: Фильтр в 1 строку + Широкие паспортные блоки 5 / 7 колонок
+         ====================================================================== -->
+    <section id="view-equipment" class="page-view" aria-labelledby="equipment-title">
+      <div class="page-hero-strip">
+        <div class="container page-hero-strip__grid">
+          <div>
+            <div class="mono" style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 8px;">ДИВИЗИОН 02 • ПРОМЫШЛЕННЫЕ УСТАНОВКИ СОБСТВЕННОГО ПРОИЗВОДСТВА</div>
+            <h1 id="equipment-title" class="h1-display">Установки индукционного нагрева ТВЧ и ультразвуковые комплексы</h1>
+          </div>
+          <div>
+            <p class="lead-text">
+              Серийный и индивидуальный выпуск транзисторных генераторов ТВЧ, электротермических комплексов и промышленных кавитационных линий очистки под техническое задание предприятия.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Фильтр-переключатель линеек в одну строку -->
+      <div class="filter-bar-wrap">
+        <div class="container equipment-filter-bar">
+          <div class="filter-group" role="tablist" aria-label="Фильтр линеек оборудования">
+            <button type="button" class="filter-btn is-active" data-eq-filter="all">Все линейки (4)</button>
+            <button type="button" class="filter-btn" data-eq-filter="tvch">Индукционный нагрев ТВЧ</button>
+            <button type="button" class="filter-btn" data-eq-filter="electro">Электротермические комплексы</button>
+            <button type="button" class="filter-btn" data-eq-filter="ultrasonic">Ультразвуковая очистка и генераторы</button>
+          </div>
+          <div class="mono" style="font-size: 0.75rem; color: var(--text-muted);">
+            ОКВЭД 28.29 • ИЗГОТОВЛЕНИЕ ПО ТЗ ЗАКАЗЧИКА
+          </div>
+        </div>
+      </div>
+
+      <div class="section-pad">
+        <div class="container">
+          <div class="passport-list" id="equipment-passport-list">
+
+            <!-- Паспортный блок 01: Генераторы и установки индукционного нагрева ТВЧ -->
+            <article class="passport-block" data-eq-category="tvch">
+              <div class="passport-visual">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="mono" style="font-size: 0.75rem; font-weight: 600; color: var(--accent-blue);">СЕРИЯ РЭМ-ТВЧ</span>
+                  <span class="tech-tag">IGBT-инвертор</span>
+                </div>
+                <div class="passport-visual__diagram">
+                  <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Схема установки индукционного нагрева ТВЧ">
+                    <rect x="30" y="25" width="135" height="170" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                    <rect x="45" y="42" width="105" height="32" fill="#E8ECEF" stroke="#164E87" stroke-width="1.2"/>
+                    <line x1="55" y1="58" x2="140" y2="58" stroke="#164E87" stroke-width="1.5"/>
+                    <rect x="45" y="90" width="48" height="22" fill="#F3F5F7" stroke="#121519" stroke-width="1"/>
+                    <rect x="102" y="90" width="48" height="22" fill="#F3F5F7" stroke="#121519" stroke-width="1"/>
+                    <line x1="165" y1="125" x2="225" y2="125" stroke="#164E87" stroke-width="3"/>
+                    <line x1="165" y1="145" x2="225" y2="145" stroke="#164E87" stroke-width="3"/>
+                    <rect x="225" y="95" width="55" height="80" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                    <ellipse cx="315" cy="120" rx="22" ry="8" stroke="#164E87" stroke-width="2"/>
+                    <ellipse cx="315" cy="135" rx="22" ry="8" stroke="#164E87" stroke-width="2"/>
+                    <ellipse cx="315" cy="150" rx="22" ry="8" stroke="#164E87" stroke-width="2"/>
+                    <rect x="307" y="102" width="16" height="68" fill="#FFFFFF" stroke="#121519" stroke-width="1.2"/>
+                    <text x="45" y="182" fill="#4E5865" font-family="JetBrains Mono, monospace" font-size="10">ГЕНЕРАТОР ТВЧ</text>
+                    <text x="230" y="86" fill="#164E87" font-family="JetBrains Mono, monospace" font-size="10">БЛОК СОГЛАСОВАНИЯ</text>
+                  </svg>
+                </div>
+                <div class="mono" style="font-size: 0.72rem; color: var(--text-muted);">
+                  Схема компоновки: силовой шкаф + выносной блок согласования + сменный водоохлаждаемый индуктор
+                </div>
+              </div>
+
+              <div class="passport-specs">
+                <div>
+                  <div class="passport-specs__head">
+                    <div>
+                      <h2 class="h3-block">Генераторы и установки индукционного нагрева ТВЧ</h2>
+                      <p style="font-size: 0.875rem; margin-top: 4px;">
+                        Предназначены для поверхностной закалки валов и шестерён, высокотемпературной пайки твёрдыми припоями, нагрева мерных заготовок под ковку, штамповку и горячую посадку деталей.
+                      </p>
+                    </div>
+                    <span class="tech-tag tech-tag--accent">10–66 кГц</span>
+                  </div>
+
+                  <table class="spec-table" style="margin-top: 16px;">
+                    <tbody>
+                      <tr>
+                        <td>Назначение комплекса</td>
+                        <td class="col-text" style="font-family: var(--font-sans); font-weight: 400;">Поверхностная закалка ТВЧ, пайка, нагрев под пластическую деформацию</td>
+                      </tr>
+                      <tr>
+                        <td>Диапазон рабочих частот</td>
+                        <td>10–66 кГц (подбирается по глубине прогрева)</td>
+                      </tr>
+                      <tr>
+                        <td>Исполнение силовой части</td>
+                        <td>Транзисторный IGBT-преобразователь с цифровой АПЧ</td>
+                      </tr>
+                      <tr>
+                        <td>Охлаждение контура и индуктора</td>
+                        <td>Принудительное водяное (двухконтурная станция охлаждения по ТЗ)</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="passport-specs__footer">
+                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">Проектирование индукторов под профиль детали заказчика</span>
+                  <button type="button" class="btn btn--primary btn--sm" data-select-equipment="Установка индукционного нагрева ТВЧ (серия РЭМ-ТВЧ)">
+                    <span>Включить в заявку ПТО</span>
+                    <span class="arrow">→</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Паспортный блок 02: Электротермические комплексы -->
+            <article class="passport-block" data-eq-category="electro">
+              <div class="passport-visual">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="mono" style="font-size: 0.75rem; font-weight: 600; color: var(--accent-blue);">СЕРИЯ РЭМ-ЭТК</span>
+                  <span class="tech-tag">Термообработка</span>
+                </div>
+                <div class="passport-visual__diagram">
+                  <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Схема электротермического комплекса">
+                    <rect x="35" y="40" width="185" height="140" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                    <rect x="52" y="58" width="150" height="104" fill="#F3F5F7" stroke="#164E87" stroke-width="1.2" stroke-dasharray="5 3"/>
+                    <path d="M68 85 H186 M68 110 H186 M68 135 H186" stroke="#164E87" stroke-width="1.8"/>
+                    <rect x="245" y="55" width="85" height="125" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                    <rect x="260" y="72" width="55" height="28" fill="#E8ECEF" stroke="#164E87" stroke-width="1"/>
+                    <circle cx="272" cy="120" r="5" fill="#164E87"/>
+                    <circle cx="295" cy="120" r="5" fill="#121519"/>
+                    <line x1="220" y1="150" x2="245" y2="150" stroke="#121519" stroke-width="2"/>
+                    <text x="54" y="32" fill="#4E5865" font-family="JetBrains Mono, monospace" font-size="10">ТЕРМИЧЕСКАЯ КАМЕРА / ПОСТ</text>
+                    <text x="246" y="46" fill="#164E87" font-family="JetBrains Mono, monospace" font-size="10">ШКАФ ПИД-ЧПУ</text>
+                  </svg>
+                </div>
+                <div class="mono" style="font-size: 0.72rem; color: var(--text-muted);">
+                  Футеровка волокнистыми и огнеупорными материалами, многозонный ПИД-контроль температуры
+                </div>
+              </div>
+
+              <div class="passport-specs">
+                <div>
+                  <div class="passport-specs__head">
+                    <div>
+                      <h2 class="h3-block">Электротермические комплексы и закалочные стенды</h2>
+                      <p style="font-size: 0.875rem; margin-top: 4px;">
+                        Специализированное электротермическое оборудование для отпуска, нормализации, предварительного подогрева сварных конструкций и механизированного перемещения деталей через зону нагрева.
+                      </p>
+                    </div>
+                    <span class="tech-tag tech-tag--accent">До 1150 °C</span>
+                  </div>
+
+                  <table class="spec-table" style="margin-top: 16px;">
+                    <tbody>
+                      <tr>
+                        <td>Исполнение оборудования</td>
+                        <td class="col-text" style="font-family: var(--font-sans); font-weight: 400;">Камерные печи сопротивления, вертикальные и горизонтальные закалочные станки</td>
+                      </tr>
+                      <tr>
+                        <td>Управление термоциклом</td>
+                        <td>Программируемые терморегуляторы с архивацией графика садки</td>
+                      </tr>
+                      <tr>
+                        <td>Механизация подачи</td>
+                        <td>Вращение детали в центрах и контролируемая подача индуктора/каретки</td>
+                      </tr>
+                      <tr>
+                        <td>Конфигурация рабочей зоны</td>
+                        <td>Рассчитывается индивидуально под габариты и массу садки</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="passport-specs__footer">
+                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">Полный комплект эксплуатационной документации и паспортов</span>
+                  <button type="button" class="btn btn--primary btn--sm" data-select-equipment="Электротермический комплекс (серия РЭМ-ЭТК)">
+                    <span>Включить в заявку ПТО</span>
+                    <span class="arrow">→</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Паспортный блок 03: Промышленные ультразвуковые ванны и кавитационные линии -->
+            <article class="passport-block" data-eq-category="ultrasonic">
+              <div class="passport-visual">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="mono" style="font-size: 0.75rem; font-weight: 600; color: var(--accent-blue);">СЕРИЯ РЭМ-УЗВ</span>
+                  <span class="tech-tag">Сталь 12Х18Н10Т</span>
+                </div>
+                <div class="passport-visual__diagram">
+                  <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Схема промышленной ультразвуковой ванны">
+                    <rect x="45" y="45" width="270" height="125" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                    <rect x="60" y="60" width="240" height="82" fill="#EBF1F6" stroke="#164E87" stroke-width="1.2"/>
+                    <rect x="78" y="72" width="204" height="54" fill="none" stroke="#4E5865" stroke-width="1" stroke-dasharray="4 3"/>
+                    <rect x="75" y="142" width="28" height="14" fill="#164E87"/>
+                    <rect x="125" y="142" width="28" height="14" fill="#164E87"/>
+                    <rect x="175" y="142" width="28" height="14" fill="#164E87"/>
+                    <rect x="225" y="142" width="28" height="14" fill="#164E87"/>
+                    <rect x="265" y="142" width="28" height="14" fill="#164E87"/>
+                    <text x="62" y="36" fill="#4E5865" font-family="JetBrains Mono, monospace" font-size="10">РАБОЧАЯ ЁМКОСТЬ ИЗ НЕРЖАВЕЮЩЕЙ СТАЛИ</text>
+                    <text x="62" y="192" fill="#164E87" font-family="JetBrains Mono, monospace" font-size="10">ПЬЕЗОКЕРАМИЧЕСКИЕ ИЗЛУЧАТЕЛИ КАВИТАЦИИ</text>
+                  </svg>
+                </div>
+                <div class="mono" style="font-size: 0.72rem; color: var(--text-muted);">
+                  Донное или боковое расположение излучателей, система подогрева раствора и маслоотделения
+                </div>
+              </div>
+
+              <div class="passport-specs">
+                <div>
+                  <div class="passport-specs__head">
+                    <div>
+                      <h2 class="h3-block">Промышленные ультразвуковые ванны и кавитационные линии очистки</h2>
+                      <p style="font-size: 0.875rem; margin-top: 4px;">
+                        Оборудование для удаления СОЖ, консервационных смазок, притирочных паст, окалины и эксплуатационных загрязнений со сложнопрофильных деталей, глухих каналов и пресс-форм.
+                      </p>
+                    </div>
+                    <span class="tech-tag tech-tag--accent">22–44 кГц</span>
+                  </div>
+
+                  <table class="spec-table" style="margin-top: 16px;">
+                    <tbody>
+                      <tr>
+                        <td>Материал рабочей ёмкости и корзины</td>
+                        <td>Коррозионностойкая сталь 12Х18Н10Т (AISI 304 / AISI 316)</td>
+                      </tr>
+                      <tr>
+                        <td>Рабочая частота ультразвука</td>
+                        <td>22 кГц / 25 кГц / 28 кГц / 40 кГц (по типу загрязнений)</td>
+                      </tr>
+                      <tr>
+                        <td>Температурный режим моющего раствора</td>
+                        <td>Автоматический ТЭН-подогрев 20–85 °C с термоизоляцией корпуса</td>
+                      </tr>
+                      <tr>
+                        <td>Опциональная комплектация</td>
+                        <td>Маслоуловитель, фильтрация, барботаж, пневмоподъёмник корзины</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="passport-specs__footer">
+                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">Однокамерные ванны и многоступенчатые линии «Мойка — Ополаскивание — Сушка»</span>
+                  <button type="button" class="btn btn--primary btn--sm" data-select-equipment="Промышленная ультразвуковая ванна / линия очистки (серия РЭМ-УЗВ)">
+                    <span>Включить в заявку ПТО</span>
+                    <span class="arrow">→</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Паспортный блок 04: УЗ-генераторы -->
+            <article class="passport-block" data-eq-category="ultrasonic">
+              <div class="passport-visual">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span class="mono" style="font-size: 0.75rem; font-weight: 600; color: var(--accent-blue);">СЕРИЯ РЭМ-УЗГ</span>
+                  <span class="tech-tag">Автоподстройка АПЧ</span>
+                </div>
+                <div class="passport-visual__diagram">
+                  <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Схема ультразвукового генератора">
+                    <rect x="40" y="50" width="160" height="120" fill="#FFFFFF" stroke="#121519" stroke-width="1.5"/>
+                    <rect x="56" y="68" width="85" height="36" fill="#E8ECEF" stroke="#164E87" stroke-width="1.2"/>
+                    <path d="M62 86 Q 74 68, 86 86 T 110 86 T 134 86" stroke="#164E87" stroke-width="1.5" fill="none"/>
+                    <rect x="152" y="68" width="32" height="14" fill="#164E87"/>
+                    <rect x="152" y="90" width="32" height="14" fill="#F3F5F7" stroke="#121519" stroke-width="1"/>
+                    <line x1="200" y1="115" x2="255" y2="115" stroke="#164E87" stroke-width="2.5"/>
+                    <rect x="255" y="75" width="70" height="80" fill="#FFFFFF" stroke="#164E87" stroke-width="1.5"/>
+                    <text x="56" y="152" fill="#4E5865" font-family="JetBrains Mono, monospace" font-size="10">БЛОК УЗ-ГЕНЕРАТОРА</text>
+                    <text x="255" y="65" fill="#164E87" font-family="JetBrains Mono, monospace" font-size="10">ПОГРУЖНОЙ БЛОК</text>
+                  </svg>
+                </div>
+                <div class="mono" style="font-size: 0.72rem; color: var(--text-muted);">
+                  Поставка отдельно или в комплекте с герметичными погружными излучающими модулями
+                </div>
+              </div>
+
+              <div class="passport-specs">
+                <div>
+                  <div class="passport-specs__head">
+                    <div>
+                      <h2 class="h3-block">Промышленные ультразвуковые генераторы и погружные модули</h2>
+                      <p style="font-size: 0.875rem; margin-top: 4px;">
+                        Источники ультразвуковых колебаний для модернизации существующих гальванических и промывочных ванн предприятия, а также встраивания в автоматизированные поточные линии.
+                      </p>
+                    </div>
+                    <span class="tech-tag tech-tag--accent">Свип-модуляция</span>
+                  </div>
+
+                  <table class="spec-table" style="margin-top: 16px;">
+                    <tbody>
+                      <tr>
+                        <td>Стабилизация резонансной частоты</td>
+                        <td>Цифровая ФАПЧ при изменении уровня и температуры раствора</td>
+                      </tr>
+                      <tr>
+                        <td>Равномерность кавитационного поля</td>
+                        <td>Режим частотной девиации (Sweep) против стоячих волн</td>
+                      </tr>
+                      <tr>
+                        <td>Системы электронной защиты</td>
+                        <td>От короткого замыкания, обрыва излучателей и перегрева каскада</td>
+                      </tr>
+                      <tr>
+                        <td>Внешнее управление</td>
+                        <td>Лицевая панель или интерфейс для интеграции со шкафом АСУ ТП</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="passport-specs__footer">
+                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">Подбор мощности на литр объёма существующей ванны заказчика</span>
+                  <button type="button" class="btn btn--primary btn--sm" data-select-equipment="Промышленный ультразвуковой генератор / погружной модуль (серия РЭМ-УЗГ)">
+                    <span>Включить в заявку ПТО</span>
+                    <span class="arrow">→</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         СТРАНИЦА 4: ПРОИЗВОДСТВО И ОТК (#view-production)
+         Сетка: Журнальный репортаж (16:9 + пара 7 / 5 колонок) + Матрица ОТК
+         ====================================================================== -->
+    <section id="view-production" class="page-view" aria-labelledby="production-title">
+      <div class="page-hero-strip">
+        <div class="container page-hero-strip__grid">
+          <div>
+            <div class="mono" style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 8px;">ПРОИЗВОДСТВЕННАЯ БАЗА • Г. БАРНАУЛ, УЛ. П. С. КУЛАГИНА, 28/7А</div>
+            <h1 id="production-title" class="h1-display">Производственная площадка и система технического контроля</h1>
+          </div>
+          <div>
+            <p class="lead-text">
+              Организация цеховых участков, входной контроль металлургического проката, межоперационная приёмка ОТК и соблюдение конфиденциальности чертежей заказчика.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-pad">
+        <div class="container">
+          <div class="reportage-grid">
+
+            <!-- Главный панорамный слот 16:9 (12 колонок) -->
+            <div class="reportage-slot-lead">
+              <article class="doc-slot">
+                <div class="doc-slot__frame doc-slot__frame--16x9">
+                  <span class="doc-slot__badge">ДОКУМЕНТАЛЬНЫЙ СЛОТ 01 • УЛ. П. С. КУЛАГИНА, 28/7А</span>
+                  <svg class="doc-slot__artwork" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Схема пролёта механосборочного цеха на ул. Кулагина, 28/7А">
+                    <rect width="1200" height="675" fill="#E8ECEF"/>
+                    <g stroke="#D4DCE3" stroke-width="1">
+                      <line x1="0" y1="135" x2="1200" y2="135"/>
+                      <line x1="0" y1="270" x2="1200" y2="270"/>
+                      <line x1="0" y1="405" x2="1200" y2="405"/>
+                      <line x1="0" y1="540" x2="1200" y2="540"/>
+                      <line x1="240" y1="0" x2="240" y2="675"/>
+                      <line x1="480" y1="0" x2="480" y2="675"/>
+                      <line x1="720" y1="0" x2="720" y2="675"/>
+                      <line x1="960" y1="0" x2="960" y2="675"/>
+                    </g>
+                    <rect x="110" y="120" width="980" height="430" fill="#FFFFFF" stroke="#121519" stroke-width="2"/>
+                    <line x1="110" y1="190" x2="1090" y2="190" stroke="#164E87" stroke-width="2"/>
+                    <rect x="490" y="168" width="160" height="32" fill="#EBF1F6" stroke="#164E87" stroke-width="1.5"/>
+                    <rect x="170" y="340" width="210" height="150" fill="#F3F5F7" stroke="#121519" stroke-width="1.5"/>
+                    <rect x="440" y="310" width="260" height="180" fill="#F3F5F7" stroke="#121519" stroke-width="1.5"/>
+                    <rect x="760" y="340" width="260" height="150" fill="#F3F5F7" stroke="#121519" stroke-width="1.5"/>
+                    <text x="150" y="160" fill="#121519" font-family="JetBrains Mono, monospace" font-size="15">ПРОИЗВОДСТВЕННЫЙ КОРПУС ООО «РЕМЭНЕРГОМАШ» • Г. БАРНАУЛ, УЛ. П. С. КУЛАГИНА, 28/7А</text>
+                    <text x="195" y="420" fill="#4E5865" font-family="JetBrains Mono, monospace" font-size="13">ТОКАРНО-ФРЕЗЕРНЫЙ УЧАСТОК</text>
+                    <text x="475" y="405" fill="#164E87" font-family="JetBrains Mono, monospace" font-size="13">ЗУБОРЕЗНЫЙ И ШЛИФОВАЛЬНЫЙ ПОСТ</text>
+                    <text x="795" y="420" fill="#4E5865" font-family="JetBrains Mono, monospace" font-size="13">УЧАСТОК СБОРКИ ТВЧ И УЗВ</text>
+                  </svg>
+                </div>
+                <div class="doc-slot__caption">
+                  <div>
+                    <h2 class="h4-title">Общий план механообрабатывающего и сборочного цеха (ул. П. С. Кулагина, 28/7А)</h2>
+                    <p style="font-size: 0.85rem; margin-top: 4px;">
+                      Документальный слот зарезервирован под верифицированную репортажную фотосъёмку станочного парка предприятия без использования сторонних стоковых фотографий.
+                    </p>
+                  </div>
+                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted); white-space: nowrap;">ФОРМАТ 16:9</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Левый слот пары: 7 колонок -->
+            <div class="reportage-slot-7">
+              <article class="doc-slot">
+                <div class="doc-slot__frame doc-slot__frame--7col">
+                  <span class="doc-slot__badge">ДОКУМЕНТАЛЬНЫЙ СЛОТ 02 • УЧАСТОК ТВЧ И УЗ</span>
+                  <svg class="doc-slot__artwork" viewBox="0 0 700 438" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Стенд испытания установок ТВЧ и ультразвуковых ванн">
+                    <rect width="700" height="438" fill="#E8ECEF"/>
+                    <rect x="70" y="70" width="250" height="298" fill="#FFFFFF" stroke="#121519" stroke-width="1.8"/>
+                    <rect x="95" y="100" width="200" height="70" fill="#EBF1F6" stroke="#164E87" stroke-width="1.5"/>
+                    <rect x="360" y="130" width="270" height="238" fill="#FFFFFF" stroke="#121519" stroke-width="1.8"/>
+                    <line x1="320" y1="260" x2="360" y2="260" stroke="#164E87" stroke-width="3"/>
+                    <text x="95" y="220" fill="#121519" font-family="JetBrains Mono, monospace" font-size="13">СТЕНД НАЛАДКИ ТВЧ</text>
+                    <text x="390" y="250" fill="#164E87" font-family="JetBrains Mono, monospace" font-size="13">ИСПЫТАТЕЛЬНЫЙ ПОСТ УЗВ</text>
+                  </svg>
+                </div>
+                <div class="doc-slot__caption">
+                  <div>
+                    <h3 class="h4-title">Электромонтажный участок и стенд приёмо-сдаточных испытаний установок</h3>
+                    <p style="font-size: 0.85rem; margin-top: 4px;">
+                      Каждая установка ТВЧ и ультразвуковая ванна проходит нагрузочный прогон и настройку резонансного контура перед отгрузкой заказчику (слот под фото участка сборки).
+                    </p>
+                  </div>
+                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted); white-space: nowrap;">7 КОЛОНОК</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Правый слот пары: 5 колонок -->
+            <div class="reportage-slot-5">
+              <article class="doc-slot">
+                <div class="doc-slot__frame doc-slot__frame--5col">
+                  <span class="doc-slot__badge">ДОКУМЕНТАЛЬНЫЙ СЛОТ 03 • ПОСТ ОТК</span>
+                  <svg class="doc-slot__artwork" viewBox="0 0 500 375" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Пост инструментального контроля ОТК">
+                    <rect width="500" height="375" fill="#E8ECEF"/>
+                    <rect x="65" y="80" width="370" height="215" fill="#FFFFFF" stroke="#121519" stroke-width="1.8"/>
+                    <circle cx="185" cy="185" r="58" fill="#EBF1F6" stroke="#164E87" stroke-width="1.8"/>
+                    <line x1="185" y1="185" x2="225" y2="150" stroke="#121519" stroke-width="2"/>
+                    <rect x="275" y="135" width="120" height="100" fill="#F3F5F7" stroke="#121519" stroke-width="1.5"/>
+                    <text x="95" y="272" fill="#121519" font-family="JetBrains Mono, monospace" font-size="12">ИНСТРУМЕНТАЛЬНЫЙ И ТВЕРДОМЕРНЫЙ КОНТРОЛЬ</text>
+                  </svg>
+                </div>
+                <div class="doc-slot__caption">
+                  <div>
+                    <h3 class="h4-title">Инструментальный контроль геометрии и твёрдости</h3>
+                    <p style="font-size: 0.85rem; margin-top: 4px;">
+                      Проверка допусков микрометрическим, нутромерным инструментом и твердомерами по шкалам Роквелла и Бринелля (слот под фото поста ОТК).
+                    </p>
+                  </div>
+                  <span class="mono" style="font-size: 0.75rem; color: var(--text-muted); white-space: nowrap;">5 КОЛОНОК</span>
+                </div>
+              </article>
+            </div>
+
+          </div>
+
+          <!-- 4-этапная матрица технического контроля ОТК и конфиденциальности КД -->
+          <div style="margin-top: 56px;">
+            <div style="margin-bottom: 24px;">
+              <div class="mono" style="font-size: 0.75rem; color: var(--accent-blue); margin-bottom: 6px;">СИСТЕМА КОНТРОЛЯ КАЧЕСТВА</div>
+              <h2 class="h2-section">Регламент сопровождения заказа от приёмки металла до отгрузки</h2>
+            </div>
+
+            <div class="otk-matrix">
+              <div class="otk-stage">
+                <div>
+                  <div class="otk-stage__step">ЭТАП 01 • ПТО И СКЛАД ПРОКАТА</div>
+                  <h3 class="h4-title" style="margin: 10px 0 8px;">Входной контроль металлопроката</h3>
+                  <p style="font-size: 0.86rem;">
+                    Проверка сертификатов качества металлургических комбинатов, соответствия марок сталей (Ст45, 40Х, 09Г2С, 12Х18Н10Т) и отсутствия внутренних дефектов заготовок перед раскроем.
+                  </p>
+                </div>
+                <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">Сертификат на металл</span>
+              </div>
+
+              <div class="otk-stage">
+                <div>
+                  <div class="otk-stage__step">ЭТАП 02 • ПРОИЗВОДСТВЕННЫЙ ЦЕХ</div>
+                  <h3 class="h4-title" style="margin: 10px 0 8px;">Межоперационный контроль первой детали</h3>
+                  <p style="font-size: 0.86rem;">
+                    Обязательная сверка геометрии первой детали с установочной партии перед запуском всей серии на токарном, фрезерном и зуборезном переделах.
+                  </p>
+                </div>
+                <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">Операционная карта</span>
+              </div>
+
+              <div class="otk-stage">
+                <div>
+                  <div class="otk-stage__step">ЭТАП 03 • ТЕРМОУЧАСТОК И ШЛИФОВКА</div>
+                  <h3 class="h4-title" style="margin: 10px 0 8px;">Контроль твёрдости ТВЧ и чистовых посадок</h3>
+                  <p style="font-size: 0.86rem;">
+                    Замер поверхностной и объёмной твёрдости (HRC / HB) после закалки и отпуска, проверка полей допусков и шероховатости шлифованных шеек валов.
+                  </p>
+                </div>
+                <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">Протокол замеров ОТК</span>
+              </div>
+
+              <div class="otk-stage">
+                <div>
+                  <div class="otk-stage__step">ЭТАП 04 • ЗАЩИТА КД И ОТГРУЗКА</div>
+                  <h3 class="h4-title" style="margin: 10px 0 8px;">Конфиденциальность чертежей и консервация</h3>
+                  <p style="font-size: 0.86rem;">
+                    Переданная конструкторская документация и 3D-модели используются исключительно для исполнения договора и не передаются третьим лицам. Готовые детали проходят консервацию под транспортную логистику.
+                  </p>
+                </div>
+                <span class="mono" style="font-size: 0.75rem; color: var(--text-muted);">Паспорт изделия / УПД</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         СТРАНИЦА 5: КОНТАКТЫ И БЛАНК ПТО (#view-contacts)
+         Сетка: 5 колонок адреса и реквизиты / 7 колонок бланк ПТО
+         ====================================================================== -->
+    <section id="view-contacts" class="page-view" aria-labelledby="contacts-title">
+      <div class="page-hero-strip">
+        <div class="container page-hero-strip__grid">
+          <div>
+            <div class="mono" style="font-size: 0.78rem; color: var(--text-muted); margin-bottom: 8px;">ОФИЦИАЛЬНЫЕ СВЕДЕНИЯ • АЛТАЙСКИЙ КРАЙ, Г. БАРНАУЛ</div>
+            <h1 id="contacts-title" class="h1-display">Контактные данные, реквизиты и передача чертежей в ПТО</h1>
+          </div>
+          <div>
+            <p class="lead-text">
+              Инженерный отдел и производственно-техническая служба принимают конструкторскую документацию для расчёта стоимости изготовления деталей и поставки оборудования ТВЧ и УЗ.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-pad">
+        <div class="container">
+          <div class="contacts-sheet-grid">
+
+            <!-- Левая колонка (5/12): раздельные адреса офиса и цеха + таблица реквизитов -->
+            <div class="location-cards-stack">
+              <div class="location-card">
+                <span class="location-card__type">ИНЖЕНЕРНЫЙ ОФИС, ДИРЕКЦИЯ И ОТДЕЛ ПТО</span>
+                <div class="location-card__address">656012, Алтайский край, г. Барнаул, ул. П. С. Кулагина, зд. 28, офис 555</div>
+                <p style="font-size: 0.875rem;">
+                  Приём технической документации, согласование договоров поставки, конструкторско-технологическая проработка заказов.
+                </p>
+                <div style="padding-top: 8px; border-top: 1px solid var(--border-line); display: flex; justify-content: space-between; align-items: center;">
+                  <span style="font-size: 0.8rem; color: var(--text-muted);">Телефон приёмной и ПТО:</span>
+                  <a href="tel:+73852529020" class="mono" style="font-size: 0.95rem; font-weight: 600; color: var(--accent-blue);">+7 (3852) 52-90-20</a>
+                </div>
+              </div>
+
+              <div class="location-card">
+                <span class="location-card__type">ПРОИЗВОДСТВЕННАЯ ПЛОЩАДКА И УЧАСТОК ОТГРУЗКИ</span>
+                <div class="location-card__address">Алтайский край, г. Барнаул, ул. П. С. Кулагина, 28/7А</div>
+                <p style="font-size: 0.875rem;">
+                  Цех механической металлообработки, участок сборки установок ТВЧ и ультразвуковых комплексов, приёмка давальческого проката и отгрузка готовой продукции.
+                </p>
+              </div>
+
+              <!-- Карточка юридических реквизитов с кнопкой копирования -->
+              <div class="location-card">
+                <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+                  <span class="location-card__type">КАРТОЧКА РЕКВИЗИТОВ ПРЕДПРИЯТИЯ</span>
+                  <button type="button" class="btn btn--outline btn--sm" id="copy-requisites-btn">
+                    <span id="copy-requisites-text">Скопировать реквизиты</span>
+                  </button>
+                </div>
+
+                <table class="spec-table" style="margin-top: 8px;" id="requisites-table">
+                  <tbody>
+                    <tr>
+                      <td>Полное наименование</td>
+                      <td class="col-text" style="font-family: var(--font-sans); font-weight: 500;">Общество с ограниченной ответственностью «Ремэнергомаш»</td>
+                    </tr>
+                    <tr>
+                      <td>Сокращённое наименование</td>
+                      <td class="col-text" style="font-family: var(--font-sans); font-weight: 500;">ООО «Ремэнергомаш»</td>
+                    </tr>
+                    <tr>
+                      <td>Дата регистрации</td>
+                      <td>30.12.2013</td>
+                    </tr>
+                    <tr>
+                      <td>ИНН / КПП</td>
+                      <td>2224164175 / 222401001</td>
+                    </tr>
+                    <tr>
+                      <td>ОГРН</td>
+                      <td>1132224007574</td>
+                    </tr>
+                    <tr>
+                      <td>ОКПО</td>
+                      <td>21446711</td>
+                    </tr>
+                    <tr>
+                      <td>Основной код ОКВЭД</td>
+                      <td>28.29</td>
+                    </tr>
+                    <tr>
+                      <td>Директор</td>
+                      <td class="col-text" style="font-family: var(--font-sans); font-weight: 500;">Костяной Алексей Владимирович</td>
+                    </tr>
+                    <tr>
+                      <td>Юридический адрес</td>
+                      <td class="col-text" style="font-family: var(--font-sans); font-weight: 400;">656012, Алтайский край, г. Барнаул, ул. П. С. Кулагина, зд. 28, офис 555</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Правая колонка (7/12): инженерный бланк передачи чертежей в ПТО -->
+            <div class="pto-form-panel">
+              <div class="pto-form-panel__head">
+                <div class="mono" style="font-size: 0.75rem; color: var(--accent-blue); margin-bottom: 6px;">ВЕДОМОСТЬ ВХОДЯЩЕЙ ДОКУМЕНТАЦИИ ПТО</div>
+                <h2 class="h2-section">Передача чертежей и технического задания</h2>
+                <p style="font-size: 0.875rem; margin-top: 6px;">
+                  Заполните параметры заказа и прикрепите файлы конструкторской документации для расчёта стоимости и сроков производства.
+                </p>
+              </div>
+
+              <form id="pto-main-form" novalidate>
+                <div class="form-grid-2">
+                  <div class="form-field">
+                    <label class="form-label" for="pto-name">
+                      <span>Контактное лицо и должность *</span>
+                    </label>
+                    <input type="text" id="pto-name" class="form-input" placeholder="Иванов Сергей Петрович, гл. механик" required>
+                  </div>
+
+                  <div class="form-field">
+                    <label class="form-label" for="pto-org">
+                      <span>Наименование предприятия или ИНН *</span>
+                    </label>
+                    <input type="text" id="pto-org" class="form-input" placeholder="ООО «Промкомплект» / ИНН" required>
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-field">
+                    <label class="form-label" for="pto-phone">
+                      <span>Телефон для связи с инженером ПТО *</span>
+                    </label>
+                    <input type="tel" id="pto-phone" class="form-input mono" placeholder="+7 (___) ___-__-__" required>
+                  </div>
+
+                  <div class="form-field">
+                    <label class="form-label" for="pto-direction">
+                      <span>Направление заказа</span>
+                    </label>
+                    <select id="pto-direction" class="form-select">
+                      <option value="Механическая и термическая обработка по чертежам">Механическая и термическая обработка по чертежам</option>
+                      <option value="Установка индукционного нагрева ТВЧ (серия РЭМ-ТВЧ)">Установка индукционного нагрева ТВЧ (серия РЭМ-ТВЧ)</option>
+                      <option value="Электротермический комплекс (серия РЭМ-ЭТК)">Электротермический комплекс (серия РЭМ-ЭТК)</option>
+                      <option value="Промышленная ультразвуковая ванна / линия очистки (серия РЭМ-УЗВ)">Промышленная ультразвуковая ванна / линия очистки (серия РЭМ-УЗВ)</option>
+                      <option value="Промышленный ультразвуковой генератор / погружной модуль (серия РЭМ-УЗГ)">Промышленный ультразвуковой генератор / погружной модуль (серия РЭМ-УЗГ)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="pto-specs">
+                    <span>Спецификация заказа и технические требования *</span>
+                    <span class="form-label__hint">Партия, марка стали, термообработка или параметры ТЗ</span>
+                  </label>
+                  <textarea id="pto-specs" class="form-textarea" placeholder="Укажите наименование деталей, требуемое количество в партии, марку материала, необходимость закалки ТВЧ / шлифовки или требуемые параметры установки..." required></textarea>
+                </div>
+
+                <div class="form-field">
+                  <span class="form-label">
+                    <span>Файлы конструкторской документации (ЕСКД / 3D-модели)</span>
+                    <span class="form-label__hint">.PDF, .STEP, .DXF, .CDW</span>
+                  </span>
+                  <div class="file-dropzone" id="pto-dropzone">
+                    <input type="file" id="pto-file-input" multiple accept=".pdf,.step,.stp,.dxf,.dwg,.cdw">
+                    <div class="file-dropzone__title" id="pto-dropzone-title">Перетащите файлы чертежей сюда или нажмите для выбора на компьютере</div>
+                    <div class="file-dropzone__formats" id="pto-dropzone-list">Поддерживаемые форматы: .PDF, .STEP, .DXF, .DWG, .CDW</div>
+                  </div>
+                </div>
+
+                <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 8px;">
+                  <div style="font-size: 0.8rem; color: var(--text-muted);">
+                    Прямая консультация ПТО: <a href="tel:+73852529020" class="mono" style="color: var(--text-primary); font-weight: 600;">+7 (3852) 52-90-20</a>
+                  </div>
+                  <button type="submit" class="btn btn--primary">
+                    <span>Отправить документацию в ПТО</span>
+                    <span class="arrow">→</span>
+                  </button>
+                </div>
+
+                <div class="form-status-box" id="pto-form-status" role="status"></div>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       ГЛУБОКИЙ АНТРАЦИТОВЫЙ ПОДВАЛ (.site-footer #121519)
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand__title">ООО «Ремэнергомаш»</div>
+          <p class="footer-brand__desc">
+            Машиностроительное предприятие г. Барнаула. Механическая обработка металлов по чертежам заказчика, производство установок индукционного нагрева ТВЧ и промышленных ультразвуковых комплексов очистки.
+          </p>
+          <div class="mono" style="font-size: 0.875rem; color: #FFFFFF;">
+            Тел. ПТО: <a href="tel:+73852529020">+7 (3852) 52-90-20</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col__heading">РАЗДЕЛЫ ПОРТАЛА</div>
+          <ul class="footer-links">
+            <li><a href="#home" class="footer-link" data-route="home">Предприятие и специализация</a></li>
+            <li><a href="#machining" class="footer-link" data-route="machining">Механическая металлообработка</a></li>
+            <li><a href="#equipment" class="footer-link" data-route="equipment">Установки ТВЧ и УЗ-очистки</a></li>
+            <li><a href="#production" class="footer-link" data-route="production">Производственная база и ОТК</a></li>
+            <li><a href="#contacts" class="footer-link" data-route="contacts">Контакты, реквизиты и бланк ПТО</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col__heading">АДРЕСА ПЛОЩАДОК (Г. БАРНАУЛ)</div>
+          <div class="footer-requisites">
+            <span style="color: #FFFFFF;">Офис и отдел ПТО:</span>
+            <span>656012, г. Барнаул, ул. П. С. Кулагина, зд. 28, офис 555</span>
+            <span style="color: #FFFFFF; margin-top: 8px;">Производственный цех:</span>
+            <span>г. Барнаул, ул. П. С. Кулагина, 28/7А</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-col__heading">ЮРИДИЧЕСКИЕ ДАННЫЕ</div>
+          <div class="footer-requisites">
+            <span>Основано: 30.12.2013</span>
+            <span>ИНН: 2224164175</span>
+            <span>КПП: 222401001</span>
+            <span>ОГРН: 1132224007574</span>
+            <span>ОКПО: 21446711</span>
+            <span>ОКВЭД: 28.29</span>
+            <span>Директор: Костяной А. В.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2013–2026 ООО «Ремэнергомаш» • Демонстрационный проект корпоративного портала</div>
+        <div class="mono"><a href="https://delayusayti.ru" target="_blank" rel="noopener">Prod. by Makar Gubanov • delayusayti.ru</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

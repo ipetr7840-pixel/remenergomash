@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Оборудование ТВЧ и УЗ — ООО «Ремэнергомаш» (Барнаул)</title>
+  <meta name="description" content="Промышленные установки ТВЧ, ультразвуковое и электротермическое оборудование ООО Ремэнергомаш (Барнаул). Структурные схемы и конфигуратор опросного листа.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/scene.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand" aria-label="ООО Ремэнергомаш — на главную">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" stroke="#38BDF8" stroke-width="1.4"/>
+            <circle cx="12" cy="12" r="4.5" stroke="#F59E0B" stroke-width="1.8"/>
+            <line x1="12" y1="2" x2="12" y2="6" stroke="#F3F4F6" stroke-width="1.4"/>
+            <line x1="12" y1="18" x2="12" y2="22" stroke="#F3F4F6" stroke-width="1.4"/>
+            <line x1="2" y1="12" x2="6" y2="12" stroke="#F3F4F6" stroke-width="1.4"/>
+            <line x1="18" y1="12" x2="22" y2="12" stroke="#F3F4F6" stroke-width="1.4"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">РЕМЭНЕРГОМАШ</span>
+          <span class="brand__sub">БАРНАУЛ // ОКВЭД 28.29</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html" class="site-nav__link">О заводе</a>
+        <a href="machining.html" class="site-nav__link">Механообработка</a>
+        <a href="equipment.html" class="site-nav__link is-active" aria-current="page">Оборудование ТВЧ и УЗ</a>
+        <a href="quality.html" class="site-nav__link">Процесс и ОТК</a>
+        <a href="contacts.html" class="site-nav__link">Контакты и ПТО</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="kbd-trigger" data-open-palette title="Быстрый поиск по разделам">
+          <span>Поиск</span>
+          <span class="kbd-badge">Ctrl+K</span>
+        </button>
+        <button type="button" class="tz-trigger" data-open-tz title="Сборщик ТЗ">
+          <span>ТЗ</span>
+          <span class="tz-count" data-tz-count data-count="0">0</span>
+        </button>
+        <button type="button" class="btn btn--primary btn--sm header-cta-desktop" data-open-kd-modal>
+          Передать КД
+        </button>
+        <button type="button" class="menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-label="Меню">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <line x1="2" y1="4.5" x2="16" y2="4.5" stroke="#F3F4F6" stroke-width="1.5"/>
+            <line x1="2" y1="9" x2="16" y2="9" stroke="#F3F4F6" stroke-width="1.5"/>
+            <line x1="2" y1="13.5" x2="16" y2="13.5" stroke="#F3F4F6" stroke-width="1.5"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню">
+    <div class="mobile-nav__links">
+      <a href="index.html" class="mobile-nav__link">О заводе</a>
+      <a href="machining.html" class="mobile-nav__link">Механообработка</a>
+      <a href="equipment.html" class="mobile-nav__link is-active">Оборудование ТВЧ и УЗ</a>
+      <a href="quality.html" class="mobile-nav__link">Процесс и ОТК</a>
+      <a href="contacts.html" class="mobile-nav__link">Контакты и ПТО</a>
+    </div>
+    <button type="button" class="btn btn--primary btn--sm" style="width:100%" data-open-kd-modal>Передать КД в ПТО</button>
+  </nav>
+
+  <main>
+    <div class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Главная</a> <span>/</span> <span>Оборудование ТВЧ и УЗ</span></div>
+        <div class="page-banner__grid">
+          <div>
+            <h1>Оборудование ТВЧ, ультразвуковое и электротермическое</h1>
+            <p style="max-width:68ch;margin-top:8px">
+              Разработка и изготовление промышленного технологического оборудования по техническим заданиям и опросным листам заказчиков. Комплектация, режимы и габариты согласовываются под конкретный техпроцесс.
+            </p>
+            <div class="page-banner__meta">
+              <span class="tag tag--amber">ОКВЭД 28.29</span>
+              <span class="tag tag--blue">По ТЗ и опросному листу</span>
+              <span class="tag">Единичное и серийное исполнение</span>
+            </div>
+          </div>
+          <a href="#configurator" class="btn btn--primary btn--sm">Заполнить опросный лист ↓</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- EQUIPMENT CATALOG WITH TABS & BLOCK DIAGRAMS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__left">
+            <span class="section-index">01 // КАТАЛОГ УСТАНОВОК</span>
+            <h2>Промышленные направления оборудования</h2>
+          </div>
+        </div>
+
+        <div class="equip-tabs" role="tablist">
+          <button type="button" class="equip-tab is-active" data-equip-tab="tvch">01. Установки ТВЧ</button>
+          <button type="button" class="equip-tab" data-equip-tab="uz">02. Ультразвуковое оборудование (УЗ)</button>
+          <button type="button" class="equip-tab" data-equip-tab="thermo">03. Электротермическое оборудование</button>
+        </div>
+
+        <!-- TAB 1: TVCH -->
+        <div class="equip-panel is-active" data-equip-panel="tvch">
+          <div class="panel">
+            <div class="panel-header">
+              <span class="mono text-amber" style="font-size:0.78rem">ТВЧ // ИНДУКЦИОННЫЙ НАГРЕВ</span>
+              <span class="tag">Под задачу заказчика</span>
+            </div>
+            <div class="panel-body" style="display:flex;flex-direction:column;gap:14px">
+              <h3>Промышленные установки токов высокой частоты</h3>
+              <p>Предназначены для поверхностной и объёмной закалки валов, зубчатых колёс, втулок, пайки твёрдыми припоями, нагрева под пластическую деформацию и термопосадки сопрягаемых узлов.</p>
+              <div class="tech-table-wrap">
+                <table class="tech-table">
+                  <tbody>
+                    <tr><th>Мощность и частотный диапазон</th><td class="mono">Подбираются по ТЗ заказчика</td></tr>
+                    <tr><th>Индукторы и оснастка</th><td>Водоохлаждаемые медные индукторы под геометрию деталей</td></tr>
+                    <tr><th>Контур охлаждения</th><td>Подключение к цеховой системе или автономной станции охлаждения</td></tr>
+                    <tr><th>Управление процессом</th><td>Цикл нагрева и контроля параметров по технологическому заданию</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap">
+                <button type="button" class="btn btn--secondary btn--sm" data-add-tz-cat="Оборудование" data-add-tz-title="Установка индукционного нагрева ТВЧ" data-add-tz-details="Подбор мощности, частоты и индуктора по опросному листу">+ В бланк ТЗ</button>
+                <a href="#configurator" class="btn btn--ghost btn--sm">Сконфигурировать опросник</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="diagram-frame">
+            <span class="mono text-blue" style="font-size:0.74rem">СТРУКТУРНАЯ СХЕМА КОМПЛЕКСА ТВЧ</span>
+            <svg viewBox="0 0 420 230" width="100%" aria-hidden="true">
+              <rect x="14" y="34" width="110" height="58" fill="#161B22" stroke="#38BDF8" stroke-width="1.3"/>
+              <text x="24" y="58" fill="#F3F4F6" font-family="JetBrains Mono" font-size="10">ПРЕОБРАЗОВАТЕЛЬ</text>
+              <text x="24" y="74" fill="#9CA3AF" font-family="JetBrains Mono" font-size="9">ПИТАНИЕ / ЧАСТОТА</text>
+
+              <line x1="124" y1="63" x2="156" y2="63" stroke="#F59E0B" stroke-width="1.6"/>
+              <polygon points="156,59 164,63 156,67" fill="#F59E0B"/>
+
+              <rect x="164" y="34" width="110" height="58" fill="#161B22" stroke="#F59E0B" stroke-width="1.3"/>
+              <text x="174" y="58" fill="#F3F4F6" font-family="JetBrains Mono" font-size="10">СОГЛАСУЮЩИЙ</text>
+              <text x="174" y="74" fill="#9CA3AF" font-family="JetBrains Mono" font-size="9">ТРАНСФОРМАТОР</text>
+
+              <line x1="274" y1="63" x2="306" y2="63" stroke="#F59E0B" stroke-width="1.6"/>
+              <polygon points="306,59 314,63 306,67" fill="#F59E0B"/>
+
+              <rect x="314" y="26" width="92" height="74" fill="rgba(245,158,11,0.10)" stroke="#F59E0B" stroke-width="1.5"/>
+              <text x="326" y="52" fill="#F59E0B" font-family="JetBrains Mono" font-size="10">ИНДУКТОР</text>
+              <text x="326" y="68" fill="#F3F4F6" font-family="JetBrains Mono" font-size="9">+ ДЕТАЛЬ</text>
+              <text x="326" y="84" fill="#9CA3AF" font-family="JetBrains Mono" font-size="8">ЗОНА НАГРЕВА</text>
+
+              <rect x="14" y="142" width="176" height="54" fill="#161B22" stroke="#2A323D" stroke-width="1.3"/>
+              <text x="26" y="166" fill="#38BDF8" font-family="JetBrains Mono" font-size="10">ШКАФ УПРАВЛЕНИЯ И ЗАЩИТ</text>
+              <text x="26" y="182" fill="#9CA3AF" font-family="JetBrains Mono" font-size="9">ТАЙМЕРЫ / РЕЖИМЫ / БЛОКИРОВКИ</text>
+
+              <rect x="220" y="142" width="186" height="54" fill="#161B22" stroke="#2A323D" stroke-width="1.3"/>
+              <text x="232" y="166" fill="#38BDF8" font-family="JetBrains Mono" font-size="10">КОНТУР ОХЛАЖДЕНИЯ</text>
+              <text x="232" y="182" fill="#9CA3AF" font-family="JetBrains Mono" font-size="9">КОНТРОЛЬ ПРОТОКА И ТЕМПЕРАТУРЫ</text>
+
+              <line x1="70" y1="142" x2="70" y2="92" stroke="#38BDF8" stroke-dasharray="4 3" stroke-width="1.1"/>
+              <line x1="360" y1="142" x2="360" y2="100" stroke="#38BDF8" stroke-dasharray="4 3" stroke-width="1.1"/>
+            </svg>
+            <p style="font-size:0.82rem">Состав блоков адаптируется под габариты рабочего поста и требования к автоматизации подачи деталей или закалочного спрейера.</p>
+          </div>
+        </div>
+
+        <!-- TAB 2: ULTRASONIC -->
+        <div class="equip-panel" data-equip-panel="uz">
+          <div class="panel">
+            <div class="panel-header">
+              <span class="mono text-blue" style="font-size:0.78rem">УЗ // УЛЬТРАЗВУКОВЫЕ ТЕХНОЛОГИИ</span>
+              <span class="tag">Под задачу заказчика</span>
+            </div>
+            <div class="panel-body" style="display:flex;flex-direction:column;gap:14px">
+              <h3>Промышленное ультразвуковое оборудование</h3>
+              <p>Ультразвуковые технологические установки для промышленной очистки узлов и деталей от СОЖ, окалины, консервационных смазок, а также специализированных технологических процессов в жидких средах.</p>
+              <div class="tech-table-wrap">
+                <table class="tech-table">
+                  <tbody>
+                    <tr><th>Объём и геометрия ванны</th><td class="mono">По габаритам изделий заказчика</td></tr>
+                    <tr><th>Генератор и излучатели</th><td>Ультразвуковой генератор с согласованными преобразователями</td></tr>
+                    <tr><th>Рабочая среда и подогрев</th><td>По химическому составу и температурному регламенту ТЗ</td></tr>
+                    <tr><th>Опции</th><td>Фильтрация, корзины загрузки, слив и автоматика цикла</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm" style="align-self:flex-start" data-add-tz-cat="Оборудование" data-add-tz-title="Ультразвуковое технологическое оборудование" data-add-tz-details="Габариты рабочей камеры и параметры процесса — по опросному листу">+ В бланк ТЗ</button>
+            </div>
+          </div>
+
+          <div class="diagram-frame">
+            <span class="mono text-blue" style="font-size:0.74rem">СТРУКТУРНАЯ СХЕМА УЗ-УСТАНОВКИ</span>
+            <svg viewBox="0 0 420 230" width="100%" aria-hidden="true">
+              <rect x="18" y="42" width="124" height="64" fill="#161B22" stroke="#38BDF8" stroke-width="1.3"/>
+              <text x="30" y="68" fill="#F3F4F6" font-family="JetBrains Mono" font-size="10">УЗ-ГЕНЕРАТОР</text>
+              <text x="30" y="86" fill="#9CA3AF" font-family="JetBrains Mono" font-size="9">ПОДСТРОЙКА РЕЗОНАНСА</text>
+
+              <line x1="142" y1="74" x2="188" y2="74" stroke="#38BDF8" stroke-width="1.6"/>
+              <polygon points="188,70 196,74 188,78" fill="#38BDF8"/>
+
+              <rect x="196" y="26" width="204" height="106" fill="rgba(56,189,248,0.08)" stroke="#F3F4F6" stroke-width="1.4"/>
+              <text x="210" y="48" fill="#38BDF8" font-family="JetBrains Mono" font-size="10">РАБОЧАЯ ВАННА / КАМЕРА</text>
+              <rect x="220" y="60" width="156" height="44" fill="none" stroke="#F59E0B" stroke-dasharray="4 3" stroke-width="1.1"/>
+              <text x="242" y="86" fill="#F59E0B" font-family="JetBrains Mono" font-size="9">КОРЗИНА С ДЕТАЛЯМИ</text>
+
+              <rect x="214" y="132" width="44" height="22" fill="#161B22" stroke="#F59E0B" stroke-width="1.2"/>
+              <rect x="276" y="132" width="44" height="22" fill="#161B22" stroke="#F59E0B" stroke-width="1.2"/>
+              <rect x="338" y="132" width="44" height="22" fill="#161B22" stroke="#F59E0B" stroke-width="1.2"/>
+              <text x="214" y="174" fill="#9CA3AF" font-family="JetBrains Mono" font-size="9">УЛЬТРАЗВУКОВЫЕ ИЗЛУЧАТЕЛИ</text>
+            </svg>
+            <p style="font-size:0.82rem">Конструкция корпуса, материал ванны и схема размещения излучателей определяются условиями эксплуатации и типом обрабатываемых деталей.</p>
+          </div>
+        </div>
+
+        <!-- TAB 3: ELECTROTHERMAL -->
+        <div class="equip-panel" data-equip-panel="thermo">
+          <div class="panel">
+            <div class="panel-header">
+              <span class="mono text-amber" style="font-size:0.78rem">ЭЛЕКТРОТЕРМИЯ // ПРОМЫШЛЕННЫЙ НАГРЕВ</span>
+              <span class="tag">Под задачу заказчика</span>
+            </div>
+            <div class="panel-body" style="display:flex;flex-direction:column;gap:14px">
+              <h3>Электротермическое оборудование</h3>
+              <p>Промышленные нагревательные комплексы и специализированные электротермические узлы для отпуска, нормализации, сушки и термической подготовки деталей на машиностроительных и ремонтных предприятиях.</p>
+              <div class="tech-table-wrap">
+                <table class="tech-table">
+                  <tbody>
+                    <tr><th>Температурный режим</th><td class="mono">По регламенту термообработки ТЗ</td></tr>
+                    <tr><th>Рабочее пространство</th><td>Проектируется под габариты садки заказчика</td></tr>
+                    <tr><th>Автоматика</th><td>Терморегуляция, программируемые выдержки, защита от перегрева</td></tr>
+                    <tr><th>Исполнение</th><td>Единичное и серийное производство</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm" style="align-self:flex-start" data-add-tz-cat="Оборудование" data-add-tz-title="Электротермическое оборудование" data-add-tz-details="Рабочая камера и температурный график — по опросному листу">+ В бланк ТЗ</button>
+            </div>
+          </div>
+
+          <div class="diagram-frame">
+            <span class="mono text-blue" style="font-size:0.74rem">СТРУКТУРНАЯ СХЕМА ЭЛЕКТРОТЕРМИЧЕСКОГО УЗЛА</span>
+            <svg viewBox="0 0 420 230" width="100%" aria-hidden="true">
+              <rect x="20" y="32" width="144" height="148" fill="#161B22" stroke="#38BDF8" stroke-width="1.3"/>
+              <text x="34" y="58" fill="#38BDF8" font-family="JetBrains Mono" font-size="10">СИЛОВОЙ ШКАФ</text>
+              <text x="34" y="76" fill="#9CA3AF" font-family="JetBrains Mono" font-size="9">РЕГУЛЯТОР ТЕМПЕРАТУРЫ</text>
+              <text x="34" y="94" fill="#9CA3AF" font-family="JetBrains Mono" font-size="9">КОНТРОЛЬ ТЕРМОПАР</text>
+              <text x="34" y="112" fill="#9CA3AF" font-family="JetBrains Mono" font-size="9">ПРОФИЛЬ НАГРЕВА</text>
+
+              <line x1="164" y1="86" x2="210" y2="86" stroke="#F59E0B" stroke-width="1.6"/>
+              <line x1="210" y1="128" x2="164" y2="128" stroke="#38BDF8" stroke-dasharray="4 3" stroke-width="1.3"/>
+
+              <rect x="210" y="32" width="190" height="148" fill="rgba(245,158,11,0.08)" stroke="#F59E0B" stroke-width="1.5"/>
+              <rect x="228" y="50" width="154" height="112" fill="#0E1116" stroke="#2A323D" stroke-width="1.2"/>
+              <text x="242" y="84" fill="#F59E0B" font-family="JetBrains Mono" font-size="10">НАГРЕВАТЕЛЬНАЯ</text>
+              <text x="242" y="102" fill="#F59E0B" font-family="JetBrains Mono" font-size="10">КАМЕРА / САДКА</text>
+              <text x="242" y="128" fill="#9CA3AF" font-family="JetBrains Mono" font-size="9">ТЕПЛОИЗОЛЯЦИЯ И ТЭНЫ</text>
+            </svg>
+            <p style="font-size:0.82rem">Точная компоновка и энергопотребление рассчитываются в ПТО на основании заполненного опросного листа.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP-BY-STEP QUESTIONNAIRE CONFIGURATOR -->
+    <section class="section" id="configurator">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__left">
+            <span class="section-index">02 // КОНФИГУРАТОР ОПРОСНОГО ЛИСТА</span>
+            <h2>Пошаговый подбор конфигурации оборудования</h2>
+            <p>Заполните 4 шага — система сформирует структурированный опросный лист, сохранит его в бланк ТЗ и подготовит чистую печатную форму А4.</p>
+          </div>
+        </div>
+
+        <div class="panel" id="equip-wizard">
+          <div class="wizard-steps">
+            <button type="button" class="wizard-step-tab is-active" data-wstep="1">ШАГ 01 // Тип и задача</button>
+            <button type="button" class="wizard-step-tab" data-wstep="2">ШАГ 02 // Изделие и среда</button>
+            <button type="button" class="wizard-step-tab" data-wstep="3">ШАГ 03 // Условия и опции</button>
+            <button type="button" class="wizard-step-tab" data-wstep="4">ШАГ 04 // Итоговый лист</button>
+          </div>
+
+          <div class="panel-body">
+            <!-- Step 1 -->
+            <div class="wizard-pane is-active" data-wpane="1">
+              <div class="field-label" style="margin-bottom:10px">Выберите направление оборудования</div>
+              <div class="wizard-options" style="margin-bottom:18px">
+                <label class="radio-card">
+                  <div style="display:flex;align-items:center;gap:8px"><input type="radio" name="w-type" value="Установка индукционного нагрева ТВЧ" checked> <strong>Установка ТВЧ</strong></div>
+                  <span style="font-size:0.8rem;color:var(--text-secondary)">Закалка, пайка, нагрев под ковку, термопосадка</span>
+                </label>
+                <label class="radio-card">
+                  <div style="display:flex;align-items:center;gap:8px"><input type="radio" name="w-type" value="Ультразвуковое оборудование (УЗ)"> <strong>Оборудование УЗ</strong></div>
+                  <span style="font-size:0.8rem;color:var(--text-secondary)">Промышленная ультразвуковая очистка и обработка</span>
+                </label>
+                <label class="radio-card">
+                  <div style="display:flex;align-items:center;gap:8px"><input type="radio" name="w-type" value="Электротермическое оборудование"> <strong>Электротермия</strong></div>
+                  <span style="font-size:0.8rem;color:var(--text-secondary)">Отпуск, сушка, термическая подготовка садки</span>
+                </label>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="w-process">Опишите технологическую операцию</label>
+                <input class="input" id="w-process" placeholder="Например: поверхностная закалка шеек валов / очистка корпусных деталей от масла">
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="wizard-pane" data-wpane="2">
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+                <div class="field-group">
+                  <label class="field-label" for="w-material">Материал изделия / рабочая среда</label>
+                  <input class="input" id="w-material" placeholder="Например: Сталь 40Х / водно-щелочной раствор">
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-dims">Габариты и масса обрабатываемых деталей</label>
+                  <input class="input" id="w-dims" placeholder="Укажите ориентировочные размеры по чертежу">
+                </div>
+              </div>
+              <div class="field-label" style="margin:16px 0 8px">Режим эксплуатации оборудования</div>
+              <div class="wizard-options">
+                <label class="radio-card">
+                  <div style="display:flex;align-items:center;gap:8px"><input type="radio" name="w-duty" value="Периодический (единичный / ремонтный участок)" checked> <strong>Периодический</strong></div>
+                  <span style="font-size:0.8rem;color:var(--text-secondary)">Ремонтное или единичное производство</span>
+                </label>
+                <label class="radio-card">
+                  <div style="display:flex;align-items:center;gap:8px"><input type="radio" name="w-duty" value="Сменный серийный (1–2 смены)"> <strong>Серийный (1–2 смены)</strong></div>
+                  <span style="font-size:0.8rem;color:var(--text-secondary)">Стабильная повторяемость технологического цикла</span>
+                </label>
+                <label class="radio-card">
+                  <div style="display:flex;align-items:center;gap:8px"><input type="radio" name="w-duty" value="Интеграция в поточную линию"> <strong>В составе линии</strong></div>
+                  <span style="font-size:0.8rem;color:var(--text-secondary)">Требуется увязка с внешним управлением</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="wizard-pane" data-wpane="3">
+              <div class="field-label" style="margin-bottom:8px">Охлаждение и энергообеспечение участка</div>
+              <div class="wizard-options" style="margin-bottom:16px">
+                <label class="radio-card">
+                  <div style="display:flex;align-items:center;gap:8px"><input type="radio" name="w-cooling" value="Автономный замкнутый контур охлаждения" checked> <strong>Автономный контур</strong></div>
+                  <span style="font-size:0.8rem;color:var(--text-secondary)">Станция охлаждения в составе поставки</span>
+                </label>
+                <label class="radio-card">
+                  <div style="display:flex;align-items:center;gap:8px"><input type="radio" name="w-cooling" value="Подключение к цеховой оборотной воде"> <strong>Цеховая вода</strong></div>
+                  <span style="font-size:0.8rem;color:var(--text-secondary)">Имеется существующая магистраль охлаждения</span>
+                </label>
+                <label class="radio-card">
+                  <div style="display:flex;align-items:center;gap:8px"><input type="radio" name="w-cooling" value="Воздушное / не требуется (для УЗ и электротермии)"> <strong>Не требуется</strong></div>
+                  <span style="font-size:0.8rem;color:var(--text-secondary)">Определяется типом установки</span>
+                </label>
+              </div>
+
+              <div class="field-label" style="margin-bottom:8px">Дополнительные требования к комплектации</div>
+              <div style="display:flex;flex-wrap:wrap;gap:14px;margin-bottom:16px">
+                <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.88rem"><input type="checkbox" name="w-opts" value="Комплект сменных индукторов / оснастки"> Сменные индукторы / корзины</label>
+                <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.88rem"><input type="checkbox" name="w-opts" value="Контроль температуры (пирометр / термопара)"> Контроль температуры</label>
+                <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.88rem"><input type="checkbox" name="w-opts" value="Пусконаладка и инструктаж персонала"> Шеф-монтаж / пусконаладка</label>
+                <label style="display:inline-flex;align-items:center;gap:8px;font-size:0.88rem"><input type="checkbox" name="w-opts" value="Комплект ЗИП и паспорт изделия"> ЗИП и паспортная документация</label>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="w-notes">Дополнительные примечания для инженеров ПТО</label>
+                <textarea class="textarea" id="w-notes" placeholder="Условия размещения в цехе, ограничения по питающей сети, сроки поставки..."></textarea>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="wizard-pane" data-wpane="4">
+              <div id="wiz-summary" style="margin-bottom:16px"></div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap">
+                <button type="button" class="btn btn--primary btn--sm" id="wiz-save-tz">Сохранить опросный лист в бланк ТЗ</button>
+                <button type="button" class="btn btn--secondary btn--sm" id="wiz-print">Печать бланка А4 (PDF)</button>
+                <a href="contacts.html#rfq-section" class="btn btn--ghost btn--sm">Перейти к отправке в ПТО →</a>
+              </div>
+            </div>
+
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:14px;border-top:1px solid var(--border-subtle)">
+              <button type="button" class="btn btn--secondary btn--sm" id="wiz-prev">← Назад</button>
+              <button type="button" class="btn btn--primary btn--sm" id="wiz-next">Далее →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand__name" style="margin-bottom:6px">ООО «РЕМЭНЕРГОМАШ»</div>
+          <p style="font-size:0.84rem;margin-bottom:12px">
+            Машиностроительное предприятие в г. Барнаул (Алтайский край). Изготовление деталей, валов и сборочных узлов по КД заказчика; выпуск оборудования ТВЧ, ультразвукового и электротермического назначения.
+          </p>
+          <div class="mono text-muted" style="font-size:0.75rem">
+            ИНН 2224164175 | ОГРН 1132224007574 | ОКВЭД 28.29
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-title">Разделы</div>
+          <ul class="footer-list">
+            <li><a href="index.html">О заводе и 3D-стенд</a></li>
+            <li><a href="machining.html">Механообработка по КД</a></li>
+            <li><a href="equipment.html">Оборудование ТВЧ и УЗ</a></li>
+            <li><a href="quality.html">Процесс и ОТК</a></li>
+            <li><a href="contacts.html">Контакты и ПТО</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Площадки (г. Барнаул)</div>
+          <ul class="footer-list">
+            <li><span class="text-muted mono" style="font-size:0.72rem">ОФИС И ПТО:</span><br>ул. П. С. Кулагина, зд. 28, офис 555</li>
+            <li><span class="text-muted mono" style="font-size:0.72rem">ПРОИЗВОДСТВО:</span><br>ул. П. С. Кулагина, 28/7А</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Связь с ПТО</div>
+          <ul class="footer-list">
+            <li><a href="tel:+73852529020" class="mono text-amber" style="font-size:1rem;font-weight:600">+7 (3852) 52-90-20</a></li>
+            <li>Работа с ответственными промышленными заказами и ОПК (по открытой части документации).</li>
+            <li style="margin-top:6px"><button type="button" class="btn btn--secondary btn--xs" data-open-kd-modal>Направить КД</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom__row">
+          <span>© ООО «Ремэнергомаш», г. Барнаул</span>
+          <span>Единичное и серийное производство по КД заказчика</span>
+        </div>
+        <div class="footer-disclaimer">
+          Сведения, размещённые на сайте, носят справочный информационный характер до финального утверждения технической и коммерческой документации руководством ООО «Ремэнергомаш». Параметры обработки, точность и комплектация определяются исключительно по КД и ТЗ заказчика.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/tools.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

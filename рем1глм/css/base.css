@@ -1,0 +1,207 @@
+/* ============================================================
+   REMENERGOMASH · base — ресет, типографика, контролы
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box;}
+html,body{
+  overflow-x:clip;           /* жёсткая фиксация границ экрана */
+  max-width:100%;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font:400 1rem/1.62 var(--font-body);
+  font-size:16.5px;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img,svg,canvas,video{display:block;max-width:100%;}
+button{font:inherit;color:inherit;}
+a{color:inherit;}
+::selection{background:var(--copper);color:#fff;}
+:focus-visible{outline:2px solid var(--steel);outline-offset:2px;border-radius:2px;}
+.theme-dark :focus-visible{outline-color:var(--copper-2);}
+
+h1,h2,h3,h4{
+  font-family:var(--font-display);
+  font-weight:600;
+  line-height:1.12;
+  letter-spacing:-.01em;
+  margin:0 0 .55em;
+  text-wrap:balance;
+}
+h1{font-size:var(--fs-h1);}
+h2{font-size:var(--fs-h2);}
+h3{font-size:var(--fs-h3);}
+h4{font-size:1.06rem;}
+p{margin:0 0 1em;}
+p:last-child{margin-bottom:0;}
+.lead{font-size:var(--fs-lead);color:var(--ink-soft);line-height:1.6;}
+.theme-dark .lead{color:#B9BEC7;}
+strong{font-weight:600;}
+
+/* микро-подпись: индексы разделов, метки осей и единиц */
+.lbl{
+  font-family:var(--font-mono);
+  font-size:.72rem;
+  font-weight:500;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--ink-fade);
+}
+.lbl--copper{color:var(--copper);}
+.lbl--steel{color:var(--steel);}
+.lbl--light{color:#8F96A3;}
+.mono{font-family:var(--font-mono);}
+.num{font-variant-numeric:tabular-nums;}
+
+/* тонкая инженерная линейка-разделитель */
+.rule{border:0;border-top:1px solid var(--line);margin:var(--gap-5) 0;}
+
+/* ---------- контейнер ---------- */
+.container{
+  width:min(var(--w-container),100% - clamp(2.2rem,6vw,7rem));
+  margin-inline:auto;
+  max-width:100%;
+}
+
+/* ---------- кнопки ---------- */
+.btn{
+  --btn-bg:transparent;
+  display:inline-flex;align-items:center;gap:.55em;
+  padding:.72em 1.35em;
+  border:1px solid transparent;
+  border-radius:var(--radius);
+  background:var(--btn-bg);
+  font:500 .93rem/1 var(--font-body);
+  letter-spacing:.01em;
+  cursor:pointer;
+  text-decoration:none;white-space:nowrap;
+  transition:background var(--t-fast) var(--ease-out),
+             border-color var(--t-fast) var(--ease-out),
+             color var(--t-fast) var(--ease-out),
+             transform var(--t-fast) var(--ease-out),
+             box-shadow var(--t-fast) var(--ease-out);
+  -webkit-user-select:none;user-select:none;
+}
+.btn:active{transform:translateY(1px);}
+.btn--sm{padding:.5em .95em;font-size:.84rem;}
+.btn--block{width:100%;justify-content:center;}
+.btn--copper{--btn-bg:var(--copper);border-color:var(--copper);color:#fff;}
+.btn--copper:hover{background:var(--copper-2);border-color:var(--copper-2);}
+.btn--ink{--btn-bg:var(--ink);border-color:var(--ink);color:#F5F3EE;}
+.btn--ink:hover{background:#2A303B;border-color:#2A303B;}
+.btn--ghost{border-color:var(--line-strong);color:var(--ink);}
+.btn--ghost:hover{border-color:var(--ink);background:rgba(22,25,30,.04);}
+.btn--ghost-light{border-color:var(--line-dark-2);color:#E8E6DF;}
+.btn--ghost-light:hover{border-color:#6A7383;background:rgba(255,255,255,.05);}
+.btn--steel{--btn-bg:var(--steel);border-color:var(--steel);color:#fff;}
+.btn--steel:hover{background:var(--steel-soft);border-color:var(--steel-soft);}
+/* кнопка-компакт для таблиц и панелей инструментов */
+.btn--tool{
+  padding:.42em .8em;font-size:.8rem;
+  font-family:var(--font-mono);letter-spacing:.04em;
+  border-color:var(--line-strong);color:var(--ink-soft);
+}
+.btn--tool:hover{border-color:var(--ink);color:var(--ink);}
+.btn--tool.is-on{background:var(--ink);border-color:var(--ink);color:#F5F3EE;}
+
+/* ---------- формы ---------- */
+.field{display:flex;flex-direction:column;gap:.4rem;min-width:0;}
+.field > label{font-family:var(--font-mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-fade);}
+.inp,select.inp,textarea.inp{
+  width:100%;
+  padding:.66em .85em;
+  font:400 .95rem/1.4 var(--font-body);
+  color:var(--ink);
+  background:var(--paper-2);
+  border:1px solid var(--line-strong);
+  border-radius:var(--radius);
+  transition:border-color var(--t-fast) var(--ease-out),box-shadow var(--t-fast) var(--ease-out);
+  color-scheme:light; /* выпадающий список — всегда читаемое светлое полотно */
+}
+.inp:hover{border-color:var(--ink-fade);}
+.inp:focus{outline:none;border-color:var(--steel);box-shadow:0 0 0 3px rgba(29,78,216,.14);}
+textarea.inp{resize:vertical;min-height:104px;}
+.field-hint{font-size:.78rem;color:var(--ink-fade);}
+
+/* тёмные панели (3D-стенд): контрастные контролы на графите */
+.theme-dark .inp,.theme-dark select.inp{
+  background:#1F242D;color:#EDEBE4;border-color:var(--line-dark-2);
+  color-scheme:dark;
+}
+.theme-dark .inp:focus{border-color:var(--copper-2);box-shadow:0 0 0 3px rgba(212,129,74,.2);}
+.theme-dark .field > label{color:#8F96A3;}
+
+/* чипы-переключатели (форматы файлов, опции) */
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  display:inline-flex;align-items:center;gap:.45em;
+  padding:.42em .8em;
+  border:1px solid var(--line-strong);border-radius:999px;
+  background:var(--paper-2);
+  font:500 .8rem/1 var(--font-mono);letter-spacing:.03em;
+  color:var(--ink-soft);
+  cursor:pointer;
+  transition:all var(--t-fast) var(--ease-out);
+}
+.chip:hover{border-color:var(--ink);}
+.chip input{position:absolute;opacity:0;pointer-events:none;}
+.chip.is-on{background:var(--ink);border-color:var(--ink);color:#F5F3EE;}
+.chip.is-on .chip__dot{background:var(--copper-2);}
+.chip__dot{width:.48em;height:.48em;border-radius:50%;background:var(--line-strong);flex:none;transition:background var(--t-fast) var(--ease-out);}
+
+/* ---------- таблицы ---------- */
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+table.tbl{
+  width:100%;min-width:560px;
+  border-collapse:collapse;
+  font-size:.9rem;
+}
+.tbl th{
+  font-family:var(--font-mono);font-weight:500;
+  font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-fade);
+  text-align:left;
+  padding:.6em .9em;
+  border-bottom:1px solid var(--ink);
+}
+.tbl td{padding:.62em .9em;border-bottom:1px solid var(--line);vertical-align:top;}
+.tbl tr:last-child td{border-bottom:0;}
+.tbl .num,.tbl td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums;}
+.tbl tbody tr{transition:background var(--t-fast) var(--ease-out);}
+.tbl tbody tr:hover{background:rgba(29,78,216,.045);}
+.tbl--dark th{color:#8F96A3;border-bottom-color:#4A5162;}
+.tbl--dark td{border-bottom-color:var(--line-dark);}
+
+/* ---------- статусные бейджи ---------- */
+.badge{
+  display:inline-flex;align-items:center;gap:.4em;
+  padding:.28em .65em;
+  border-radius:999px;
+  font:500 .72rem/1 var(--font-mono);letter-spacing:.05em;
+  border:1px solid var(--line-strong);color:var(--ink-soft);
+}
+.badge--ok{border-color:rgba(46,125,50,.4);color:var(--ok);background:rgba(46,125,50,.07);}
+.badge--off{color:var(--ink-fade);}
+.badge--copper{border-color:rgba(184,98,48,.45);color:var(--copper-deep);background:rgba(184,98,48,.08);}
+
+/* ---------- появление при скролле ---------- */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out);}
+.reveal.is-in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}}
+
+/* ---------- утилиты ---------- */
+.visually-hidden{
+  position:absolute;width:1px;height:1px;margin:-1px;
+  clip-path:inset(50%);overflow:hidden;white-space:nowrap;
+}
+.skip-link{
+  position:fixed;top:-60px;left:.8rem;z-index:calc(var(--z-toast) + 1);
+  padding:.6em 1em;background:var(--ink);color:#fff;border-radius:var(--radius);
+  text-decoration:none;transition:top var(--t-fast) var(--ease-out);
+}
+.skip-link:focus{top:.8rem;}

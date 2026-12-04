@@ -1,0 +1,91 @@
+/* ============================================================
+   REMENERGOMASH · print — бланк-спецификация А4
+   Экран: бланк скрыт. Печать: показывается только бланк.
+   ============================================================ */
+@media print{
+  @page{size:A4 portrait;margin:14mm 13mm 16mm;}
+  html,body{
+    overflow:visible!important;max-width:none!important;
+    background:#fff!important;color:#000!important;
+  }
+  /* скрываем интерфейс сайта целиком */
+  .site-head,.site-foot,.toast-zone,.tz-drawer,.tz-scrim,.modal,
+  .hero-split,.section,.page-hero,.stand,.opk-strip,
+  .skip-link,.reveal{display:none!important;}
+  .print-sheet{
+    display:block!important;
+    width:100%;max-width:none;
+    font:11pt/1.5 "Inter",Arial,sans-serif;
+    color:#000;
+  }
+  .print-sheet *{box-sizing:border-box;}
+
+  /* шапка бланка */
+  .print-sheet__head{
+    display:flex;justify-content:space-between;align-items:flex-end;gap:8mm;
+    border-bottom:2.5pt solid #000;
+    padding-bottom:4mm;margin-bottom:6mm;
+  }
+  .print-sheet__logo{
+    font-family:"Source Serif 4",Georgia,serif;
+    font-size:17pt;font-weight:600;letter-spacing:.06em;
+  }
+  .print-sheet__logo span{color:#B86230;}
+  .print-sheet__requisites{
+    font:8pt/1.6 "JetBrains Mono",Consolas,monospace;
+    text-align:right;color:#333;
+  }
+  .print-sheet h2{
+    font-family:"Source Serif 4",Georgia,serif;
+    font-size:14pt;margin:0 0 1.5mm;
+  }
+  .print-sheet .p-lbl{
+    font:8pt/1.4 "JetBrains Mono",Consolas,monospace;
+    letter-spacing:.14em;text-transform:uppercase;color:#555;
+    margin:0 0 5mm;
+  }
+  /* таблица спецификации */
+  .print-sheet table{
+    width:100%;border-collapse:collapse;
+    font:9.5pt/1.45 "Inter",Arial,sans-serif;
+    margin-bottom:6mm;
+  }
+  .print-sheet th{
+    font:7.5pt/1.3 "JetBrains Mono",Consolas,monospace;
+    letter-spacing:.08em;text-transform:uppercase;
+    text-align:left;color:#333;
+    border-bottom:1.2pt solid #000;
+    padding:2mm 2.5mm;
+  }
+  .print-sheet td{
+    border-bottom:.5pt solid #999;
+    padding:2.2mm 2.5mm;vertical-align:top;
+  }
+  .print-sheet td:first-child{width:8mm;color:#555;font-family:"JetBrains Mono",monospace;font-size:8.5pt;}
+  /* блок реквизитов обращения */
+  .print-sheet__block{
+    border:1pt solid #444;border-radius:2pt;
+    padding:3.5mm 4mm;margin-bottom:4.5mm;
+    page-break-inside:avoid;
+  }
+  .print-sheet__block h3{
+    font:8pt/1.4 "JetBrains Mono",Consolas,monospace;
+    letter-spacing:.12em;text-transform:uppercase;margin:0 0 2.5mm;color:#333;
+  }
+  .print-sheet__block p{margin:0 0 1.4mm;font-size:9.5pt;}
+  .print-sheet__block b{font-family:"JetBrains Mono",monospace;font-size:8.5pt;color:#333;}
+  .print-sheet__note{
+    font:7.5pt/1.6 "JetBrains Mono",Consolas,monospace;color:#666;
+    border-top:.5pt solid #999;padding-top:2.5mm;
+    margin-top:2mm;
+  }
+  .print-sheet__sign{
+    display:flex;justify-content:space-between;gap:10mm;
+    margin-top:9mm;
+    font:9pt/1.4 "Inter",Arial,sans-serif;
+  }
+  .print-sheet__sign div{
+    flex:1;border-bottom:.6pt solid #000;padding-bottom:6mm;
+  }
+  .print-sheet__sign span{font-size:7.5pt;color:#555;}
+}

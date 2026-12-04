@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Процесс и ОТК — контроль качества механообработки · Ремэнергомаш</title>
+  <meta name="description" content="Три рубежа контроля: входной, межоперационный и приёмочный. Интерактивный чек-лист готовности КД (ЕСКД: STEP, DXF, DWG, PDF) и табличный регламент работы с ответственными заказами.">
+  <meta property="og:title" content="Процесс и ОТК — Ремэнергомаш">
+  <meta property="og:description" content="Входной, межоперационный и приёмочный контроль. Чек-лист готовности КД и регламент ответственных заказов.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2316191E'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' font-weight='600' fill='%23D4814A' text-anchor='middle'%3E%D0%A0%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/scene.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body data-page="quality">
+<a class="skip-link" href="#main">К содержанию</a>
+
+<header class="site-head">
+  <div class="container site-head__bar">
+    <a class="logo" href="index.html" aria-label="Ремэнергомаш — на главную">
+      <span class="logo__text">РЕМ<b>ЭНЕРГО</b>МАШ</span>
+      <span class="logo__sub">Машиностроение · Барнаул</span>
+    </a>
+    <nav class="site-nav" aria-label="Разделы сайта">
+      <a data-nav="index" href="index.html">Главная</a>
+      <a data-nav="machining" href="machining.html">Механообработка</a>
+      <a data-nav="equipment" href="equipment.html">Оборудование</a>
+      <a data-nav="quality" href="quality.html">Процесс и ОТК</a>
+      <a data-nav="contacts" href="contacts.html">Контакты</a>
+    </nav>
+    <div class="head-actions">
+      <button class="btn btn--ghost-light btn--sm tz-btn" type="button" aria-label="Открыть Сборщик ТЗ">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/></svg>
+        <span class="tz-btn__label">Сборщик ТЗ</span>
+        <span class="tz-btn__count">0</span>
+      </button>
+      <button class="btn btn--copper btn--sm head-actions__kd" type="button" data-modal-open="kdModal">Передать КД</button>
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav">
+    <ul>
+      <li><a data-nav="index" href="index.html">Главная <span class="lbl">00</span></a></li>
+      <li><a data-nav="machining" href="machining.html">Механообработка <span class="lbl">01</span></a></li>
+      <li><a data-nav="equipment" href="equipment.html">Оборудование <span class="lbl">02</span></a></li>
+      <li><a data-nav="quality" href="quality.html">Процесс и ОТК <span class="lbl">03</span></a></li>
+      <li><a data-nav="contacts" href="contacts.html">Контакты <span class="lbl">04</span></a></li>
+    </ul>
+    <div class="mobile-nav__cta">
+      <button class="btn btn--copper btn--sm btn--block" type="button" data-modal-open="kdModal">Передать КД</button>
+      <a class="btn btn--ghost-light btn--sm btn--block" href="tel:+73852529020">+7 (3852) 52-90-20</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== шапка страницы ===== -->
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <div>
+        <p class="lbl lbl--copper" style="margin-bottom:.8rem">Раздел 03 · Процесс и качество</p>
+        <h1>Процесс и ОТК</h1>
+        <p class="lead">Три рубежа контроля на каждом заказе: входной — по документации и материалам, межоперационный — между переходами, приёмочный — по требованиям КД перед отгрузкой.</p>
+      </div>
+      <div class="page-hero__meta">
+        <span><b>Контроль</b> — входной · межоперационный · приёмочный</span>
+        <span><b>Критерии</b> — КД и ТУ заказчика</span>
+        <span><b>Результат</b> — протоколы и паспорт изделия</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== три рубежа контроля ===== -->
+  <section class="section container">
+    <div class="sec-head reveal">
+      <span class="sec-head__index">03.1 / КОНТРОЛЬ</span>
+      <div>
+        <h2>Три рубежа контроля</h2>
+        <p class="sec-head__lead">Схема без пустых рамок-заглушек: ниже — фактические точки контроля на каждом рубеже. Состав проверок по каждому заказу уточняется по КД.</p>
+      </div>
+    </div>
+    <div class="qc-flow reveal">
+      <div class="qc-stage qc-stage--in">
+        <p class="lbl">Рубеж 01</p>
+        <h3>Входной контроль</h3>
+        <ul>
+          <li>Комплектность КД: STEP, DXF/DWG, PDF</li>
+          <li>Материалы и заготовки — по спецификации</li>
+          <li>Сертификаты на металл и покупные</li>
+          <li>Проверка технологичности и запросов</li>
+        </ul>
+      </div>
+      <div class="qc-stage qc-stage--mid">
+        <p class="lbl">Рубеж 02</p>
+        <h3>Межоперационный контроль</h3>
+        <ul>
+          <li>Размеры между переходами — по маршруту</li>
+          <li>Контроль после термообработки ТВЧ</li>
+          <li>Привязка к базе: деталь ↔ наряд-заказ</li>
+          <li>Замеры зубчатых венцов и шлицев</li>
+        </ul>
+      </div>
+      <div class="qc-stage qc-stage--fin">
+        <p class="lbl">Рубеж 03</p>
+        <h3>Приёмочный контроль (ОТК)</h3>
+        <ul>
+          <li>Окончательный контроль по КД и ТУ</li>
+          <li>Шероховатость и внешний вид поверхностей</li>
+          <li>Комплектность, упаковка, маркировка</li>
+          <li>Паспорт и протоколы — с изделием</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== чек-лист готовности КД ===== -->
+  <section class="section section--paper2">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-head__index">03.2 / ИНСТРУМЕНТ</span>
+        <div>
+          <h2>Чек-лист готовности КД</h2>
+          <p class="sec-head__lead">Отметьте, что уже есть в вашей документации (ЕСКД: STEP, DXF, DWG, PDF). Пропуски попадут в ТЗ — закроем их до запуска заказа.</p>
+        </div>
+      </div>
+      <div class="tool-panel reveal" id="kdCheck">
+        <div class="tool-panel__head">
+          <div><span class="lbl lbl--copper">Самопроверка</span><h3>Комплект документации</h3></div>
+          <span class="badge">10 пунктов</span>
+        </div>
+        <div class="tool-panel__body">
+          <div class="check-list"></div>
+          <div class="check-meter">
+            <b class="check-meter__num">0 / 10 · 0%</b>
+            <div class="check-meter__bar"><i class="check-meter__fill"></i></div>
+            <span class="check-meter__hint" style="font-size:.8rem;color:var(--ink-fade);flex-basis:100%">Отметьте имеющиеся позиции.</span>
+          </div>
+          <div><button class="btn btn--copper btn--sm check-to-tz" type="button">Передать результаты в ТЗ</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== регламент ответственных заказов ===== -->
+  <section class="section container" id="reglament">
+    <div class="sec-head reveal">
+      <span class="sec-head__index">03.3 / РЕГЛАМЕНТ</span>
+      <div>
+        <h2>Регламент работы с ответственными заказами</h2>
+        <p class="sec-head__lead">Единый порядок для промышленных и ответственных заказов, включая ОПК по открытой технической части. Закрытые и секретные сведения не запрашиваем и не обрабатываем.</p>
+      </div>
+    </div>
+    <div class="tbl-wrap reveal">
+      <table class="tbl">
+        <thead>
+          <tr><th>Этап</th><th>Содержание</th><th>Документы</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="num">01</td><td><strong>Запрос и документация</strong> — приём КД только в открытой части, фиксация форматов (STEP, DXF, DWG, PDF)</td><td>опись полученных файлов</td></tr>
+          <tr><td class="num">02</td><td><strong>Оценка технологичности</strong> — анализ маршрута, материалов, оснастки; запросы по неясностям КД</td><td>лист замечаний</td></tr>
+          <tr><td class="num">03</td><td><strong>Договор</strong> — объём, сроки, порядок приёмки и порядок передачи КД</td><td>договор, спецификация</td></tr>
+          <tr><td class="num">04</td><td><strong>Материалы</strong> — закупка по спецификации заказчика, входной контроль с сертификатами</td><td>сертификаты, протокол входного</td></tr>
+          <tr><td class="num">05</td><td><strong>Производство</strong> — межоперационный контроль по маршруту, термообработка ТВЧ по режимам КД</td><td>наряд-заказы, карты контроля</td></tr>
+          <tr><td class="num">06</td><td><strong>Приёмочный контроль</strong> — окончательная проверка по КД и ТУ, замеры ответственных поверхностей</td><td>протокол ОТК, паспорт</td></tr>
+          <tr><td class="num">07</td><td><strong>Отгрузка</strong> — упаковка, маркировка, комплект документов получателю</td><td>упаковочный лист, ПС</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="opk-strip reveal" style="margin-top:var(--gap-4)">
+      <p><strong>Ограничение по ОПК.</strong> Работы по оборонной продукции ведутся строго в открытой технической части — без запроса закрытых, секретных и гостайны. Для остальных промышленных заказов действует общий регламент выше.</p>
+      <a class="btn btn--ghost btn--sm" href="contacts.html">Обсудить в ПТО</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container site-foot__grid">
+    <div class="foot-col foot-about">
+      <a class="logo" href="index.html">
+        <span class="logo__text">РЕМ<b>ЭНЕРГО</b>МАШ</span>
+        <span class="logo__sub">Машиностроение · Барнаул</span>
+      </a>
+      <p>ООО «Ремэнергомаш» — механообработка металлов по КД заказчика и разработка промышленного оборудования: высокочастотного, ультразвукового и электротермического. Единичное и серийное производство.</p>
+    </div>
+    <nav class="foot-col" aria-label="Карта сайта">
+      <h4>Разделы</h4>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="machining.html">Механообработка по КД</a></li>
+        <li><a href="equipment.html">Оборудование ТВЧ и УЗ</a></li>
+        <li><a href="quality.html">Процесс и ОТК</a></li>
+        <li><a href="contacts.html">Контакты и ПТО</a></li>
+      </ul>
+    </nav>
+    <div class="foot-col">
+      <h4>Контакты</h4>
+      <ul>
+        <li><a href="tel:+73852529020">+7 (3852) 52-90-20</a></li>
+        <li>Офис и ПТО — ул. П. С. Кулагина, зд. 28, офис 555</li>
+        <li>Площадка — ул. П. С. Кулагина, 28/7А</li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Реквизиты</h4>
+      <ul class="mono" style="font-size:.8rem;line-height:1.9">
+        <li>ИНН 2224164175</li>
+        <li>ОГРН 1132224007574</li>
+        <li>ОКВЭД 28.29</li>
+        <li>г. Барнаул, Алтайский край</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container site-foot__bottom">
+    <span>© ООО «Ремэнергомаш» · Барнаул</span>
+    <span class="site-foot__note">Сведения на сайте носят справочный характер и приводятся до финального утверждения владельцем предприятия. Для юридически значимых документов запрашивайте актуальные реквизиты у ПТО.</span>
+  </div>
+</footer>
+
+<div class="tz-scrim"></div>
+<aside class="tz-drawer" aria-label="Сборщик ТЗ">
+  <div class="tz-drawer__head">
+    <div>
+      <span class="lbl lbl--light">Черновик запроса</span>
+      <h3 style="margin:.2rem 0 0">Сборщик ТЗ</h3>
+    </div>
+    <button class="modal__close tz-drawer__close" type="button" aria-label="Закрыть панель">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="tz-drawer__list"></div>
+  <div class="tz-drawer__foot">
+    <div class="btn-row">
+      <button class="btn btn--ink btn--sm" type="button" data-tz-action="copy">Скопировать</button>
+      <button class="btn btn--ink btn--sm" type="button" data-tz-action="download">Скачать .txt</button>
+      <button class="btn btn--steel btn--sm" type="button" data-tz-action="print">Печать А4</button>
+      <button class="btn btn--ghost btn--sm" type="button" data-tz-action="clear">Очистить</button>
+    </div>
+  </div>
+</aside>
+
+<div class="modal" id="kdModal" role="dialog" aria-modal="true" aria-labelledby="kdTitle">
+  <div class="modal__backdrop"></div>
+  <div class="modal__box">
+    <div class="modal__head">
+      <div>
+        <span class="lbl lbl--copper">КД · документация</span>
+        <h3 id="kdTitle">Передать КД</h3>
+      </div>
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <form>
+      <div class="modal__body">
+        <div class="field">
+          <label for="kdName">Имя и организация</label>
+          <input class="inp" id="kdName" name="kd-name" type="text" autocomplete="name" placeholder="Как к вам обращаться">
+        </div>
+        <div class="field">
+          <label for="kdPhone">Телефон для связи</label>
+          <input class="inp" id="kdPhone" name="kd-phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__">
+        </div>
+        <div class="field">
+          <span style="font-family:var(--font-mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-fade)">Форматы файлов КД</span>
+          <div class="chips kd-formats"></div>
+        </div>
+        <div class="field">
+          <label for="kdMsg">Комментарий</label>
+          <textarea class="inp" id="kdMsg" name="kd-msg" placeholder="Детали, объёмы, сроки — одним сообщением"></textarea>
+        </div>
+      </div>
+      <div class="modal__foot">
+        <button class="btn btn--copper" type="submit">Включить в Сборщик ТЗ</button>
+        <button class="btn btn--ghost" type="button" data-modal-close>Отмена</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast-zone" aria-live="polite"></div>
+
+<noscript><div style="padding:1rem;text-align:center;font-family:monospace">Для интерактивных инструментов и 3D-стенда включите JavaScript. Контактный телефон: +7 (3852) 52-90-20.</div></noscript>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/tz-builder.js"></script>
+<script src="js/tools.js"></script>
+<script>REM.tools.initAll();</script>
+</body>
+</html>

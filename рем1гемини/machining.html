@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Механообработка по КД — ООО «Ремэнергомаш» (Барнаул)</title>
+  <meta name="description" content="Каталог операций механообработки ООО Ремэнергомаш: токарно-фрезерная ЧПУ, зуборезные работы, валы и корпуса, закалка ТВЧ, шлифовка и калькулятор массы металла.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/scene.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand" aria-label="ООО Ремэнергомаш — на главную">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" stroke="#38BDF8" stroke-width="1.4"/>
+            <circle cx="12" cy="12" r="4.5" stroke="#F59E0B" stroke-width="1.8"/>
+            <line x1="12" y1="2" x2="12" y2="6" stroke="#F3F4F6" stroke-width="1.4"/>
+            <line x1="12" y1="18" x2="12" y2="22" stroke="#F3F4F6" stroke-width="1.4"/>
+            <line x1="2" y1="12" x2="6" y2="12" stroke="#F3F4F6" stroke-width="1.4"/>
+            <line x1="18" y1="12" x2="22" y2="12" stroke="#F3F4F6" stroke-width="1.4"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">РЕМЭНЕРГОМАШ</span>
+          <span class="brand__sub">БАРНАУЛ // ОКВЭД 28.29</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="index.html" class="site-nav__link">О заводе</a>
+        <a href="machining.html" class="site-nav__link is-active" aria-current="page">Механообработка</a>
+        <a href="equipment.html" class="site-nav__link">Оборудование ТВЧ и УЗ</a>
+        <a href="quality.html" class="site-nav__link">Процесс и ОТК</a>
+        <a href="contacts.html" class="site-nav__link">Контакты и ПТО</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="kbd-trigger" data-open-palette title="Быстрый поиск по разделам">
+          <span>Поиск</span>
+          <span class="kbd-badge">Ctrl+K</span>
+        </button>
+        <button type="button" class="tz-trigger" data-open-tz title="Сборщик ТЗ">
+          <span>ТЗ</span>
+          <span class="tz-count" data-tz-count data-count="0">0</span>
+        </button>
+        <button type="button" class="btn btn--primary btn--sm header-cta-desktop" data-open-kd-modal>
+          Передать КД
+        </button>
+        <button type="button" class="menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-label="Меню">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+            <line x1="2" y1="4.5" x2="16" y2="4.5" stroke="#F3F4F6" stroke-width="1.5"/>
+            <line x1="2" y1="9" x2="16" y2="9" stroke="#F3F4F6" stroke-width="1.5"/>
+            <line x1="2" y1="13.5" x2="16" y2="13.5" stroke="#F3F4F6" stroke-width="1.5"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню">
+    <div class="mobile-nav__links">
+      <a href="index.html" class="mobile-nav__link">О заводе</a>
+      <a href="machining.html" class="mobile-nav__link is-active">Механообработка</a>
+      <a href="equipment.html" class="mobile-nav__link">Оборудование ТВЧ и УЗ</a>
+      <a href="quality.html" class="mobile-nav__link">Процесс и ОТК</a>
+      <a href="contacts.html" class="mobile-nav__link">Контакты и ПТО</a>
+    </div>
+    <button type="button" class="btn btn--primary btn--sm" style="width:100%" data-open-kd-modal>Передать КД в ПТО</button>
+  </nav>
+
+  <main>
+    <div class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Главная</a> <span>/</span> <span>Механообработка по КД</span></div>
+        <div class="page-banner__grid">
+          <div>
+            <h1>Механообработка деталей и узлов по КД</h1>
+            <p style="max-width:68ch;margin-top:8px">
+              Полный перечень механических и термических операций по чертежам и 3D-моделям заказчика. Допуски, квалитеты, материалы и габариты принимаются в работу строго по КД.
+            </p>
+            <div class="page-banner__meta">
+              <span class="tag tag--amber">По КД заказчика</span>
+              <span class="tag tag--blue">Единичное и серийное производство</span>
+              <span class="tag">Форматы: STEP, DXF, DWG, PDF</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <a href="#mass-calc" class="btn btn--secondary btn--sm">Калькулятор массы</a>
+            <button type="button" class="btn btn--primary btn--sm" data-open-kd-modal>Отправить КД на расчёт</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- OPERATIONS ENGINEERING CATALOG -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__left">
+            <span class="section-index">01 // КАТАЛОГ ОПЕРАЦИЙ</span>
+            <h2>Технологические участки механообработки</h2>
+          </div>
+        </div>
+
+        <div class="ops-list">
+          <!-- OP 1: CNC Turning & Milling -->
+          <article class="op-card" id="op-cnc">
+            <div class="op-card__main">
+              <div class="op-card__blueprint">
+                <span class="mono text-blue" style="font-size:0.7rem">СХЕМА // МЕХ-01</span>
+                <svg viewBox="0 0 200 120" aria-hidden="true">
+                  <line x1="12" y1="60" x2="188" y2="60" stroke="#38BDF8" stroke-dasharray="8 3 2 3" stroke-width="1"/>
+                  <path d="M26 40 H70 V26 H132 V36 H172 V84 H132 V94 H70 V80 H26 Z" fill="rgba(56,189,248,0.08)" stroke="#F3F4F6" stroke-width="1.5"/>
+                  <line x1="70" y1="26" x2="70" y2="94" stroke="#9CA3AF" stroke-width="0.9"/>
+                  <line x1="132" y1="26" x2="132" y2="94" stroke="#9CA3AF" stroke-width="0.9"/>
+                  <path d="M148 16 L138 28 H158 Z" fill="none" stroke="#F59E0B" stroke-width="1.2"/>
+                  <text x="14" y="18" fill="#F59E0B" font-family="JetBrains Mono" font-size="9">CNC // X-Z-C</text>
+                </svg>
+                <span class="mono text-muted" style="font-size:0.68rem">Токарно-фрезерная обработка</span>
+              </div>
+              <div class="op-card__content">
+                <div class="op-card__head">
+                  <div>
+                    <span class="mono text-amber" style="font-size:0.74rem">ОПЕРАЦИЯ 01</span>
+                    <h3>Токарно-фрезерная обработка ЧПУ</h3>
+                  </div>
+                  <span class="tag">Единичное / серийное</span>
+                </div>
+                <p>Изготовление тел вращения, фланцев, втулок, переходников, штуцеров, крышек и сложнопрофильных деталей со смещёнными отверстиями, лысками, пазами и резьбами.</p>
+                <div class="op-card__specs-row">
+                  <div><div class="hero-spec-label">Точность и шероховатость</div><div class="mono" style="font-size:0.82rem">По КД заказчика</div></div>
+                  <div><div class="hero-spec-label">Материалы</div><div class="mono" style="font-size:0.82rem">Стали, нержавейка, цветмет</div></div>
+                  <div><div class="hero-spec-label">Исходные данные</div><div class="mono" style="font-size:0.82rem">Чертёж ЕСКД + STEP</div></div>
+                </div>
+                <div class="op-card__actions">
+                  <button type="button" class="btn btn--secondary btn--sm" data-toggle-op>Техническая спецификация</button>
+                  <button type="button" class="btn btn--ghost btn--sm" data-add-tz-cat="Механообработка" data-add-tz-title="Токарно-фрезерная обработка ЧПУ" data-add-tz-details="По КД заказчика (единичное/серийное производство)">+ Добавить в бланк ТЗ</button>
+                </div>
+              </div>
+            </div>
+            <div class="op-card__details">
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;font-size:0.86rem">
+                <div>
+                  <strong class="mono text-blue" style="font-size:0.75rem">ВЫПОЛНЯЕМЫЕ ПЕРЕХОДЫ</strong>
+                  <p style="margin-top:6px">Наружное и внутреннее точение, расточка соосных отверстий, торцевание, нарезание наружных и внутренних резьб, фрезерование плоскостей, уступов, карманов и координатная сверловка.</p>
+                </div>
+                <div>
+                  <strong class="mono text-blue" style="font-size:0.75rem">УСЛОВИЯ ПРИЁМА ЗАКАЗА</strong>
+                  <p style="margin-top:6px">Работа из давальческого сырья или материала предприятия. Технологический маршрут, оснастка и перечень контрольных размеров согласовываются с ПТО после рассмотрения КД.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- OP 2: Gear & Spline -->
+          <article class="op-card" id="op-gear">
+            <div class="op-card__main">
+              <div class="op-card__blueprint">
+                <span class="mono text-blue" style="font-size:0.7rem">СХЕМА // МЕХ-02</span>
+                <svg viewBox="0 0 200 120" aria-hidden="true">
+                  <circle cx="100" cy="60" r="38" fill="rgba(56,189,248,0.06)" stroke="#F3F4F6" stroke-width="1.4"/>
+                  <circle cx="100" cy="60" r="31" fill="none" stroke="#38BDF8" stroke-dasharray="4 3" stroke-width="1"/>
+                  <circle cx="100" cy="60" r="14" fill="#0E1116" stroke="#F3F4F6" stroke-width="1.4"/>
+                  <rect x="96" y="42" width="8" height="6" fill="none" stroke="#F59E0B" stroke-width="1.2"/>
+                  <line x1="48" y1="60" x2="152" y2="60" stroke="#38BDF8" stroke-dasharray="6 3" stroke-width="0.9"/>
+                  <line x1="100" y1="12" x2="100" y2="108" stroke="#38BDF8" stroke-dasharray="6 3" stroke-width="0.9"/>
+                  <text x="12" y="18" fill="#F59E0B" font-family="JetBrains Mono" font-size="9">m / z // ПО КД</text>
+                </svg>
+                <span class="mono text-muted" style="font-size:0.68rem">Зуборезные и шлицевые узлы</span>
+              </div>
+              <div class="op-card__content">
+                <div class="op-card__head">
+                  <div>
+                    <span class="mono text-amber" style="font-size:0.74rem">ОПЕРАЦИЯ 02</span>
+                    <h3>Зуборезные и шлицевые операции</h3>
+                  </div>
+                  <span class="tag">По КД заказчика</span>
+                </div>
+                <p>Изготовление зубчатых колёс, вал-шестерён, звёздочек, шлицевых валов и втулок для редукторов и промышленного приводного оборудования.</p>
+                <div class="op-card__specs-row">
+                  <div><div class="hero-spec-label">Модуль и профиль</div><div class="mono" style="font-size:0.82rem">По таблице параметров КД</div></div>
+                  <div><div class="hero-spec-label">Упрочнение зуба</div><div class="mono" style="font-size:0.82rem">Закалка ТВЧ по чертежу</div></div>
+                  <div><div class="hero-spec-label">Контроль</div><div class="mono" style="font-size:0.82rem">Пооперационный ОТК</div></div>
+                </div>
+                <div class="op-card__actions">
+                  <button type="button" class="btn btn--secondary btn--sm" data-toggle-op>Техническая спецификация</button>
+                  <button type="button" class="btn btn--ghost btn--sm" data-add-tz-cat="Механообработка" data-add-tz-title="Зуборезные и шлицевые операции" data-add-tz-details="Модуль, число зубьев и степень точности — по КД заказчика">+ Добавить в бланк ТЗ</button>
+                </div>
+              </div>
+            </div>
+            <div class="op-card__details">
+              <p style="font-size:0.86rem">Для расчёта стоимости зубчатых и шлицевых деталей прикладывайте чертёж с заполненной таблицей параметров зацепления (модуль, число зубьев, коэффициент смещения, степень точности, длина общей нормали или размер по роликам, требования к твёрдости после термообработки).</p>
+            </div>
+          </article>
+
+          <!-- OP 3: Shafts & Housings -->
+          <article class="op-card" id="op-shaft">
+            <div class="op-card__main">
+              <div class="op-card__blueprint">
+                <span class="mono text-blue" style="font-size:0.7rem">СХЕМА // МЕХ-03</span>
+                <svg viewBox="0 0 200 120" aria-hidden="true">
+                  <rect x="24" y="24" width="152" height="72" fill="rgba(56,189,248,0.06)" stroke="#F3F4F6" stroke-width="1.4"/>
+                  <circle cx="72" cy="60" r="20" fill="#0E1116" stroke="#F59E0B" stroke-width="1.3"/>
+                  <circle cx="132" cy="60" r="14" fill="#0E1116" stroke="#38BDF8" stroke-width="1.3"/>
+                  <line x1="16" y1="60" x2="184" y2="60" stroke="#38BDF8" stroke-dasharray="6 3" stroke-width="0.9"/>
+                  <text x="12" y="16" fill="#F59E0B" font-family="JetBrains Mono" font-size="9">СООСНОСТЬ // БАЗЫ</text>
+                </svg>
+                <span class="mono text-muted" style="font-size:0.68rem">Валы и корпусные детали</span>
+              </div>
+              <div class="op-card__content">
+                <div class="op-card__head">
+                  <div>
+                    <span class="mono text-amber" style="font-size:0.74rem">ОПЕРАЦИЯ 03</span>
+                    <h3>Валы, корпуса и сборочные узлы</h3>
+                  </div>
+                  <span class="tag">Единичное / серийное</span>
+                </div>
+                <p>Комплексное изготовление ступенчатых валов, корпусов подшипниковых опор, станин, плит, крышек и сборка ответственных механических узлов по спецификации ЕСКД.</p>
+                <div class="op-card__specs-row">
+                  <div><div class="hero-spec-label">Габариты и масса</div><div class="mono" style="font-size:0.82rem">По КД заказчика</div></div>
+                  <div><div class="hero-spec-label">Сопряжения</div><div class="mono" style="font-size:0.82rem">Посадки и допуски по КД</div></div>
+                  <div><div class="hero-spec-label">Комплектация</div><div class="mono" style="font-size:0.82rem">Узловая сборка / ОТК</div></div>
+                </div>
+                <div class="op-card__actions">
+                  <button type="button" class="btn btn--secondary btn--sm" data-toggle-op>Техническая спецификация</button>
+                  <button type="button" class="btn btn--ghost btn--sm" data-add-tz-cat="Механообработка" data-add-tz-title="Валы и корпусные детали" data-add-tz-details="Изготовление и узловая сборка по КД заказчика">+ Добавить в бланк ТЗ</button>
+                </div>
+              </div>
+            </div>
+            <div class="op-card__details">
+              <p style="font-size:0.86rem">Обеспечивается выдерживание конструкторских баз, соосности посадочных гнёзд, перпендикулярности привалочных плоскостей и межосевых расстояний в соответствии с техническими требованиями чертежа.</p>
+            </div>
+          </article>
+
+          <!-- OP 4: Induction Hardening TVCH -->
+          <article class="op-card" id="op-tvch">
+            <div class="op-card__main">
+              <div class="op-card__blueprint">
+                <span class="mono text-blue" style="font-size:0.7rem">СХЕМА // ТЕРМ-04</span>
+                <svg viewBox="0 0 200 120" aria-hidden="true">
+                  <rect x="34" y="42" width="132" height="36" fill="rgba(245,158,11,0.12)" stroke="#F3F4F6" stroke-width="1.4"/>
+                  <rect x="66" y="42" width="68" height="6" fill="#F59E0B" opacity="0.85"/>
+                  <rect x="66" y="72" width="68" height="6" fill="#F59E0B" opacity="0.85"/>
+                  <rect x="68" y="24" width="10" height="12" rx="2" fill="none" stroke="#D87A4A" stroke-width="2"/>
+                  <rect x="95" y="24" width="10" height="12" rx="2" fill="none" stroke="#D87A4A" stroke-width="2"/>
+                  <rect x="122" y="24" width="10" height="12" rx="2" fill="none" stroke="#D87A4A" stroke-width="2"/>
+                  <rect x="68" y="84" width="10" height="12" rx="2" fill="none" stroke="#D87A4A" stroke-width="2"/>
+                  <rect x="95" y="84" width="10" height="12" rx="2" fill="none" stroke="#D87A4A" stroke-width="2"/>
+                  <rect x="122" y="84" width="10" height="12" rx="2" fill="none" stroke="#D87A4A" stroke-width="2"/>
+                  <text x="12" y="16" fill="#F59E0B" font-family="JetBrains Mono" font-size="9">ТВЧ // HRC ПО КД</text>
+                </svg>
+                <span class="mono text-muted" style="font-size:0.68rem">Поверхностная закалка ТВЧ</span>
+              </div>
+              <div class="op-card__content">
+                <div class="op-card__head">
+                  <div>
+                    <span class="mono text-amber" style="font-size:0.74rem">ОПЕРАЦИЯ 04</span>
+                    <h3>Закалка ТВЧ (индукционная термообработка)</h3>
+                  </div>
+                  <span class="tag tag--amber">Собственный участок ТВЧ</span>
+                </div>
+                <p>Локальное поверхностное упрочнение шеек валов, зубьев шестерён, пальцев, втулок и направляющих с сохранением вязкой сердцевины детали.</p>
+                <div class="op-card__specs-row">
+                  <div><div class="hero-spec-label">Глубина и твёрдость</div><div class="mono" style="font-size:0.82rem">По требованиям КД</div></div>
+                  <div><div class="hero-spec-label">Оснастка</div><div class="mono" style="font-size:0.82rem">Индукторы под геометрию</div></div>
+                  <div><div class="hero-spec-label">Последующая стадия</div><div class="mono" style="font-size:0.82rem">Отпуск и шлифование</div></div>
+                </div>
+                <div class="op-card__actions">
+                  <button type="button" class="btn btn--secondary btn--sm" data-toggle-op>Техническая спецификация</button>
+                  <button type="button" class="btn btn--ghost btn--sm" data-add-tz-cat="Термообработка" data-add-tz-title="Закалка ТВЧ" data-add-tz-details="Зоны закалки, глубина слоя и твёрдость — по КД заказчика">+ Добавить в бланк ТЗ</button>
+                </div>
+              </div>
+            </div>
+            <div class="op-card__details">
+              <p style="font-size:0.86rem">Поскольку ООО «Ремэнергомаш» выпускает собственное оборудование ТВЧ, участок термообработки проектирует профильные индукторы под нестандартные детали и отлаживает режим нагрева с контролем твёрдости закалённой зоны.</p>
+            </div>
+          </article>
+
+          <!-- OP 5: Cylindrical & Surface Grinding -->
+          <article class="op-card" id="op-grind">
+            <div class="op-card__main">
+              <div class="op-card__blueprint">
+                <span class="mono text-blue" style="font-size:0.7rem">СХЕМА // ШЛИФ-05</span>
+                <svg viewBox="0 0 200 120" aria-hidden="true">
+                  <rect x="28" y="64" width="144" height="32" fill="rgba(56,189,248,0.07)" stroke="#F3F4F6" stroke-width="1.4"/>
+                  <circle cx="100" cy="38" r="24" fill="none" stroke="#F59E0B" stroke-width="1.5"/>
+                  <circle cx="100" cy="38" r="6" fill="none" stroke="#38BDF8" stroke-width="1.2"/>
+                  <line x1="20" y1="64" x2="180" y2="64" stroke="#38BDF8" stroke-width="1"/>
+                  <text x="12" y="16" fill="#38BDF8" font-family="JetBrains Mono" font-size="9">Ra / Rz // ПО КД</text>
+                </svg>
+                <span class="mono text-muted" style="font-size:0.68rem">Круглая и плоская шлифовка</span>
+              </div>
+              <div class="op-card__content">
+                <div class="op-card__head">
+                  <div>
+                    <span class="mono text-amber" style="font-size:0.74rem">ОПЕРАЦИЯ 05</span>
+                    <h3>Круглая и плоская шлифовка</h3>
+                  </div>
+                  <span class="tag">Финишная обработка</span>
+                </div>
+                <p>Финишная абразивная обработка посадочных шеек валов, внутренних цилиндрических поверхностей, привалочных плоскостей и плит после термообработки ТВЧ.</p>
+                <div class="op-card__specs-row">
+                  <div><div class="hero-spec-label">Виды шлифовки</div><div class="mono" style="font-size:0.82rem">Наружная, внутренняя, плоская</div></div>
+                  <div><div class="hero-spec-label">Шероховатость</div><div class="mono" style="font-size:0.82rem">По КД заказчика</div></div>
+                  <div><div class="hero-spec-label">Припуски</div><div class="mono" style="font-size:0.82rem">Закладываются технологом</div></div>
+                </div>
+                <div class="op-card__actions">
+                  <button type="button" class="btn btn--secondary btn--sm" data-toggle-op>Техническая спецификация</button>
+                  <button type="button" class="btn btn--ghost btn--sm" data-add-tz-cat="Механообработка" data-add-tz-title="Круглая и плоская шлифовка" data-add-tz-details="Шероховатость и допуски формы — по КД заказчика">+ Добавить в бланк ТЗ</button>
+                </div>
+              </div>
+            </div>
+            <div class="op-card__details">
+              <p style="font-size:0.86rem">Выполняется как в составе полного технологического маршрута изготовления детали на заводе, так и в качестве отдельной операции по согласованию с ПТО.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUILT-IN BLANK MASS CALCULATOR -->
+    <section class="section" id="mass-calc">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__left">
+            <span class="section-index">02 // ПРИКЛАДНОЙ ИНСТРУМЕНТ</span>
+            <h2>Калькулятор теоретической массы заготовки</h2>
+            <p>Оцените массу проката или заготовки по геометрическим размерам в миллиметрах и марке сплава с возможностью прикрепить расчёт к бланку ТЗ.</p>
+          </div>
+        </div>
+
+        <form id="mass-calc-form" class="calc-grid" onsubmit="return false;">
+          <div class="panel">
+            <div class="panel-header">
+              <span class="mono text-blue" style="font-size:0.78rem">ПАРАМЕТРЫ ЗАГОТОВКИ (ММ)</span>
+              <span class="tag">Справочный расчёт</span>
+            </div>
+            <div class="panel-body">
+              <div class="shape-selector" role="group" aria-label="Тип сечения заготовки">
+                <button type="button" class="shape-btn is-active" data-shape="round">Круг</button>
+                <button type="button" class="shape-btn" data-shape="pipe">Труба</button>
+                <button type="button" class="shape-btn" data-shape="hex">Шестигранник</button>
+                <button type="button" class="shape-btn" data-shape="plate">Плита</button>
+              </div>
+
+              <div class="field-group" style="margin-bottom:14px">
+                <label class="field-label" for="calc-alloy">Марка материала / сплав</label>
+                <select class="select" id="calc-alloy"></select>
+              </div>
+
+              <div class="calc-inputs-grid" id="calc-dim-fields"></div>
+
+              <div class="calc-inputs-grid" style="margin-top:14px;padding-top:14px;border-top:1px solid var(--border-subtle)">
+                <div class="field-group">
+                  <label class="field-label" for="calc-qty">Количество деталей, шт.</label>
+                  <input class="input mono" type="number" id="calc-qty" min="1" value="10">
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="calc-allowance">Запас на припуск/рез, %</label>
+                  <input class="input mono" type="number" id="calc-allowance" min="0" max="100" step="1" value="5">
+                </div>
+              </div>
+              <div id="calc-warn" class="mono text-amber" style="font-size:0.76rem;margin-top:10px;min-height:18px"></div>
+            </div>
+          </div>
+
+          <div class="calc-result-box">
+            <div class="mono text-blue" style="font-size:0.76rem">СХЕМА СЕЧЕНИЯ И РЕЗУЛЬТАТ</div>
+            <div class="calc-blueprint-box" id="calc-blueprint"></div>
+
+            <div class="calc-kpi-grid">
+              <div class="calc-kpi">
+                <div class="calc-kpi__label">Масса 1 заготовки</div>
+                <div class="calc-kpi__val" id="res-unit-mass">0.00 кг</div>
+              </div>
+              <div class="calc-kpi">
+                <div class="calc-kpi__label">Масса партии</div>
+                <div class="calc-kpi__val" id="res-total-mass">0.00 кг</div>
+              </div>
+              <div class="calc-kpi">
+                <div class="calc-kpi__label">Объём 1 шт.</div>
+                <div class="calc-kpi__val" id="res-volume" style="color:var(--accent-blue);font-size:1.1rem">0.0 см³</div>
+              </div>
+              <div class="calc-kpi">
+                <div class="calc-kpi__label">Плотность сплава</div>
+                <div class="calc-kpi__val" id="res-density" style="color:var(--text-primary);font-size:1.1rem">7.85 г/см³</div>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn--primary" id="calc-add-tz" style="width:100%">
+              Прикрепить расчёт заготовки к бланку ТЗ
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand__name" style="margin-bottom:6px">ООО «РЕМЭНЕРГОМАШ»</div>
+          <p style="font-size:0.84rem;margin-bottom:12px">
+            Машиностроительное предприятие в г. Барнаул (Алтайский край). Изготовление деталей, валов и сборочных узлов по КД заказчика; выпуск оборудования ТВЧ, ультразвукового и электротермического назначения.
+          </p>
+          <div class="mono text-muted" style="font-size:0.75rem">
+            ИНН 2224164175 | ОГРН 1132224007574 | ОКВЭД 28.29
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-title">Разделы</div>
+          <ul class="footer-list">
+            <li><a href="index.html">О заводе и 3D-стенд</a></li>
+            <li><a href="machining.html">Механообработка по КД</a></li>
+            <li><a href="equipment.html">Оборудование ТВЧ и УЗ</a></li>
+            <li><a href="quality.html">Процесс и ОТК</a></li>
+            <li><a href="contacts.html">Контакты и ПТО</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Площадки (г. Барнаул)</div>
+          <ul class="footer-list">
+            <li><span class="text-muted mono" style="font-size:0.72rem">ОФИС И ПТО:</span><br>ул. П. С. Кулагина, зд. 28, офис 555</li>
+            <li><span class="text-muted mono" style="font-size:0.72rem">ПРОИЗВОДСТВО:</span><br>ул. П. С. Кулагина, 28/7А</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-title">Связь с ПТО</div>
+          <ul class="footer-list">
+            <li><a href="tel:+73852529020" class="mono text-amber" style="font-size:1rem;font-weight:600">+7 (3852) 52-90-20</a></li>
+            <li>Работа с ответственными промышленными заказами и ОПК (по открытой части документации).</li>
+            <li style="margin-top:6px"><button type="button" class="btn btn--secondary btn--xs" data-open-kd-modal>Направить КД</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom__row">
+          <span>© ООО «Ремэнергомаш», г. Барнаул</span>
+          <span>Единичное и серийное производство по КД заказчика</span>
+        </div>
+        <div class="footer-disclaimer">
+          Сведения, размещённые на сайте, носят справочный информационный характер до финального утверждения технической и коммерческой документации руководством ООО «Ремэнергомаш». Параметры обработки, точность и комплектация определяются исключительно по КД и ТЗ заказчика.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/tools.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

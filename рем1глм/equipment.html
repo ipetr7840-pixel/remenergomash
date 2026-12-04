@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оборудование ТВЧ и УЗ — разработки «Ремэнергомаш», Барнаул</title>
+  <meta name="description" content="Высокочастотное оборудование для индукционного нагрева и закалки, ультразвуковые и электротермические установки. Структурные схемы, классы оборудования и пошаговый конфигуратор опросного листа.">
+  <meta property="og:title" content="Оборудование ТВЧ и УЗ — Ремэнергомаш">
+  <meta property="og:description" content="Установки ТВЧ, УЗ и электротермическое оборудование под задачу заказчика. Опросный лист в пять шагов.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2316191E'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' font-weight='600' fill='%23D4814A' text-anchor='middle'%3E%D0%A0%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/scene.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body data-page="equipment">
+<a class="skip-link" href="#main">К содержанию</a>
+
+<header class="site-head">
+  <div class="container site-head__bar">
+    <a class="logo" href="index.html" aria-label="Ремэнергомаш — на главную">
+      <span class="logo__text">РЕМ<b>ЭНЕРГО</b>МАШ</span>
+      <span class="logo__sub">Машиностроение · Барнаул</span>
+    </a>
+    <nav class="site-nav" aria-label="Разделы сайта">
+      <a data-nav="index" href="index.html">Главная</a>
+      <a data-nav="machining" href="machining.html">Механообработка</a>
+      <a data-nav="equipment" href="equipment.html">Оборудование</a>
+      <a data-nav="quality" href="quality.html">Процесс и ОТК</a>
+      <a data-nav="contacts" href="contacts.html">Контакты</a>
+    </nav>
+    <div class="head-actions">
+      <button class="btn btn--ghost-light btn--sm tz-btn" type="button" aria-label="Открыть Сборщик ТЗ">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/></svg>
+        <span class="tz-btn__label">Сборщик ТЗ</span>
+        <span class="tz-btn__count">0</span>
+      </button>
+      <button class="btn btn--copper btn--sm head-actions__kd" type="button" data-modal-open="kdModal">Передать КД</button>
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav">
+    <ul>
+      <li><a data-nav="index" href="index.html">Главная <span class="lbl">00</span></a></li>
+      <li><a data-nav="machining" href="machining.html">Механообработка <span class="lbl">01</span></a></li>
+      <li><a data-nav="equipment" href="equipment.html">Оборудование <span class="lbl">02</span></a></li>
+      <li><a data-nav="quality" href="quality.html">Процесс и ОТК <span class="lbl">03</span></a></li>
+      <li><a data-nav="contacts" href="contacts.html">Контакты <span class="lbl">04</span></a></li>
+    </ul>
+    <div class="mobile-nav__cta">
+      <button class="btn btn--copper btn--sm btn--block" type="button" data-modal-open="kdModal">Передать КД</button>
+      <a class="btn btn--ghost-light btn--sm btn--block" href="tel:+73852529020">+7 (3852) 52-90-20</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== шапка страницы ===== -->
+  <section class="page-hero">
+    <div class="container page-hero__inner">
+      <div>
+        <p class="lbl lbl--copper" style="margin-bottom:.8rem">Раздел 02 · Разработка и производство</p>
+        <h1>Оборудование ТВЧ и УЗ</h1>
+        <p class="lead">Высокочастотное оборудование для индукционного нагрева и закалки, ультразвуковые установки, электротермическое оборудование. Проектируем под задачу заказчика, опросный лист — ниже на странице.</p>
+      </div>
+      <div class="page-hero__meta">
+        <span><b>Классы</b> — ТВЧ · УЗ · электротермическое</span>
+        <span><b>Индукторы</b> — разработка и изготовление под деталь</span>
+        <span><b>Исполнение</b> — по опросному листу заказчика</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== вкладки по классам оборудования ===== -->
+  <section class="section container">
+    <div class="sec-head reveal">
+      <span class="sec-head__index">02.1 / КЛАССЫ</span>
+      <div>
+        <h2>Три класса установок</h2>
+        <p class="sec-head__lead">Структурные схемы показывают состав каждой установки; конфигурация под конкретную задачу фиксируется опросным листом.</p>
+      </div>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="Классы оборудования">
+      <button class="tab-btn is-on" type="button" role="tab" aria-selected="true" data-tab="tab-tvch">Высокочастотное (ТВЧ) <span class="mono">01</span></button>
+      <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="tab-uz">Ультразвуковое (УЗ) <span class="mono">02</span></button>
+      <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="tab-et">Электротермическое <span class="mono">03</span></button>
+    </div>
+
+    <!-- ТВЧ -->
+    <div class="tab-pane is-on reveal" id="tab-tvch" role="tabpanel">
+      <div class="grid-2" style="margin-top:var(--gap-4);align-items:start">
+        <div>
+          <h3>Установки ТВЧ: нагрев и закалка</h3>
+          <p>Индукционный нагрев токами высокой частоты: закалка поверхностей под заданную глубину слоя, нагрев под пайку и прессование, отпуск. Согласующий трансформатор и индуктор подбираются под геометрию детали; индукторы из медного профиля разрабатываем и изготавливаем на своём производстве.</p>
+          <ul class="dir-card__list" style="margin:1rem 0 1.2rem">
+            <li>Закалка шлицев, шеек, направляющих — по КД</li>
+            <li>Нагрев под пайку и горячую посадку</li>
+            <li>Индукторы медные: витковые, петлевые, профилированные</li>
+            <li>Водо- и воздуходоохлаждение — по исполнению</li>
+          </ul>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="btn btn--ink btn--sm" type="button" data-add-equip="eq-tvch">Добавить в ТЗ</button>
+            <a class="btn btn--ghost btn--sm" href="machining.html#op-tvch">Закалка ТВЧ как операция</a>
+          </div>
+        </div>
+        <div class="scheme-box">
+          <svg viewBox="0 0 640 252" role="img" aria-label="Структурная схема установки ТВЧ">
+            <defs>
+              <marker id="ah1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#3D434D"/></marker>
+              <marker id="ah1c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#B86230"/></marker>
+              <marker id="ah1s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#1D4ED8"/></marker>
+            </defs>
+            <rect class="blk" x="16" y="66" width="100" height="46" rx="2"/>
+            <text class="blk-t" x="66" y="86" text-anchor="middle">Питание</text>
+            <text class="blk-s" x="66" y="100" text-anchor="middle">380 В · 50 Гц</text>
+            <rect class="blk" x="142" y="66" width="104" height="46" rx="2"/>
+            <text class="blk-t" x="194" y="86" text-anchor="middle">Выпрямитель</text>
+            <text class="blk-s" x="194" y="100" text-anchor="middle">перем. → пост.</text>
+            <rect class="blk blk--hot" x="272" y="66" width="104" height="46" rx="2"/>
+            <text class="blk-t" x="324" y="86" text-anchor="middle">Инвертор ТВЧ</text>
+            <text class="blk-s" x="324" y="100" text-anchor="middle">f — по процессу</text>
+            <rect class="blk" x="402" y="66" width="110" height="46" rx="2"/>
+            <text class="blk-t" x="457" y="86" text-anchor="middle">Трансформатор</text>
+            <text class="blk-s" x="457" y="100" text-anchor="middle">согласующий</text>
+            <rect class="blk blk--hot" x="538" y="66" width="90" height="46" rx="2"/>
+            <text class="blk-t" x="583" y="86" text-anchor="middle">Индуктор</text>
+            <text class="blk-s" x="583" y="100" text-anchor="middle">медь · профиль</text>
+            <rect class="blk blk--wave" x="538" y="176" width="90" height="46" rx="2"/>
+            <text class="blk-t" x="583" y="196" text-anchor="middle">Деталь</text>
+            <text class="blk-s" x="583" y="210" text-anchor="middle">зона нагрева</text>
+            <rect class="blk blk--wave" x="272" y="176" width="104" height="46" rx="2"/>
+            <text class="blk-t" x="324" y="196" text-anchor="middle">Управление</text>
+            <text class="blk-s" x="324" y="210" text-anchor="middle">режим · защита</text>
+            <rect class="blk blk--wave" x="402" y="176" width="110" height="46" rx="2"/>
+            <text class="blk-t" x="457" y="196" text-anchor="middle">Охлаждение</text>
+            <text class="blk-s" x="457" y="210" text-anchor="middle">индуктор · генератор</text>
+            <line class="flow" x1="116" y1="89" x2="138" y2="89" marker-end="url(#ah1)"/>
+            <line class="flow" x1="246" y1="89" x2="268" y2="89" marker-end="url(#ah1)"/>
+            <line class="flow" x1="376" y1="89" x2="398" y2="89" marker-end="url(#ah1)"/>
+            <line class="flow" x1="512" y1="89" x2="534" y2="89" marker-end="url(#ah1)"/>
+            <line class="flow flow--cu" x1="583" y1="114" x2="583" y2="172" marker-end="url(#ah1c)"/>
+            <line class="flow flow--st" x1="324" y1="176" x2="324" y2="116" marker-end="url(#ah1s)"/>
+            <line class="flow flow--st" x1="457" y1="176" x2="457" y2="116" marker-end="url(#ah1s)"/>
+            <text class="cap" x="594" y="146">поле</text>
+            <text class="cap" x="20" y="244">Обобщённая структурная схема: состав и параметры уточняются опросным листом под задачу.</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- УЗ -->
+    <div class="tab-pane reveal" id="tab-uz" role="tabpanel">
+      <div class="grid-2" style="margin-top:var(--gap-4);align-items:start">
+        <div>
+          <h3>Ультразвуковые установки</h3>
+          <p>Технологический ультразвук для очистки деталей, интенсификации процессов, обработки в жидких средах. Колебательная система — генератор, пьезопреобразователь, концентратор — настраивается под рабочую среду и инструмент заказчика.</p>
+          <ul class="dir-card__list" style="margin:1rem 0 1.2rem">
+            <li>УЗ-очистка деталей и узлов в средах</li>
+            <li>Интенсификация технологических процессов</li>
+            <li>Колебательные системы под задачу</li>
+            <li>Автоподстройка рабочей частоты</li>
+          </ul>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="btn btn--ink btn--sm" type="button" data-add-equip="eq-uz">Добавить в ТЗ</button>
+          </div>
+        </div>
+        <div class="scheme-box">
+          <svg viewBox="0 0 640 252" role="img" aria-label="Структурная схема ультразвуковой установки">
+            <defs>
+              <marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#3D434D"/></marker>
+              <marker id="ah2s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#1D4ED8"/></marker>
+            </defs>
+            <rect class="blk" x="16" y="66" width="112" height="46" rx="2"/>
+            <text class="blk-t" x="72" y="86" text-anchor="middle">Генератор УЗ</text>
+            <text class="blk-s" x="72" y="100" text-anchor="middle">рабочая частота</text>
+            <rect class="blk blk--hot" x="160" y="66" width="124" height="46" rx="2"/>
+            <text class="blk-t" x="222" y="86" text-anchor="middle">Преобразователь</text>
+            <text class="blk-s" x="222" y="100" text-anchor="middle">пьезоэлементы</text>
+            <rect class="blk" x="316" y="66" width="120" height="46" rx="2"/>
+            <text class="blk-t" x="376" y="86" text-anchor="middle">Концентратор</text>
+            <text class="blk-s" x="376" y="100" text-anchor="middle">волновод</text>
+            <rect class="blk" x="468" y="66" width="120" height="46" rx="2"/>
+            <text class="blk-t" x="528" y="86" text-anchor="middle">Инструмент</text>
+            <text class="blk-s" x="528" y="100" text-anchor="middle">или камера</text>
+            <rect class="blk blk--wave" x="468" y="176" width="120" height="46" rx="2"/>
+            <text class="blk-t" x="528" y="196" text-anchor="middle">Среда</text>
+            <text class="blk-s" x="528" y="210" text-anchor="middle">жидкость · деталь</text>
+            <rect class="blk blk--wave" x="16" y="176" width="160" height="46" rx="2"/>
+            <text class="blk-t" x="96" y="196" text-anchor="middle">Автоподстройка частоты</text>
+            <text class="blk-s" x="96" y="210" text-anchor="middle">обратная связь</text>
+            <rect class="blk blk--wave" x="212" y="176" width="140" height="46" rx="2"/>
+            <text class="blk-t" x="282" y="196" text-anchor="middle">Охлаждение</text>
+            <text class="blk-s" x="282" y="210" text-anchor="middle">преобразователь</text>
+            <line class="flow" x1="128" y1="89" x2="156" y2="89" marker-end="url(#ah2)"/>
+            <line class="flow" x1="284" y1="89" x2="312" y2="89" marker-end="url(#ah2)"/>
+            <line class="flow" x1="436" y1="89" x2="464" y2="89" marker-end="url(#ah2)"/>
+            <line class="flow flow--cu" x1="528" y1="114" x2="528" y2="172" marker-end="url(#ah2)"/>
+            <line class="flow flow--st" x1="96" y1="176" x2="96" y2="116" marker-end="url(#ah2s)"/>
+            <line class="flow flow--st" x1="282" y1="176" x2="260" y2="116" marker-end="url(#ah2s)"/>
+            <text class="cap" x="538" y="146">колебания</text>
+            <text class="cap" x="20" y="244">Обобщённая структурная схема: состав и параметры уточняются опросным листом под задачу.</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- электротермическое -->
+    <div class="tab-pane reveal" id="tab-et" role="tabpanel">
+      <div class="grid-2" style="margin-top:var(--gap-4);align-items:start">
+        <div>
+          <h3>Электротермические установки</h3>
+          <p>Оборудование прямого и косвенного электронагрева технологических зон: регуляторы мощности, силовые узлы, нагревательные элементы и системы контроля температуры — в едином конструктиве под монтажные условия заказчика.</p>
+          <ul class="dir-card__list" style="margin:1rem 0 1.2rem">
+            <li>Нагревательные блоки и зоны под задачу</li>
+            <li>Регулирование мощности и температуры</li>
+            <li>Защита, сигнализация, датчики</li>
+            <li>Питание — от силовой сети заказчика</li>
+          </ul>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="btn btn--ink btn--sm" type="button" data-add-equip="eq-et">Добавить в ТЗ</button>
+          </div>
+        </div>
+        <div class="scheme-box">
+          <svg viewBox="0 0 640 252" role="img" aria-label="Структурная схема электротермической установки">
+            <defs>
+              <marker id="ah3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#3D434D"/></marker>
+              <marker id="ah3s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#1D4ED8"/></marker>
+            </defs>
+            <rect class="blk" x="16" y="66" width="100" height="46" rx="2"/>
+            <text class="blk-t" x="66" y="86" text-anchor="middle">Питание</text>
+            <text class="blk-s" x="66" y="100" text-anchor="middle">сеть заказчика</text>
+            <rect class="blk blk--hot" x="142" y="66" width="124" height="46" rx="2"/>
+            <text class="blk-t" x="204" y="86" text-anchor="middle">Регулятор</text>
+            <text class="blk-s" x="204" y="100" text-anchor="middle">мощности</text>
+            <rect class="blk" x="292" y="66" width="124" height="46" rx="2"/>
+            <text class="blk-t" x="354" y="86" text-anchor="middle">Силовой узел</text>
+            <text class="blk-s" x="354" y="100" text-anchor="middle">трансформатор</text>
+            <rect class="blk blk--hot" x="442" y="66" width="120" height="46" rx="2"/>
+            <text class="blk-t" x="502" y="86" text-anchor="middle">Нагреватель</text>
+            <text class="blk-s" x="502" y="100" text-anchor="middle">зона · элемент</text>
+            <rect class="blk blk--wave" x="442" y="176" width="120" height="46" rx="2"/>
+            <text class="blk-t" x="502" y="196" text-anchor="middle">Объект</text>
+            <text class="blk-s" x="502" y="210" text-anchor="middle">нагрева</text>
+            <rect class="blk blk--wave" x="142" y="176" width="124" height="46" rx="2"/>
+            <text class="blk-t" x="204" y="196" text-anchor="middle">Датчики</text>
+            <text class="blk-s" x="204" y="210" text-anchor="middle">температура</text>
+            <rect class="blk blk--wave" x="292" y="176" width="124" height="46" rx="2"/>
+            <text class="blk-t" x="354" y="196" text-anchor="middle">Защита</text>
+            <text class="blk-s" x="354" y="210" text-anchor="middle">сигнализация</text>
+            <line class="flow" x1="116" y1="89" x2="138" y2="89" marker-end="url(#ah3)"/>
+            <line class="flow" x1="266" y1="89" x2="288" y2="89" marker-end="url(#ah3)"/>
+            <line class="flow" x1="416" y1="89" x2="438" y2="89" marker-end="url(#ah3)"/>
+            <line class="flow flow--cu" x1="502" y1="114" x2="502" y2="172" marker-end="url(#ah3)"/>
+            <line class="flow flow--st" x1="204" y1="176" x2="204" y2="116" marker-end="url(#ah3s)"/>
+            <line class="flow flow--st" x1="354" y1="176" x2="354" y2="116" marker-end="url(#ah3s)"/>
+            <text class="cap" x="512" y="146">тепло</text>
+            <text class="cap" x="20" y="244">Обобщённая структурная схема: состав и параметры уточняются опросным листом под задачу.</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== конфигуратор опросного листа ===== -->
+  <section class="section section--paper2" id="equipConfig-wrap">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-head__index">02.2 / ИНСТРУМЕНТ</span>
+        <div>
+          <h2>Конфигуратор опросного листа</h2>
+          <p class="sec-head__lead">Пять шагов — и опросный лист собран: класс установки, объект, режим процесса, исполнение и контакты. Результат передаётся в «Сборщик ТЗ».</p>
+        </div>
+      </div>
+
+      <div class="tool-panel reveal" id="equipConfig">
+        <div class="tool-panel__head">
+          <div><span class="lbl lbl--copper">Пошаговый опрос</span><h3>Опросный лист на установку</h3></div>
+          <span class="badge">5 шагов</span>
+        </div>
+        <div class="tool-panel__body">
+          <div class="config-steps" role="tablist" aria-label="Шаги опросного листа">
+            <button class="config-step is-now" type="button" data-step="1">1 · Класс</button>
+            <button class="config-step" type="button" data-step="2">2 · Объект</button>
+            <button class="config-step" type="button" data-step="3">3 · Процесс</button>
+            <button class="config-step" type="button" data-step="4">4 · Исполнение</button>
+            <button class="config-step" type="button" data-step="5">5 · Контакты</button>
+          </div>
+
+          <div class="config">
+            <!-- шаг 1 -->
+            <div class="config-pane is-on">
+              <p class="config-pane__q">Какой класс установки требуется?</p>
+              <div class="chips chips--radio" data-bind="cls">
+                <button class="chip" type="button" data-val="Установка ТВЧ: закалка"><span class="chip__dot"></span>ТВЧ · закалка</button>
+                <button class="chip" type="button" data-val="Установка ТВЧ: нагрев (пайка, термообработка)"><span class="chip__dot"></span>ТВЧ · нагрев под пайку</button>
+                <button class="chip" type="button" data-val="Ультразвуковая установка"><span class="chip__dot"></span>УЗ · очистка / процессы</button>
+                <button class="chip" type="button" data-val="Электротермическая установка"><span class="chip__dot"></span>Электротермическое</button>
+              </div>
+              <p class="tool-panel__note">Если класс пока не выбран — инженер ПТО поможет определить его по описанию задачи на шаге 2.</p>
+              <div class="config-nav"><span></span><button class="btn btn--ink btn--sm" type="button" data-next>Далее → объект обработки</button></div>
+            </div>
+
+            <!-- шаг 2 -->
+            <div class="config-pane">
+              <p class="config-pane__q">Что будет объектом обработки?</p>
+              <div class="tool-grid">
+                <label class="field"><span>Тип детали или среды</span>
+                  <input class="inp" type="text" data-bind="obj" placeholder="вал, корпус, среда…"></label>
+                <label class="field"><span>Материал</span>
+                  <input class="inp" type="text" data-bind="mat" placeholder="сталь 45, латунь…"></label>
+                <label class="field"><span>Габариты и масса детали</span>
+                  <input class="inp" type="text" data-bind="size" placeholder="ориентировочно, мм / кг"></label>
+              </div>
+              <div class="config-nav"><button class="btn btn--ghost btn--sm" type="button" data-prev>← Назад</button><button class="btn btn--ink btn--sm" type="button" data-next>Далее → режим процесса</button></div>
+            </div>
+
+            <!-- шаг 3 -->
+            <div class="config-pane">
+              <p class="config-pane__q">Какой режим процесса нужен?</p>
+              <div class="tool-grid">
+                <label class="field"><span>Температура / глубина слоя</span>
+                  <input class="inp" type="text" data-bind="proc" placeholder="требования по ТЗ"></label>
+                <label class="field"><span>Время цикла / производительность</span>
+                  <input class="inp" type="text" data-bind="time" placeholder="сек / шт. в час"></label>
+              </div>
+              <label class="field"><span>Особые требования</span>
+                <textarea class="inp" data-bind="spec" placeholder="сопряжения, контроль, климат…"></textarea></label>
+              <div class="config-nav"><button class="btn btn--ghost btn--sm" type="button" data-prev>← Назад</button><button class="btn btn--ink btn--sm" type="button" data-next>Далее → исполнение</button></div>
+            </div>
+
+            <!-- шаг 4 -->
+            <div class="config-pane">
+              <p class="config-pane__q">Исполнение установки</p>
+              <div class="tool-grid">
+                <div class="field"><span>Питание</span>
+                  <div class="chips chips--radio" data-bind="power">
+                    <button class="chip is-on" type="button" data-val="380 В, 50 Гц"><span class="chip__dot"></span>380 В · 50 Гц</button>
+                    <button class="chip" type="button" data-val="иное — указать"><span class="chip__dot"></span>Иное</button>
+                  </div>
+                </div>
+                <div class="field"><span>Охлаждение</span>
+                  <div class="chips chips--radio" data-bind="cool">
+                    <button class="chip is-on" type="button" data-val="Водяное"><span class="chip__dot"></span>Водяное</button>
+                    <button class="chip" type="button" data-val="Воздушное"><span class="chip__dot"></span>Воздушное</button>
+                  </div>
+                </div>
+                <div class="field"><span>Управление</span>
+                  <div class="chips chips--radio" data-bind="ctrl">
+                    <button class="chip is-on" type="button" data-val="Кнопочное управление"><span class="chip__dot"></span>Кнопочное</button>
+                    <button class="chip" type="button" data-val="С панелью оператора"><span class="chip__dot"></span>Панель оператора</button>
+                    <button class="chip" type="button" data-val="Сопряжение с ЧПУ заказчика"><span class="chip__dot"></span>Сопряжение с ЧПУ</button>
+                  </div>
+                </div>
+              </div>
+              <div class="config-nav"><button class="btn btn--ghost btn--sm" type="button" data-prev>← Назад</button><button class="btn btn--ink btn--sm" type="button" data-next>Далее → контакты</button></div>
+            </div>
+
+            <!-- шаг 5 -->
+            <div class="config-pane">
+              <p class="config-pane__q">Контакты и комментарий</p>
+              <div class="tool-grid">
+                <label class="field"><span>Имя</span>
+                  <input class="inp" type="text" data-bind="name" autocomplete="name" placeholder="Как к вам обращаться"></label>
+                <label class="field"><span>Телефон</span>
+                  <input class="inp" type="tel" data-bind="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__"></label>
+              </div>
+              <label class="field"><span>Комментарий</span>
+                <textarea class="inp" data-bind="note" placeholder="что ещё важно учесть"></textarea></label>
+              <p class="lbl" style="margin:.4rem 0 0">Предварительный опросный лист</p>
+              <div class="config-preview">—</div>
+              <div class="config-nav">
+                <button class="btn btn--ghost btn--sm" type="button" data-prev>← Назад</button>
+                <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+                  <button class="btn btn--ghost btn--sm config-copy" type="button">Скопировать</button>
+                  <button class="btn btn--copper btn--sm config-to-tz" type="button">Передать в ТЗ</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container site-foot__grid">
+    <div class="foot-col foot-about">
+      <a class="logo" href="index.html">
+        <span class="logo__text">РЕМ<b>ЭНЕРГО</b>МАШ</span>
+        <span class="logo__sub">Машиностроение · Барнаул</span>
+      </a>
+      <p>ООО «Ремэнергомаш» — механообработка металлов по КД заказчика и разработка промышленного оборудования: высокочастотного, ультразвукового и электротермического. Единичное и серийное производство.</p>
+    </div>
+    <nav class="foot-col" aria-label="Карта сайта">
+      <h4>Разделы</h4>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="machining.html">Механообработка по КД</a></li>
+        <li><a href="equipment.html">Оборудование ТВЧ и УЗ</a></li>
+        <li><a href="quality.html">Процесс и ОТК</a></li>
+        <li><a href="contacts.html">Контакты и ПТО</a></li>
+      </ul>
+    </nav>
+    <div class="foot-col">
+      <h4>Контакты</h4>
+      <ul>
+        <li><a href="tel:+73852529020">+7 (3852) 52-90-20</a></li>
+        <li>Офис и ПТО — ул. П. С. Кулагина, зд. 28, офис 555</li>
+        <li>Площадка — ул. П. С. Кулагина, 28/7А</li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Реквизиты</h4>
+      <ul class="mono" style="font-size:.8rem;line-height:1.9">
+        <li>ИНН 2224164175</li>
+        <li>ОГРН 1132224007574</li>
+        <li>ОКВЭД 28.29</li>
+        <li>г. Барнаул, Алтайский край</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container site-foot__bottom">
+    <span>© ООО «Ремэнергомаш» · Барнаул</span>
+    <span class="site-foot__note">Сведения на сайте носят справочный характер и приводятся до финального утверждения владельцем предприятия. Для юридически значимых документов запрашивайте актуальные реквизиты у ПТО.</span>
+  </div>
+</footer>
+
+<div class="tz-scrim"></div>
+<aside class="tz-drawer" aria-label="Сборщик ТЗ">
+  <div class="tz-drawer__head">
+    <div>
+      <span class="lbl lbl--light">Черновик запроса</span>
+      <h3 style="margin:.2rem 0 0">Сборщик ТЗ</h3>
+    </div>
+    <button class="modal__close tz-drawer__close" type="button" aria-label="Закрыть панель">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="tz-drawer__list"></div>
+  <div class="tz-drawer__foot">
+    <div class="btn-row">
+      <button class="btn btn--ink btn--sm" type="button" data-tz-action="copy">Скопировать</button>
+      <button class="btn btn--ink btn--sm" type="button" data-tz-action="download">Скачать .txt</button>
+      <button class="btn btn--steel btn--sm" type="button" data-tz-action="print">Печать А4</button>
+      <button class="btn btn--ghost btn--sm" type="button" data-tz-action="clear">Очистить</button>
+    </div>
+  </div>
+</aside>
+
+<div class="modal" id="kdModal" role="dialog" aria-modal="true" aria-labelledby="kdTitle">
+  <div class="modal__backdrop"></div>
+  <div class="modal__box">
+    <div class="modal__head">
+      <div>
+        <span class="lbl lbl--copper">КД · документация</span>
+        <h3 id="kdTitle">Передать КД</h3>
+      </div>
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <form>
+      <div class="modal__body">
+        <div class="field">
+          <label for="kdName">Имя и организация</label>
+          <input class="inp" id="kdName" name="kd-name" type="text" autocomplete="name" placeholder="Как к вам обращаться">
+        </div>
+        <div class="field">
+          <label for="kdPhone">Телефон для связи</label>
+          <input class="inp" id="kdPhone" name="kd-phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__">
+        </div>
+        <div class="field">
+          <span style="font-family:var(--font-mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-fade)">Форматы файлов КД</span>
+          <div class="chips kd-formats"></div>
+        </div>
+        <div class="field">
+          <label for="kdMsg">Комментарий</label>
+          <textarea class="inp" id="kdMsg" name="kd-msg" placeholder="Детали, объёмы, сроки — одним сообщением"></textarea>
+        </div>
+      </div>
+      <div class="modal__foot">
+        <button class="btn btn--copper" type="submit">Включить в Сборщик ТЗ</button>
+        <button class="btn btn--ghost" type="button" data-modal-close>Отмена</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast-zone" aria-live="polite"></div>
+
+<noscript><div style="padding:1rem;text-align:center;font-family:monospace">Для интерактивных инструментов и 3D-стенда включите JavaScript. Контактный телефон: +7 (3852) 52-90-20.</div></noscript>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/tz-builder.js"></script>
+<script src="js/tools.js"></script>
+<script>REM.tools.initAll();</script>
+</body>
+</html>
