@@ -1,79 +1,107 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Варианты сайта — РемЭнергоМаш</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #0f172a;
-      color: #f8fafc;
-      margin: 0;
-      padding: 24px 16px;
-      display: flex;
-      justify-content: center;
-    }
-    .container { width: 100%; max-width: 600px; }
-    h1 { font-size: 22px; margin-bottom: 8px; text-align: center; }
-    p { color: #94a3b8; font-size: 14px; text-align: center; margin-bottom: 24px; }
-    .list { display: flex; flex-direction: column; gap: 10px; }
-    a {
-      display: block;
-      background: #1e293b;
-      color: #38bdf8;
-      text-decoration: none;
-      padding: 14px 18px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 15px;
-      border: 1px solid #334155;
-      word-break: break-all;
-    }
-    a:hover { background: #334155; border-color: #38bdf8; }
-    .sub { display: block; color: #94a3b8; font-size: 12px; font-weight: 400; margin-top: 4px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>РемЭнергоМаш — варианты сайта</title>
+<style>
+body { font-family: sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 24px 16px; display: flex; justify-content: center; }
+.container { width: 100%; max-width: 600px; }
+h1 { font-size: 22px; text-align: center; margin-bottom: 20px; }
+.list { display: flex; flex-direction: column; gap: 10px; }
+a { display: block; background: #1e293b; color: #38bdf8; text-decoration: none; padding: 14px 18px; border-radius: 10px; font-weight: 600; border: 1px solid #334155; word-break: break-all; }
+a:hover { background: #334155; border-color: #38bdf8; }
+.sub { display: block; color: #94a3b8; font-size: 12px; font-weight: 400; margin-top: 4px; }
+</style>
 </head>
 <body>
-  <div class="container">
-    <h1>РемЭнергоМаш — все варианты</h1>
-    <p id="status">Загружаю список всех рабочих страниц...</p>
-    <div class="list" id="list"></div>
-  </div>
-
-  <script>
-    async function loadPages() {
-      const list = document.getElementById('list');
-      const status = document.getElementById('status');
-
-      try {
-        const repoRes = await fetch('https://github.com');
-        const repoData = await repoRes.json();
-        const defaultBranch = encodeURIComponent(repoData.default_branch || 'main');
-
-        const res = await fetch(`https://github.com{defaultBranch}?recursive=1`);
-        const data = await res.json();
-
-        const htmlFiles = data.tree.filter(item =>
-          item.type === 'blob' &&
-          item.path.endsWith('.html') &&
-          item.path !== 'index.html'
-        );
-
-        status.textContent = `Найдено страниц: ${htmlFiles.length}. Нажмите на любую для просмотра:`;
-
-        htmlFiles.forEach(file => {
-          const a = document.createElement('a');
-          a.href = './' + encodeURI(file.path);
-          const folder = file.path.split('/')[0];
-          a.innerHTML = `${folder}<span class="sub">${file.path}</span>`;
-          list.appendChild(a);
-        });
-      } catch (e) {
-        status.textContent = 'Ошибка загрузки. Проверьте, что репозиторий Public (публичный).';
-      }
-    }
-    loadPages();
-  </script>
+<div class="container">
+<h1>РемЭнергоМаш — все варианты</h1>
+<div class="list">
+<a href='./remenergomashnew/contacts.html'>remenergomashnew<span class='sub'>remenergomashnew/contacts.html</span></a>
+<a href='./remenergomashnew/equipment.html'>remenergomashnew<span class='sub'>remenergomashnew/equipment.html</span></a>
+<a href='./remenergomashnew/index.html'>remenergomashnew<span class='sub'>remenergomashnew/index.html</span></a>
+<a href='./remenergomashnew/machining.html'>remenergomashnew<span class='sub'>remenergomashnew/machining.html</span></a>
+<a href='./remenergomashnew/quality.html'>remenergomashnew<span class='sub'>remenergomashnew/quality.html</span></a>
+<a href='./remenergomashnew/partials/footer.html'>remenergomashnew<span class='sub'>remenergomashnew/partials/footer.html</span></a>
+<a href='./RemenergomashкCODEX/dist/client/about.html'>RemenergomashкCODEX<span class='sub'>RemenergomashкCODEX/dist/client/about.html</span></a>
+<a href='./RemenergomashкCODEX/dist/client/contacts.html'>RemenergomashкCODEX<span class='sub'>RemenergomashкCODEX/dist/client/contacts.html</span></a>
+<a href='./RemenergomashкCODEX/dist/client/index.html'>RemenergomashкCODEX<span class='sub'>RemenergomashкCODEX/dist/client/index.html</span></a>
+<a href='./RemenergomashкCODEX/dist/client/projects.html'>RemenergomashкCODEX<span class='sub'>RemenergomashкCODEX/dist/client/projects.html</span></a>
+<a href='./RemenergomashкCODEX/dist/client/services.html'>RemenergomashкCODEX<span class='sub'>RemenergomashкCODEX/dist/client/services.html</span></a>
+<a href='./рем новый/index.html'>рем новый<span class='sub'>рем новый/index.html</span></a>
+<a href='./рем1гемини/contacts.html'>рем1гемини<span class='sub'>рем1гемини/contacts.html</span></a>
+<a href='./рем1гемини/equipment.html'>рем1гемини<span class='sub'>рем1гемини/equipment.html</span></a>
+<a href='./рем1гемини/index.html'>рем1гемини<span class='sub'>рем1гемини/index.html</span></a>
+<a href='./рем1гемини/machining.html'>рем1гемини<span class='sub'>рем1гемини/machining.html</span></a>
+<a href='./рем1гемини/quality.html'>рем1гемини<span class='sub'>рем1гемини/quality.html</span></a>
+<a href='./рем1глм/contacts.html'>рем1глм<span class='sub'>рем1глм/contacts.html</span></a>
+<a href='./рем1глм/equipment.html'>рем1глм<span class='sub'>рем1глм/equipment.html</span></a>
+<a href='./рем1глм/index.html'>рем1глм<span class='sub'>рем1глм/index.html</span></a>
+<a href='./рем1глм/machining.html'>рем1глм<span class='sub'>рем1глм/machining.html</span></a>
+<a href='./рем1глм/quality.html'>рем1глм<span class='sub'>рем1глм/quality.html</span></a>
+<a href='./рем2/index.html'>рем2<span class='sub'>рем2/index.html</span></a>
+<a href='./рем3/index.html'>рем3<span class='sub'>рем3/index.html</span></a>
+<a href='./рем3клод/remenergomash-site/remenergomash-site/index.html'>рем3клод<span class='sub'>рем3клод/remenergomash-site/remenergomash-site/index.html</span></a>
+<a href='./рем3клодкопия/remenergomash-site/remenergomash-site/index.html'>рем3клодкопия<span class='sub'>рем3клодкопия/remenergomash-site/remenergomash-site/index.html</span></a>
+<a href='./рем5/index.html'>рем5<span class='sub'>рем5/index.html</span></a>
+<a href='./рем6/index.html'>рем6<span class='sub'>рем6/index.html</span></a>
+<a href='./рем6/Qwen_html_20261120_qyyfg5w5b.html'>рем6<span class='sub'>рем6/Qwen_html_20261120_qyyfg5w5b.html</span></a>
+<a href='./рем7квен/contacts.html'>рем7квен<span class='sub'>рем7квен/contacts.html</span></a>
+<a href='./рем7квен/equipment.html'>рем7квен<span class='sub'>рем7квен/equipment.html</span></a>
+<a href='./рем7квен/index.html'>рем7квен<span class='sub'>рем7квен/index.html</span></a>
+<a href='./рем7квен/machining.html'>рем7квен<span class='sub'>рем7квен/machining.html</span></a>
+<a href='./рем7квен/quality.html'>рем7квен<span class='sub'>рем7квен/quality.html</span></a>
+<a href='./рем7квен/Qwen_html_20261120_5lvpigrys.html'>рем7квен<span class='sub'>рем7квен/Qwen_html_20261120_5lvpigrys.html</span></a>
+<a href='./рем7квен/Qwen_html_20261120_76xbvcx2a.html'>рем7квен<span class='sub'>рем7квен/Qwen_html_20261120_76xbvcx2a.html</span></a>
+<a href='./рем7квен/Qwen_html_20261120_7irvewz8q.html'>рем7квен<span class='sub'>рем7квен/Qwen_html_20261120_7irvewz8q.html</span></a>
+<a href='./рем7квен/Qwen_html_20261120_kh8vqi9jk.html'>рем7квен<span class='sub'>рем7квен/Qwen_html_20261120_kh8vqi9jk.html</span></a>
+<a href='./рем7квен/Qwen_html_20261120_lxp79gl6i.html'>рем7квен<span class='sub'>рем7квен/Qwen_html_20261120_lxp79gl6i.html</span></a>
+<a href='./рем7квен/Qwen_html_20261120_szghq2y0f.html'>рем7квен<span class='sub'>рем7квен/Qwen_html_20261120_szghq2y0f.html</span></a>
+<a href='./рем7квен/Qwen_html_20261120_xaqva7cnb.html'>рем7квен<span class='sub'>рем7квен/Qwen_html_20261120_xaqva7cnb.html</span></a>
+<a href='./рем7квен/Qwen_html_20261120_zzeim8v0v.html'>рем7квен<span class='sub'>рем7квен/Qwen_html_20261120_zzeim8v0v.html</span></a>
+<a href='./рем8квенкопия/contacts.html'>рем8квенкопия<span class='sub'>рем8квенкопия/contacts.html</span></a>
+<a href='./рем8квенкопия/equipment.html'>рем8квенкопия<span class='sub'>рем8квенкопия/equipment.html</span></a>
+<a href='./рем8квенкопия/index.html'>рем8квенкопия<span class='sub'>рем8квенкопия/index.html</span></a>
+<a href='./рем8квенкопия/machining.html'>рем8квенкопия<span class='sub'>рем8квенкопия/machining.html</span></a>
+<a href='./рем8квенкопия/quality.html'>рем8квенкопия<span class='sub'>рем8квенкопия/quality.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_0ovvtlegw.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_0ovvtlegw.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_5ylz4p0la.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_5ylz4p0la.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_691f58hpl.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_691f58hpl.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_6gahd5in7.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_6gahd5in7.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_7has1n0e6.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_7has1n0e6.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_a02dgsz4l.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_a02dgsz4l.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_d6ce5nctm.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_d6ce5nctm.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_ldtmceyrl.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_ldtmceyrl.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_nndw9wx8h.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_nndw9wx8h.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_nzflqr0m3.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_nzflqr0m3.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_orb6in7ju.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_orb6in7ju.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_orqnpta2n.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_orqnpta2n.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_qfoh7vwnq.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_qfoh7vwnq.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_vpczt1l2m.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_vpczt1l2m.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_w128ozfvj.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_w128ozfvj.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_weryg9ztx.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_weryg9ztx.html</span></a>
+<a href='./рем8квенкопия/Qwen_html_20261120_ytcjztwco.html'>рем8квенкопия<span class='sub'>рем8квенкопия/Qwen_html_20261120_ytcjztwco.html</span></a>
+<a href='./ремзмл2/contacts.html'>ремзмл2<span class='sub'>ремзмл2/contacts.html</span></a>
+<a href='./ремзмл2/equipment.html'>ремзмл2<span class='sub'>ремзмл2/equipment.html</span></a>
+<a href='./ремзмл2/index.html'>ремзмл2<span class='sub'>ремзмл2/index.html</span></a>
+<a href='./ремзмл2/machining.html'>ремзмл2<span class='sub'>ремзмл2/machining.html</span></a>
+<a href='./ремзмл2/quality.html'>ремзмл2<span class='sub'>ремзмл2/quality.html</span></a>
+<a href='./ремквен8/contacts.html'>ремквен8<span class='sub'>ремквен8/contacts.html</span></a>
+<a href='./ремквен8/equipment.html'>ремквен8<span class='sub'>ремквен8/equipment.html</span></a>
+<a href='./ремквен8/index.html'>ремквен8<span class='sub'>ремквен8/index.html</span></a>
+<a href='./ремквен8/machining.html'>ремквен8<span class='sub'>ремквен8/machining.html</span></a>
+<a href='./ремквен8/quality.html'>ремквен8<span class='sub'>ремквен8/quality.html</span></a>
+<a href='./ремквен8/Qwen_html_20261120_0ovvtlegw.html'>ремквен8<span class='sub'>ремквен8/Qwen_html_20261120_0ovvtlegw.html</span></a>
+<a href='./ремквен8/Qwen_html_20261120_691f58hpl.html'>ремквен8<span class='sub'>ремквен8/Qwen_html_20261120_691f58hpl.html</span></a>
+<a href='./ремквен8/Qwen_html_20261120_6gahd5in7.html'>ремквен8<span class='sub'>ремквен8/Qwen_html_20261120_6gahd5in7.html</span></a>
+<a href='./ремквен8/Qwen_html_20261120_nndw9wx8h.html'>ремквен8<span class='sub'>ремквен8/Qwen_html_20261120_nndw9wx8h.html</span></a>
+<a href='./ремквен8/Qwen_html_20261120_vpczt1l2m.html'>ремквен8<span class='sub'>ремквен8/Qwen_html_20261120_vpczt1l2m.html</span></a>
+<a href='./ремквен8/Qwen_html_20261120_w128ozfvj.html'>ремквен8<span class='sub'>ремквен8/Qwen_html_20261120_w128ozfvj.html</span></a>
+<a href='./ремквен8/Qwen_html_20261120_weryg9ztx.html'>ремквен8<span class='sub'>ремквен8/Qwen_html_20261120_weryg9ztx.html</span></a>
+<a href='./ремклод9/remenergomash-site/index.html'>ремклод9<span class='sub'>ремклод9/remenergomash-site/index.html</span></a>
+<a href='./ремэнергомаш/index.html'>ремэнергомаш<span class='sub'>ремэнергомаш/index.html</span></a>
+</div>
+</div>
 </body>
 </html>
