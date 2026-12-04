@@ -45,27 +45,34 @@
     async function loadPages() {
       const list = document.getElementById('list');
       const status = document.getElementById('status');
-      try {
-        const res = await fetch('https://github.com');
-        const data = await res.json();
-        const htmlFiles = data.tree.filter(item =>
-          item.type === 'blob' &&
-          item.path.endsWith('.html') &&
-          item.path !== 'index.html'
-        );
+      const branches = ['master', 'main'];
 
-        status.textContent = `Найдено страниц: ${htmlFiles.length}. Нажмите на любую для просмотра:`;
+      for (const branch of branches) {
+        try {
+          const res = await fetch(`https://github.com{branch}?recursive=1`);
+          if (!res.ok) continue;
+          const data = await res.json();
+          if (!data.tree) continue;
 
-        htmlFiles.forEach(file => {
-          const a = document.createElement('a');
-          a.href = './' + file.path;
-          const folder = file.path.split('/')[0];
-          a.innerHTML = `${folder}<span class="sub">${file.path}</span>`;
-          list.appendChild(a);
-        });
-      } catch (e) {
-        status.textContent = 'Не удалось загрузить список файлов. Обновите страницу через минуту.';
+          const htmlFiles = data.tree.filter(item =>
+            item.type === 'blob' &&
+            item.path.endsWith('.html') &&
+            item.path !== 'index.html'
+          );
+
+          status.textContent = `Найдено страниц: ${htmlFiles.length}. Нажмите на любую для просмотра:`;
+
+          htmlFiles.forEach(file => {
+            const a = document.createElement('a');
+            a.href = './' + encodeURI(file.path);
+            const folder = file.path.split('/')[0];
+            a.innerHTML = `${folder}<span class="sub">${file.path}</span>`;
+            list.appendChild(a);
+          });
+          return;
+        } catch (e) {}
       }
+      status.textContent = 'Не удалось загрузить список. Подождите минуту и обновите страницу.';
     }
     loadPages();
   </script>
