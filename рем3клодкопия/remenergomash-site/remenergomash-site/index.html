@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ремэнергомаш — механическая обработка металлов и промышленное оборудование, Барнаул</title>
+  <meta name="description" content="ООО «Ремэнергомаш», Барнаул: механическая обработка металлов, изготовление деталей, валов и узлов по чертежам заказчика, оборудование ТВЧ, ультразвуковое и электротермическое.">
+  <meta name="theme-color" content="#EEECE6">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Ремэнергомаш">
+  <meta property="og:title" content="Ремэнергомаш — механическая обработка металлов и промышленное оборудование">
+  <meta property="og:description" content="Детали, валы и узлы по чертежам заказчика. Оборудование ТВЧ, ультразвуковое и электротермическое. Барнаул.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#FFFFFF"/><line x1="0" y1="0" x2="0" y2="7" stroke="#7D8791" stroke-width="0.9"/></pattern><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#164E87"/></marker><marker id="arr-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1L10 5L0 9z" fill="#2E7DB5"/></marker><marker id="arr-k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1L10 5L0 9z" fill="#20262D"/></marker></defs></svg>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" data-link aria-label="Ремэнергомаш, на главную">
+      <span class="brand-name">Ремэнергомаш</span>
+      <span class="brand-sub">Барнаул, Алтайский край</span>
+    </a>
+    <nav class="primary-nav" id="primary-nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="/" data-link data-route="home"><span class="nav-no">01</span>О заводе</a></li>
+        <li><a href="/machining" data-link data-route="machining"><span class="nav-no">02</span>Механообработка по КД</a></li>
+        <li><a href="/equipment" data-link data-route="equipment"><span class="nav-no">03</span>Оборудование ТВЧ и УЗ</a></li>
+        <li><a href="/production" data-link data-route="production"><span class="nav-no">04</span>Производство и ОТК</a></li>
+        <li><a href="/contacts" data-link data-route="contacts"><span class="nav-no">05</span>Контакты и ПТО</a></li>
+      </ul>
+      <div class="nav-extra">
+        <a href="tel:+73852529020">+7 (3852) 52-90-20</a>
+        <a class="btn btn-primary" href="/contacts" data-link data-cta="drawing">Передать чертёж</a>
+      </div>
+    </nav>
+    <a class="btn btn-primary header-cta" href="/contacts" data-link data-cta="drawing">Передать чертёж</a>
+    <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">
+      <span class="menu-toggle-bars" aria-hidden="true"></span><span class="menu-toggle-text">Меню</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ===================== 1. О ЗАВОДЕ ===================== -->
+<section class="view" id="view-home" data-route="home" aria-labelledby="home-title">
+
+  <div class="container stage-wrap">
+    <div class="stage" id="stage">
+
+      <div class="stage-canvas" id="stage-canvas">
+        <div class="stage-sticky">
+          <div class="scene-viewport">
+            <div class="scene-canvas" id="scene-container"></div>
+            <div class="scene-labels" id="scene-labels" aria-hidden="true">
+              <span class="part-label" data-part="sleeve" data-side="up"><span><b>1</b>Обойма подшипника</span></span>
+              <span class="part-label" data-part="shaft" data-side="down"><span><b>2</b>Шлицевой вал</span></span>
+              <span class="part-label" data-part="gear" data-side="up"><span><b>3</b>Зубчатое колесо</span></span>
+              <span class="part-label" data-part="inductor" data-side="down"><span><b>4</b>Индуктор ТВЧ</span></span>
+              <span class="part-label" data-part="flange" data-side="up"><span><b>5</b>Прижимной фланец</span></span>
+            </div>
+          </div>
+          <div class="stage-bar">
+            <div class="scene-controls" role="group" aria-label="Управление 3D-моделью">
+              <button type="button" class="ctl is-active" data-3d-mode="solid" aria-pressed="true">Твердотельная</button>
+              <button type="button" class="ctl" data-3d-mode="cad" aria-pressed="false">Чертёжная сетка</button>
+              <button type="button" class="ctl" data-3d-mode="explode" aria-pressed="false">Взрыв-схема</button>
+              <button type="button" class="ctl ctl-icon" data-3d-mode="zoom-in" aria-label="Приблизить">+</button>
+              <button type="button" class="ctl ctl-icon" data-3d-mode="zoom-out" aria-label="Отдалить">&minus;</button>
+              <button type="button" class="ctl" data-3d-mode="reset">Сбросить вид</button>
+            </div>
+          </div>
+          <p class="stage-note"><span class="scene-mode" id="hud-mode-label" aria-live="polite">Твердотельная модель</span><span>Демонстрационная модель, не изделие предприятия. Вращение: перетаскивание.</span></p>
+        </div>
+      </div>
+
+      <div class="hero" id="hero">
+        <p class="hero-tag">ООО «Ремэнергомаш», Барнаул</p>
+        <div class="hero-main">
+          <h1 id="home-title" class="hero-title">
+            <span class="hl"><span>Механическая</span></span>
+            <span class="hl"><span>обработка металлов</span></span>
+            <span class="hl"><span>и промышленное</span></span>
+            <span class="hl"><span>оборудование</span></span>
+          </h1>
+          <p class="hero-lead">Изготавливаем детали, валы и сборочные узлы по чертежам заказчика. Производим оборудование ТВЧ, электротермическое и ультразвуковое.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="/contacts" data-link data-cta="drawing">Передать чертёж</a>
+            <a class="btn btn-secondary" href="#directions" data-anchor>Направления</a>
+          </div>
+        </div>
+        <ul class="hero-ops" aria-label="Операции механообработки">
+          <li><a href="/machining#op-turning" data-link><span class="cell-no">01</span>Токарная и фрезерная обработка</a></li>
+          <li><a href="/machining#op-gear" data-link><span class="cell-no">02</span>Зуборезные и шлицевые операции</a></li>
+          <li><a href="/machining#op-grinding" data-link><span class="cell-no">03</span>Круглая и плоская шлифовка</a></li>
+          <li><a href="/machining#op-heat" data-link><span class="cell-no">04</span>Закалка ТВЧ и термообработка</a></li>
+        </ul>
+      </div>
+
+      <section class="story" id="story" aria-label="Устройство демонстрационной модели">
+        <ol class="story-steps" id="story-steps">
+          <li class="story-step is-active" data-step="0">
+            <div class="step-card">
+              <p class="step-meta"><span>Шаг 1 из 4</span><span>Твердотельная модель</span></p>
+              <h2>Узел из пяти деталей</h2>
+              <p>Условный узел: обойма подшипника, шлицевой вал, зубчатое колесо, индуктор ТВЧ и прижимной фланец. Модель демонстрационная: она показывает язык конструкторской документации, а не изделие предприятия.</p>
+            </div>
+          </li>
+          <li class="story-step" data-step="1">
+            <div class="step-card">
+              <p class="step-meta"><span>Шаг 2 из 4</span><span>Взрыв-схема</span></p>
+              <h2>Детали расходятся вдоль оси</h2>
+              <p>Так читается состав узла и порядок сборки. Номера на выносках совпадают с нумерацией деталей и следуют за ними при вращении.</p>
+              <ol class="parts-legend">
+                <li>Обойма подшипника</li>
+                <li>Шлицевой вал</li>
+                <li>Зубчатое колесо</li>
+                <li>Индуктор ТВЧ</li>
+                <li>Прижимной фланец</li>
+              </ol>
+            </div>
+          </li>
+          <li class="story-step" data-step="2">
+            <div class="step-card">
+              <p class="step-meta"><span>Шаг 3 из 4</span><span>Чертёжная сетка (CAD)</span></p>
+              <h2>Рёбра без заливки</h2>
+              <p>Каркасный режим показывает геометрию так, как её видит конструктор. Эти режимы всегда доступны кнопками над моделью.</p>
+            </div>
+          </li>
+          <li class="story-step" data-step="3">
+            <div class="step-card">
+              <p class="step-meta"><span>Шаг 4 из 4</span><span>Сборка</span></p>
+              <h2>Деталь начинается с чертежа</h2>
+              <p>Предприятие изготавливает детали, валы и сборочные узлы по чертежам заказчика. Передайте чертёж или техническое задание в ПТО.</p>
+              <a class="btn btn-primary" href="/contacts" data-link data-cta="drawing">Передать чертёж</a>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </div>
+
+  <section class="block" id="directions" aria-labelledby="dir-title">
+    <div class="container">
+      <div class="block-head" data-reveal>
+        <h2 id="dir-title">Направления</h2>
+        <p>Четыре раздела сайта: от изготовления деталей до технического запроса.</p>
+      </div>
+      <div class="dir-grid" data-reveal>
+        <a class="dir-cell is-white" href="/machining" data-link>
+          <span class="cell-no">02</span>
+          <h3>Механообработка по чертежам заказчика</h3>
+          <p>Токарная и фрезерная обработка, зуборезные и шлицевые операции, шлифование, закалка ТВЧ и термообработка.</p>
+          <span class="dir-fig"><svg class="figure-svg" viewBox="0 0 640 256" role="img" aria-label="Демонстрационная схема ступенчатого вала со шлицевым участком" preserveAspectRatio="xMidYMid meet"><polygon class="ln hatch" points="70,94 120,94 120,82 170,82 170,70 330,70 330,82 400,82 400,92 540,92 540,98 575,98 575,142 540,142 540,148 400,148 400,158 330,158 330,170 170,170 170,158 120,158 120,146 70,146"/><line class="ctr" x1="46" y1="120" x2="600" y2="120"/><line class="ln-thin" x1="400" y1="98" x2="540" y2="98"/><line class="ln-thin" x1="400" y1="142" x2="540" y2="142"/><line class="ln-thin" x1="412" y1="92" x2="412" y2="98"/><line class="ln-thin" x1="412" y1="142" x2="412" y2="148"/><line class="ln-thin" x1="428" y1="92" x2="428" y2="98"/><line class="ln-thin" x1="428" y1="142" x2="428" y2="148"/><line class="ln-thin" x1="444" y1="92" x2="444" y2="98"/><line class="ln-thin" x1="444" y1="142" x2="444" y2="148"/><line class="ln-thin" x1="460" y1="92" x2="460" y2="98"/><line class="ln-thin" x1="460" y1="142" x2="460" y2="148"/><line class="ln-thin" x1="476" y1="92" x2="476" y2="98"/><line class="ln-thin" x1="476" y1="142" x2="476" y2="148"/><line class="ln-thin" x1="492" y1="92" x2="492" y2="98"/><line class="ln-thin" x1="492" y1="142" x2="492" y2="148"/><line class="ln-thin" x1="508" y1="92" x2="508" y2="98"/><line class="ln-thin" x1="508" y1="142" x2="508" y2="148"/><line class="ln-thin" x1="524" y1="92" x2="524" y2="98"/><line class="ln-thin" x1="524" y1="142" x2="524" y2="148"/><line class="dim" x1="95" y1="94" x2="95" y2="46"/><text class="dimtxt" x="95" y="41" text-anchor="middle">Ø52 h6</text><line class="dim" x1="250" y1="70" x2="250" y2="46"/><text class="dimtxt" x="250" y="41" text-anchor="middle">Ø100 h6</text><line class="dim" x1="470" y1="92" x2="470" y2="46"/><text class="dimtxt" x="470" y="41" text-anchor="middle">шлицы</text><line class="dim" x1="70" y1="148" x2="70" y2="220"/><line class="dim" x1="575" y1="148" x2="575" y2="220"/><line class="dim dim-arrows" x1="70" y1="214" x2="575" y2="214"/><text class="dimtxt" x="322.5" y="209" text-anchor="middle">505</text><line class="dim" x1="170" y1="170" x2="170" y2="194"/><line class="dim" x1="330" y1="170" x2="330" y2="194"/><line class="dim dim-arrows" x1="170" y1="188" x2="330" y2="188"/><text class="dimtxt" x="250.0" y="183" text-anchor="middle">160</text><text class="dimtxt" x="572" y="80" text-anchor="end">Ra 0.63</text><text class="note" x="70" y="246" text-anchor="start">Демонстрационная схема. Размеры и обозначения условные.</text></svg></span>
+          <span class="dir-go">Перейти к механообработке</span>
+        </a>
+        <a class="dir-cell is-cool" href="/equipment" data-link>
+          <span class="cell-no">03</span>
+          <h3>Оборудование ТВЧ, ультразвуковое и электротермическое</h3>
+          <p>Установки индукционного нагрева, электротермические комплексы, ультразвуковые ванны и генераторы.</p>
+          <span class="dir-fig"><svg class="figure-svg" viewBox="0 0 640 300" role="img" aria-label="Демонстрационная схема установки ТВЧ: силовой шкаф, согласующий блок, индуктор, охлаждение" preserveAspectRatio="xMidYMid meet"><rect class="ln fill-white" x="30" y="50" width="130" height="190"/><rect class="ln-thin fill-none" x="38" y="58" width="114" height="174"/><line class="ln-thin" x1="46" y1="204" x2="144" y2="204"/><line class="ln-thin" x1="46" y1="209" x2="144" y2="209"/><line class="ln-thin" x1="46" y1="214" x2="144" y2="214"/><line class="ln-thin" x1="46" y1="219" x2="144" y2="219"/><line class="ln-thin" x1="46" y1="224" x2="144" y2="224"/><text class="tl-s" x="95.0" y="84" text-anchor="middle">Силовой шкаф</text><text class="note" x="95.0" y="100" text-anchor="middle">генератор</text><rect class="ln fill-white" x="192" y="108" width="100" height="74"/><text class="tl-s" x="242" y="142" text-anchor="middle">Согласующий</text><text class="note" x="242" y="160" text-anchor="middle">блок</text><line class="ln-bus" x1="160" y1="130" x2="192" y2="130"/><line class="ln-bus" x1="160" y1="160" x2="192" y2="160"/><line class="ln-bus" x1="292" y1="130" x2="340" y2="130"/><line class="ln-bus" x1="292" y1="160" x2="340" y2="160"/><polygon class="ln fill-white" points="330,127 372,127 372,117 540,117 540,127 580,127 580,163 540,163 540,173 372,173 372,163 330,163"/><line class="ctr" x1="310" y1="145" x2="600" y2="145"/><rect class="ln fill-copper" x="388" y="103" width="14" height="10"/><rect class="ln fill-copper" x="388" y="177" width="14" height="10"/><rect class="ln fill-copper" x="418" y="103" width="14" height="10"/><rect class="ln fill-copper" x="418" y="177" width="14" height="10"/><rect class="ln fill-copper" x="448" y="103" width="14" height="10"/><rect class="ln fill-copper" x="448" y="177" width="14" height="10"/><rect class="ln fill-copper" x="478" y="103" width="14" height="10"/><rect class="ln fill-copper" x="478" y="177" width="14" height="10"/><rect class="ln fill-copper" x="508" y="103" width="14" height="10"/><rect class="ln fill-copper" x="508" y="177" width="14" height="10"/><line class="ln-bus" x1="395" y1="103" x2="395" y2="88"/><line class="ln-bus" x1="395" y1="88" x2="340" y2="88"/><line class="ln-bus" x1="340" y1="88" x2="340" y2="130"/><line class="ln-bus" x1="395" y1="187" x2="395" y2="202"/><line class="ln-bus" x1="395" y1="202" x2="340" y2="202"/><line class="ln-bus" x1="340" y1="202" x2="340" y2="160"/><line class="dim" x1="455" y1="103" x2="500" y2="60"/><text class="dimtxt" x="500" y="56" text-anchor="start">индуктор</text><line class="dim" x1="560" y1="160" x2="600" y2="214"/><text class="dimtxt" x="600" y="228" text-anchor="end">деталь</text><rect class="ln fill-white" x="206" y="214" width="100" height="38"/><text class="note" x="256" y="238" text-anchor="middle">Охлаждение</text><path class="ln-water" d="M206 233 H178 V205" fill="none" marker-end="url(#arr-w)"/><path class="ln-water" d="M306 233 H420 V196" fill="none" marker-end="url(#arr-w)"/><text class="dimtxt" x="350" y="268" text-anchor="middle">контур воды</text><text class="note" x="30" y="292" text-anchor="start">Демонстрационная схема установки индукционного нагрева. Не изображает конкретную модель.</text></svg></span>
+          <span class="dir-go">Открыть каталог оборудования</span>
+        </a>
+        <a class="dir-cell is-deep" href="/production" data-link>
+          <span class="cell-no">04</span>
+          <h3>Производство и контроль качества</h3>
+          <p>Как строится работа с заказом: от технического задания до итогового контроля и документации.</p>
+          <span class="dir-fig"><svg class="figure-svg" viewBox="0 0 640 270" role="img" aria-label="Иллюстрация условной последовательности производственных участков" preserveAspectRatio="xMidYMid meet"><rect class="ln-thin fill-none" x="10" y="20" width="620" height="230"/><rect class="ln fill-white" x="26" y="100" width="104" height="70"/><text class="tl-s" x="78.0" y="133.0" text-anchor="middle">Приёмка</text><text class="note" x="78.0" y="149.0" text-anchor="middle">документации</text><line class="ln-bus" x1="130" y1="135" x2="150" y2="135" marker-end="url(#arr-k)"/><rect class="ln fill-white" x="150" y="100" width="104" height="70"/><text class="tl-s" x="202.0" y="133.0" text-anchor="middle">Механо-</text><text class="note" x="202.0" y="149.0" text-anchor="middle">обработка</text><line class="ln-bus" x1="254" y1="135" x2="274" y2="135" marker-end="url(#arr-k)"/><rect class="ln fill-white" x="274" y="100" width="104" height="70"/><text class="tl-s" x="326.0" y="133.0" text-anchor="middle">Термо-</text><text class="note" x="326.0" y="149.0" text-anchor="middle">обработка, ТВЧ</text><line class="ln-bus" x1="378" y1="135" x2="398" y2="135" marker-end="url(#arr-k)"/><rect class="ln fill-white" x="398" y="100" width="104" height="70"/><text class="tl-s" x="450.0" y="139.0" text-anchor="middle">Шлифование</text><line class="ln-bus" x1="502" y1="135" x2="522" y2="135" marker-end="url(#arr-k)"/><rect class="ln fill-white" x="522" y="100" width="104" height="70"/><text class="tl-s" x="574.0" y="139.0" text-anchor="middle">Контроль</text><text class="tl" x="320" y="62" text-anchor="middle">Условная последовательность участков</text><text class="note" x="40" y="214" text-anchor="start">Иллюстрация общей логики маршрута детали. Не является планом предприятия.</text></svg></span>
+          <span class="dir-go">Посмотреть, как мы работаем</span>
+        </a>
+        <div class="dir-cell is-copper">
+          <span class="cell-no">05</span>
+          <h3>Контакты и технический запрос</h3>
+          <p>Телефон, адреса, форма обращения в ПТО и подготовка сопроводительного листа к чертежам.</p>
+          <dl class="dir-contact">
+            <div><dt>Телефон</dt><dd><a href="tel:+73852529020">+7 (3852) 52-90-20</a></dd></div>
+            <div><dt>Производственная площадка</dt><dd>г. Барнаул, ул. П. С. Кулагина, 28/7А</dd></div>
+          </dl>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="/contacts" data-link data-cta="drawing">Передать чертёж</a>
+            <a class="btn btn-secondary" href="/contacts" data-link>Контакты</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block-cool" aria-labelledby="chain-title">
+    <div class="container">
+      <div class="block-head" data-reveal>
+        <h2 id="chain-title">Типовая последовательность изготовления детали</h2>
+        <p>Общая схема. Состав и порядок операций определяются чертежом заказчика.</p>
+      </div>
+      <ol class="chain" id="chain"><li><span>Чертёж и техническое задание</span></li><li><span>Технологический маршрут</span></li><li><span>Токарная и фрезерная обработка</span></li><li><span>Зуборезные и шлицевые операции</span></li><li><span>Закалка ТВЧ, термообработка</span></li><li><span>Шлифование</span></li><li><span>Контроль</span></li></ol>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="about-title">
+    <div class="container about">
+      <div class="about-main" data-reveal>
+        <h2 id="about-title" class="kicker-title">О предприятии</h2>
+        <p class="about-statement">ООО «Ремэнергомаш» работает в Барнауле: изготавливает детали, валы и сборочные узлы по чертежам заказчика и производит промышленное оборудование.</p>
+        <dl class="facts">
+          <div><dt>Директор</dt><dd>Алексей Костяной</dd></div>
+          <div><dt>Город</dt><dd>Барнаул, Алтайский край</dd></div>
+          <div><dt>ИНН</dt><dd>2224164175</dd></div>
+        </dl>
+      </div>
+      <figure class="photo-slot " data-reveal>
+  <div class="photo-frame" role="img" aria-label="Заглушка для фотографии: Производственная площадка"><svg class="slot-svg" viewBox="0 0 160 100" role="img" aria-label="" preserveAspectRatio="xMidYMid meet"><rect class="ln-thin fill-none" x="0" y="0" width="160" height="100"/><line class="ln-thin" x1="0" y1="0" x2="160" y2="100"/><line class="ln-thin" x1="160" y1="0" x2="0" y2="100"/></svg></div>
+  <figcaption><strong>Производственная площадка</strong><span>Место для фотографии предприятия. Концептуальная заглушка, заменить реальным снимком.</span></figcaption>
+</figure>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta" data-reveal>
+        <div class="cta-main">
+          <h2 id="cta-title">Есть чертёж или техническое задание?</h2>
+          <p>Передайте их в ПТО. Сайт не отправляет файлы: он готовит сопроводительный лист, а способ передачи документов согласуется по телефону.</p>
+          <a class="btn btn-primary" href="/contacts" data-link data-cta="drawing">Передать чертёж</a>
+        </div>
+        <ol class="cta-steps">
+          <li><span class="cell-no">01</span>Подготовьте файлы: PDF, STEP, STP, DXF, DWG или CDW.</li>
+          <li><span class="cell-no">02</span>Заполните форму ПТО и опишите задачу.</li>
+          <li><span class="cell-no">03</span>Скачайте сопроводительный лист и передайте его вместе с файлами.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</section>
+
+<!-- ===================== 2. МЕХАНООБРАБОТКА ПО КД ===================== -->
+<section class="view" id="view-machining" data-route="machining" aria-labelledby="mach-title" hidden>
+  <div class="page-band">
+    <div class="container page-band-grid">
+      <div class="band-main">
+        <p class="band-no">Раздел 02</p>
+        <h1 id="mach-title">Механообработка по конструкторской документации</h1>
+      </div>
+      <p class="lead">Изготовление деталей, валов и сборочных узлов по чертежам заказчика. Состав операций, размеры и допуски определяются чертежом и согласуются с ПТО.</p>
+    </div>
+  </div>
+  <div class="container machining-layout">
+    <aside class="ops-aside" aria-label="Операции">
+      <p class="aside-title">Операции</p>
+      <ul class="ops-nav" id="ops-nav"><li><a href="#op-turning" data-op="turning">Токарная и фрезерная обработка</a></li><li><a href="#op-gear" data-op="gear">Зуборезные и шлицевые операции</a></li><li><a href="#op-parts" data-op="parts">Валы и корпусные детали</a></li><li><a href="#op-heat" data-op="heat">Закалка ТВЧ и термообработка</a></li><li><a href="#op-grinding" data-op="grinding">Круглая и плоская шлифовка</a></li>
+        <li><a href="#route-builder" data-op="builder">Конструктор маршрута</a></li>
+      </ul>
+    </aside>
+    <div class="ops-main">
+      <div class="ops-list">
+<article class="op" id="op-turning" data-op="turning" data-reveal>
+  <div class="op-head">
+    <div class="op-fig"><svg class="figure-svg" viewBox="0 0 640 260" role="img" aria-label="Демонстрационная схема токарной обработки вала" preserveAspectRatio="xMidYMid meet"><polygon class="ln hatch" points="90,100 150,100 150,84 360,84 360,96 470,96 470,164 360,164 360,176 150,176 150,160 90,160"/><line class="ctr" x1="50" y1="130" x2="560" y2="130"/><polygon class="ln fill-white" points="50,122 90,127 90,133 50,138"/><polygon class="ln fill-white" points="470,127 510,122 510,138 470,133"/><polygon class="ln fill-tool" points="250,40 330,40 330,62 278,78 250,78"/><line class="ln" x1="278" y1="78" x2="278" y2="84"/><line class="dim" x1="300" y1="40" x2="300" y2="22"/><text class="dimtxt" x="300" y="17" text-anchor="middle">резец</text><path class="dim" d="M200 190 a22 22 0 1 0 44 0" fill="none" marker-end="url(#arr)"/><text class="dimtxt" x="222" y="226" text-anchor="middle">вращение</text><line class="dim" x1="340" y1="196" x2="430" y2="196" marker-end="url(#arr)"/><text class="dimtxt" x="385" y="214" text-anchor="middle">подача</text><text class="note" x="50" y="252" text-anchor="start">Демонстрационная схема. Размеры не указаны.</text></svg></div>
+    <div class="op-body">
+      <span class="cell-no">01</span>
+      <h3>Токарная и фрезерная обработка</h3>
+      <p>Обработка деталей вращения, плоскостей, пазов и посадочных поверхностей по чертежам заказчика.</p>
+      <button type="button" class="link-btn acc-trigger" aria-expanded="false" aria-controls="panel-turning" id="trigger-turning">
+        <span class="acc-label">Подробнее</span><span class="acc-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+  <div class="acc-panel" id="panel-turning" role="region" aria-labelledby="trigger-turning" inert>
+    <div class="acc-inner">
+      <div class="acc-content">
+        <p>Токарная обработка формирует наружные и внутренние поверхности вращения, торцы, канавки и резьбы. Фрезерная обработка применяется для плоскостей, пазов, уступов и контурных поверхностей.</p>
+        <p class="muted">Размеры, допуски и шероховатость определяются чертежом и согласуются с ПТО до начала работ.</p>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary js-spec" data-op="turning">Спецификация</button>
+          <button type="button" class="btn btn-secondary js-collapse" data-op="turning">Свернуть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="op" id="op-gear" data-op="gear" data-reveal>
+  <div class="op-head">
+    <div class="op-fig"><svg class="figure-svg" viewBox="0 0 520 278" role="img" aria-label="Демонстрационная схема зубчатого колеса: вид и разрез ступицы" preserveAspectRatio="xMidYMid meet"><polygon class="ln fill-white" points="254.0,132.1 269.7,137.5 268.7,146.3 252.1,147.8 249.2,158.0 262.5,168.0 258.8,176.0 242.6,172.3 236.7,181.1 246.2,194.7 240.3,201.2 225.9,192.7 217.7,199.2 222.5,215.1 214.8,219.4 203.8,206.9 193.9,210.5 193.6,227.2 185.0,228.9 178.4,213.6 167.9,214.0 162.5,229.7 153.7,228.7 152.2,212.1 142.0,209.2 132.0,222.5 124.0,218.8 127.7,202.6 118.9,196.7 105.3,206.2 98.8,200.3 107.3,185.9 100.8,177.7 84.9,182.5 80.6,174.8 93.1,163.8 89.5,153.9 72.8,153.6 71.1,145.0 86.4,138.4 86.0,127.9 70.3,122.5 71.3,113.7 87.9,112.2 90.8,102.0 77.5,92.0 81.2,84.0 97.4,87.7 103.3,78.9 93.8,65.3 99.7,58.8 114.1,67.3 122.3,60.8 117.5,44.9 125.2,40.6 136.2,53.1 146.1,49.5 146.4,32.8 155.0,31.1 161.6,46.4 172.1,46.0 177.5,30.3 186.3,31.3 187.8,47.9 198.0,50.8 208.0,37.5 216.0,41.2 212.3,57.4 221.1,63.3 234.7,53.8 241.2,59.7 232.7,74.1 239.2,82.3 255.1,77.5 259.4,85.2 246.9,96.2 250.5,106.1 267.2,106.4 268.9,115.0 253.6,121.6"/><circle class="ctr" cx="170" cy="130" r="92" fill="none"/><circle class="ln fill-white" cx="170" cy="130" r="26"/><rect class="ln fill-white" x="165" y="99" width="10" height="10"/><line class="ctr" x1="50" y1="130" x2="290" y2="130"/><line class="ctr" x1="170" y1="14" x2="170" y2="246"/><polygon class="ln hatch" points="360,52 420,52 420,208 360,208"/><rect class="ln fill-white" x="360" y="104" width="60" height="52"/><line class="ctr" x1="340" y1="130" x2="440" y2="130"/><line class="dim dim-arrows" x1="448" y1="52" x2="448" y2="208"/><text class="dimtxt" transform="translate(442,130.0) rotate(-90)" text-anchor="middle">Ø условный</text><line class="dim" x1="360" y1="208" x2="360" y2="242"/><line class="dim" x1="420" y1="208" x2="420" y2="242"/><line class="dim dim-arrows" x1="360" y1="236" x2="420" y2="236"/><text class="dimtxt" x="390.0" y="231" text-anchor="middle">b</text><line class="dim" x1="104" y1="196" x2="20" y2="252"/><text class="dimtxt" x="20" y="268" text-anchor="start">делительная окружность</text><text class="note" x="330" y="22" text-anchor="start">Вид и разрез ступицы</text><text class="note" x="20" y="20" text-anchor="start">Демонстрационная схема.</text></svg></div>
+    <div class="op-body">
+      <span class="cell-no">02</span>
+      <h3>Зуборезные и шлицевые операции</h3>
+      <p>Нарезание зубьев и шлицев на зубчатых колёсах и валах по параметрам чертежа.</p>
+      <button type="button" class="link-btn acc-trigger" aria-expanded="false" aria-controls="panel-gear" id="trigger-gear">
+        <span class="acc-label">Подробнее</span><span class="acc-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+  <div class="acc-panel" id="panel-gear" role="region" aria-labelledby="trigger-gear" inert>
+    <div class="acc-inner">
+      <div class="acc-content">
+        <p>Зуборезные операции формируют зубчатый венец, шлицевые — шлицевые соединения на валах и во втулках. Параметры зацепления и шлицев задаются конструкторской документацией.</p>
+        <p class="muted">Для расчёта маршрута нужен чертёж с параметрами зубьев или шлицев.</p>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary js-spec" data-op="gear">Спецификация</button>
+          <button type="button" class="btn btn-secondary js-collapse" data-op="gear">Свернуть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="op" id="op-parts" data-op="parts" data-reveal>
+  <div class="op-head">
+    <div class="op-fig"><svg class="figure-svg" viewBox="0 0 540 260" role="img" aria-label="Демонстрационная схема корпусной детали в разрезе" preserveAspectRatio="xMidYMid meet"><polygon class="ln hatch" points="60,60 460,60 460,200 60,200"/><rect class="ln fill-white" x="150" y="90" width="220" height="80"/><rect class="ln fill-white" x="60" y="60" width="0" height="0"/><rect class="ln-thin fill-none" x="150" y="104" width="220" height="52"/><line class="ctr" x1="30" y1="130" x2="490" y2="130"/><line class="ctr" x1="260" y1="40" x2="260" y2="224"/><rect class="ln-thin fill-white" x="80" y="60" width="20" height="140"/><line class="ctr" x1="90" y1="46" x2="90" y2="214"/><rect class="ln-thin fill-white" x="420" y="60" width="20" height="140"/><line class="ctr" x1="430" y1="46" x2="430" y2="214"/><line class="dim" x1="150" y1="170" x2="150" y2="242"/><line class="dim" x1="370" y1="170" x2="370" y2="242"/><line class="dim dim-arrows" x1="150" y1="236" x2="370" y2="236"/><text class="dimtxt" x="260.0" y="231" text-anchor="middle">Посадочное отверстие</text><line class="dim dim-arrows" x1="40" y1="60" x2="40" y2="200"/><text class="dimtxt" transform="translate(34,130.0) rotate(-90)" text-anchor="middle">H</text><line class="dim" x1="430" y1="60" x2="500" y2="36"/><text class="dimtxt" x="500" y="32" text-anchor="end">отверстия под крепёж</text><text class="note" x="60" y="252" text-anchor="start">Демонстрационная схема. Размеры не указаны.</text></svg></div>
+    <div class="op-body">
+      <span class="cell-no">03</span>
+      <h3>Валы и корпусные детали</h3>
+      <p>Изготовление валов, корпусов и сборочных узлов по чертежам заказчика.</p>
+      <button type="button" class="link-btn acc-trigger" aria-expanded="false" aria-controls="panel-parts" id="trigger-parts">
+        <span class="acc-label">Подробнее</span><span class="acc-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+  <div class="acc-panel" id="panel-parts" role="region" aria-labelledby="trigger-parts" inert>
+    <div class="acc-inner">
+      <div class="acc-content">
+        <p>Деталь может проходить несколько операций подряд: механическую обработку, термообработку, шлифование. Сборочные узлы изготавливаются по сборочному чертежу и спецификации заказчика.</p>
+        <p class="muted">Укажите в заявке материал, количество и требования к сопроводительной документации.</p>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary js-spec" data-op="parts">Спецификация</button>
+          <button type="button" class="btn btn-secondary js-collapse" data-op="parts">Свернуть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="op" id="op-heat" data-op="heat" data-reveal>
+  <div class="op-head">
+    <div class="op-fig"><svg class="figure-svg" viewBox="0 0 600 260" role="img" aria-label="Демонстрационная схема поверхностной закалки вала с индуктором" preserveAspectRatio="xMidYMid meet"><polygon class="ln fill-white" points="70,98 130,98 130,84 460,84 460,98 520,98 520,158 460,158 460,172 130,172 130,158 70,158"/><rect class="hard-layer" x="130" y="84" width="330" height="9"/><rect class="hard-layer" x="130" y="163" width="330" height="9"/><line class="ctr" x1="46" y1="128" x2="548" y2="128"/><rect class="ln fill-copper" x="180" y="66" width="18" height="12"/><rect class="ln fill-copper" x="180" y="178" width="18" height="12"/><rect class="ln fill-copper" x="218" y="66" width="18" height="12"/><rect class="ln fill-copper" x="218" y="178" width="18" height="12"/><rect class="ln fill-copper" x="256" y="66" width="18" height="12"/><rect class="ln fill-copper" x="256" y="178" width="18" height="12"/><rect class="ln fill-copper" x="294" y="66" width="18" height="12"/><rect class="ln fill-copper" x="294" y="178" width="18" height="12"/><rect class="ln fill-copper" x="332" y="66" width="18" height="12"/><rect class="ln fill-copper" x="332" y="178" width="18" height="12"/><rect class="ln fill-copper" x="370" y="66" width="18" height="12"/><rect class="ln fill-copper" x="370" y="178" width="18" height="12"/><rect class="ln fill-copper" x="408" y="66" width="18" height="12"/><rect class="ln fill-copper" x="408" y="178" width="18" height="12"/><line class="ln" x1="189" y1="66" x2="189" y2="32"/><line class="ln" x1="189" y1="32" x2="76" y2="32"/><line class="ln" x1="189" y1="190" x2="189" y2="224"/><line class="ln" x1="189" y1="224" x2="76" y2="224"/><text class="dimtxt" x="76" y="24" text-anchor="start">к генератору ТВЧ</text><line class="dim" x1="300" y1="66" x2="300" y2="34"/><text class="dimtxt" x="300" y="30" text-anchor="middle">индуктор</text><line class="dim" x1="440" y1="89" x2="596" y2="50"/><text class="dimtxt" x="596" y="46" text-anchor="end">упрочнённый слой</text><text class="dimtxt" x="530" y="200" text-anchor="end">52–56 HRC</text><text class="note" x="330" y="218" text-anchor="start">условные данные</text><text class="note" x="70" y="252" text-anchor="start">Демонстрационная схема закалки ТВЧ. Значения условные.</text></svg></div>
+    <div class="op-body">
+      <span class="cell-no">04</span>
+      <h3>Закалка ТВЧ и термообработка</h3>
+      <p>Упрочнение рабочих поверхностей деталей индукционным нагревом и термическая обработка.</p>
+      <button type="button" class="link-btn acc-trigger" aria-expanded="false" aria-controls="panel-heat" id="trigger-heat">
+        <span class="acc-label">Подробнее</span><span class="acc-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+  <div class="acc-panel" id="panel-heat" role="region" aria-labelledby="trigger-heat" inert>
+    <div class="acc-inner">
+      <div class="acc-content">
+        <p>Закалка ТВЧ — поверхностное упрочнение: нагрев поверхностного слоя токами высокой частоты с последующим охлаждением. Требуемые твёрдость и глубина слоя задаются чертежом.</p>
+        <p class="muted">Значения на схеме условные и не относятся к продукции предприятия.</p>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary js-spec" data-op="heat">Спецификация</button>
+          <button type="button" class="btn btn-secondary js-collapse" data-op="heat">Свернуть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+<article class="op" id="op-grinding" data-op="grinding" data-reveal>
+  <div class="op-head">
+    <div class="op-fig"><svg class="figure-svg" viewBox="0 0 640 280" role="img" aria-label="Демонстрационная схема круглого наружного шлифования вала" preserveAspectRatio="xMidYMid meet"><polygon class="ln fill-white" points="70,106 210,106 210,96 500,96 500,106 560,106 560,174 500,174 500,184 210,184 210,174 70,174"/><line class="ctr" x1="46" y1="140" x2="590" y2="140"/><circle class="ln hatch" cx="350" cy="52" r="44"/><circle class="ln fill-white" cx="350" cy="52" r="12"/><line class="ctr" x1="350" y1="2" x2="350" y2="104"/><line class="dim" x1="396" y1="40" x2="450" y2="24"/><text class="dimtxt" x="450" y="20" text-anchor="start">шлифовальный круг</text><path class="dim" d="M388 24 a46 46 0 0 1 4 40" fill="none" marker-end="url(#arr)"/><path class="dim" d="M120 214 a22 22 0 1 0 44 0" fill="none" marker-end="url(#arr)"/><text class="dimtxt" x="142" y="250" text-anchor="middle">вращение детали</text><line class="dim" x1="210" y1="184" x2="210" y2="224"/><line class="dim" x1="500" y1="184" x2="500" y2="224"/><line class="dim dim-arrows" x1="210" y1="218" x2="500" y2="218"/><text class="dimtxt" x="355.0" y="213" text-anchor="middle">поверхность шлифования</text><text class="dimtxt" x="585" y="100" text-anchor="end">Ra 0.63</text><text class="note" x="30" y="272" text-anchor="start">Демонстрационная схема круглого шлифования. Обозначения условные.</text></svg></div>
+    <div class="op-body">
+      <span class="cell-no">05</span>
+      <h3>Круглая и плоская шлифовка</h3>
+      <p>Финишная обработка цилиндрических и плоских поверхностей деталей.</p>
+      <button type="button" class="link-btn acc-trigger" aria-expanded="false" aria-controls="panel-grinding" id="trigger-grinding">
+        <span class="acc-label">Подробнее</span><span class="acc-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+  <div class="acc-panel" id="panel-grinding" role="region" aria-labelledby="trigger-grinding" inert>
+    <div class="acc-inner">
+      <div class="acc-content">
+        <p>Шлифование применяется для получения требуемых размеров и шероховатости посадочных и рабочих поверхностей после механической и термической обработки.</p>
+        <p class="muted">Требования к размерам и шероховатости берутся из чертежа заказчика.</p>
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary js-spec" data-op="grinding">Спецификация</button>
+          <button type="button" class="btn btn-secondary js-collapse" data-op="grinding">Свернуть</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</article></div>
+
+      <section class="builder" id="route-builder" aria-labelledby="rb-title" data-reveal>
+        <div class="builder-head">
+          <h2 id="rb-title">Формирование технологического маршрута</h2>
+          <p>Демонстрационный конструктор показывает последовательность операций. Стоимость, сроки и технологические параметры не рассчитываются. Список материалов — варианты формы, а не подтверждение возможностей производства.</p>
+        </div>
+        <div class="builder-grid">
+          <form class="builder-form" id="route-form" novalidate>
+            <div class="field">
+              <label for="rb-material">Марка материала</label>
+              <select id="rb-material" name="material"><option value="">Не выбран</option><option>Сталь 45</option><option>40Х</option><option>09Г2С</option><option>12Х18Н10Т</option><option>ВТ1-0</option><option>Другой, по чертежу</option></select>
+            </div>
+            <fieldset class="field">
+              <legend>Требуемые операции</legend>
+              <label class="check"><input type="checkbox" name="ops" value="turning"><span>Токарная и фрезерная обработка</span></label>
+              <label class="check"><input type="checkbox" name="ops" value="gear"><span>Зуборезные и шлицевые операции</span></label>
+              <label class="check"><input type="checkbox" name="ops" value="heat"><span>Закалка ТВЧ и термообработка</span></label>
+              <label class="check"><input type="checkbox" name="ops" value="grinding"><span>Круглая и плоская шлифовка</span></label>
+            </fieldset>
+            <div class="field">
+              <label for="rb-type">Тип обработки</label>
+              <select id="rb-type" name="type">
+                <option>Черновая</option><option>Чистовая</option><option selected>Черновая и чистовая</option><option>По чертежу</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rb-series">Предполагаемая серийность</label>
+              <select id="rb-series" name="series">
+                <option>Единичное изделие</option><option>Мелкая серия</option><option>Серия</option><option selected>Уточняется</option>
+              </select>
+            </div>
+            <button type="reset" class="btn btn-secondary" id="rb-reset">Сбросить выбор</button>
+          </form>
+          <div class="spec-card" aria-live="polite">
+            <h3>Предварительная спецификация</h3>
+            <div id="rb-result"></div>
+            <button type="button" class="btn btn-primary" id="rb-send">Перенести в заявку ПТО</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 3. ОБОРУДОВАНИЕ ТВЧ И УЗ ===================== -->
+<section class="view" id="view-equipment" data-route="equipment" aria-labelledby="eq-title" hidden>
+  <div class="page-band">
+    <div class="container page-band-grid">
+      <div class="band-main">
+        <p class="band-no">Раздел 03</p>
+        <h1 id="eq-title">Оборудование ТВЧ и УЗ</h1>
+      </div>
+      <p class="lead">Промышленное оборудование, которое производит предприятие. Подтверждённые технические данные публикуются по документации предприятия.</p>
+    </div>
+    <div class="container">
+      <div class="seg" role="tablist" aria-label="Категории оборудования" id="eq-tabs"><button type="button" role="tab" class="seg-btn" id="tab-tvch" data-cat="tvch" aria-controls="eqp-tvch" aria-selected="true" tabindex="0"><span class="cell-no">01</span>Оборудование ТВЧ</button><button type="button" role="tab" class="seg-btn" id="tab-eterm" data-cat="eterm" aria-controls="eqp-eterm" aria-selected="false" tabindex="-1"><span class="cell-no">02</span>Электротермическое оборудование</button><button type="button" role="tab" class="seg-btn" id="tab-uz" data-cat="uz" aria-controls="eqp-uz" aria-selected="false" tabindex="-1"><span class="cell-no">03</span>Ультразвуковое оборудование</button><button type="button" role="tab" class="seg-btn" id="tab-hf" data-cat="hf" aria-controls="eqp-hf" aria-selected="false" tabindex="-1"><span class="cell-no">04</span>Высокочастотное оборудование</button></div>
+    </div>
+  </div>
+  <div class="container eq-container">
+<div class="eq-panel" role="tabpanel" id="eqp-tvch" aria-labelledby="tab-tvch" data-cat="tvch">
+  <div class="eq-intro"><h2>Оборудование ТВЧ</h2><p class="lead">Установки и генераторы индукционного нагрева токами высокой частоты. Применяются для поверхностной закалки и нагрева деталей.</p></div>
+  
+<article class="spread">
+  <figure class="spread-fig"><svg class="figure-svg" viewBox="0 0 640 300" role="img" aria-label="Демонстрационная схема установки ТВЧ: силовой шкаф, согласующий блок, индуктор, охлаждение" preserveAspectRatio="xMidYMid meet"><rect class="ln fill-white" x="30" y="50" width="130" height="190"/><rect class="ln-thin fill-none" x="38" y="58" width="114" height="174"/><line class="ln-thin" x1="46" y1="204" x2="144" y2="204"/><line class="ln-thin" x1="46" y1="209" x2="144" y2="209"/><line class="ln-thin" x1="46" y1="214" x2="144" y2="214"/><line class="ln-thin" x1="46" y1="219" x2="144" y2="219"/><line class="ln-thin" x1="46" y1="224" x2="144" y2="224"/><text class="tl-s" x="95.0" y="84" text-anchor="middle">Силовой шкаф</text><text class="note" x="95.0" y="100" text-anchor="middle">генератор</text><rect class="ln fill-white" x="192" y="108" width="100" height="74"/><text class="tl-s" x="242" y="142" text-anchor="middle">Согласующий</text><text class="note" x="242" y="160" text-anchor="middle">блок</text><line class="ln-bus" x1="160" y1="130" x2="192" y2="130"/><line class="ln-bus" x1="160" y1="160" x2="192" y2="160"/><line class="ln-bus" x1="292" y1="130" x2="340" y2="130"/><line class="ln-bus" x1="292" y1="160" x2="340" y2="160"/><polygon class="ln fill-white" points="330,127 372,127 372,117 540,117 540,127 580,127 580,163 540,163 540,173 372,173 372,163 330,163"/><line class="ctr" x1="310" y1="145" x2="600" y2="145"/><rect class="ln fill-copper" x="388" y="103" width="14" height="10"/><rect class="ln fill-copper" x="388" y="177" width="14" height="10"/><rect class="ln fill-copper" x="418" y="103" width="14" height="10"/><rect class="ln fill-copper" x="418" y="177" width="14" height="10"/><rect class="ln fill-copper" x="448" y="103" width="14" height="10"/><rect class="ln fill-copper" x="448" y="177" width="14" height="10"/><rect class="ln fill-copper" x="478" y="103" width="14" height="10"/><rect class="ln fill-copper" x="478" y="177" width="14" height="10"/><rect class="ln fill-copper" x="508" y="103" width="14" height="10"/><rect class="ln fill-copper" x="508" y="177" width="14" height="10"/><line class="ln-bus" x1="395" y1="103" x2="395" y2="88"/><line class="ln-bus" x1="395" y1="88" x2="340" y2="88"/><line class="ln-bus" x1="340" y1="88" x2="340" y2="130"/><line class="ln-bus" x1="395" y1="187" x2="395" y2="202"/><line class="ln-bus" x1="395" y1="202" x2="340" y2="202"/><line class="ln-bus" x1="340" y1="202" x2="340" y2="160"/><line class="dim" x1="455" y1="103" x2="500" y2="60"/><text class="dimtxt" x="500" y="56" text-anchor="start">индуктор</text><line class="dim" x1="560" y1="160" x2="600" y2="214"/><text class="dimtxt" x="600" y="228" text-anchor="end">деталь</text><rect class="ln fill-white" x="206" y="214" width="100" height="38"/><text class="note" x="256" y="238" text-anchor="middle">Охлаждение</text><path class="ln-water" d="M206 233 H178 V205" fill="none" marker-end="url(#arr-w)"/><path class="ln-water" d="M306 233 H420 V196" fill="none" marker-end="url(#arr-w)"/><text class="dimtxt" x="350" y="268" text-anchor="middle">контур воды</text><text class="note" x="30" y="292" text-anchor="start">Демонстрационная схема установки индукционного нагрева. Не изображает конкретную модель.</text></svg></figure>
+  <div class="spread-body">
+    <h3>Генераторы и установки индукционного нагрева ТВЧ</h3>
+    <dl class="passport">
+      <div><dt>Назначение</dt><dd>Нагрев токопроводящих деталей токами высокой частоты. Используется для поверхностной закалки, нагрева под обработку и других термических операций.</dd></div>
+      <div><dt>Характеристики</dt><dd>Технические характеристики уточняются по документации предприятия.</dd></div>
+    </dl>
+    <button type="button" class="btn btn-secondary js-include" data-item="tvch-1" data-title="Генераторы и установки индукционного нагрева ТВЧ" aria-pressed="false">Включить в заявку ПТО</button>
+  </div>
+</article>
+</div>
+<div class="eq-panel" role="tabpanel" id="eqp-eterm" aria-labelledby="tab-eterm" data-cat="eterm" hidden>
+  <div class="eq-intro"><h2>Электротермическое оборудование</h2><p class="lead">Электротермические комплексы для термической обработки деталей.</p></div>
+  
+<article class="spread">
+  <figure class="spread-fig"><svg class="figure-svg" viewBox="0 0 640 280" role="img" aria-label="Демонстрационная схема электротермического комплекса: камера, нагреватели, садка, шкаф управления" preserveAspectRatio="xMidYMid meet"><polygon class="ln hatch" points="150,50 450,50 450,230 150,230"/><rect class="ln fill-white" x="180" y="80" width="240" height="120"/><path class="ln-heat" d="M190 92 L202 106 L214 92 L226 106 L238 92 L250 106 L262 92 L274 106 L286 92 L298 106 L310 92 L322 106 L334 92 L346 106 L358 92 L370 106 L382 92 L394 106 L406 92 L418 106" fill="none"/><path class="ln-heat" d="M190 186 L202 172 L214 186 L226 172 L238 186 L250 172 L262 186 L274 172 L286 186 L298 172 L310 186 L322 172 L334 186 L346 172 L358 186 L370 172 L382 186 L394 172 L406 186 L418 172" fill="none"/><rect class="ln fill-white" x="220" y="152" width="160" height="10"/><rect class="ln fill-white" x="234" y="124" width="20" height="28"/><rect class="ln fill-white" x="276" y="124" width="20" height="28"/><rect class="ln fill-white" x="318" y="124" width="20" height="28"/><rect class="ln fill-white" x="360" y="124" width="20" height="28"/><rect class="ln-thin fill-none" x="180" y="162" width="240" height="4"/><rect class="ln fill-white" x="490" y="80" width="110" height="150"/><rect class="ln-thin fill-none" x="498" y="88" width="94" height="134"/><line class="ln-thin" x1="506" y1="194" x2="584" y2="194"/><line class="ln-thin" x1="506" y1="199" x2="584" y2="199"/><line class="ln-thin" x1="506" y1="204" x2="584" y2="204"/><line class="ln-thin" x1="506" y1="209" x2="584" y2="209"/><line class="ln-thin" x1="506" y1="214" x2="584" y2="214"/><text class="tl-s" x="545.0" y="114" text-anchor="middle">Шкаф</text><text class="note" x="545.0" y="130" text-anchor="middle">управления</text><line class="ln-bus" x1="450" y1="140" x2="490" y2="140"/><line class="ln" x1="300" y1="80" x2="300" y2="40"/><text class="dimtxt" x="300" y="32" text-anchor="middle">термопара</text><text class="dimtxt" x="96" y="144" text-anchor="end">камера</text><line class="dim" x1="100" y1="140" x2="180" y2="140"/><text class="dimtxt" x="96" y="104" text-anchor="end">нагреватели</text><line class="dim" x1="100" y1="100" x2="192" y2="100"/><text class="dimtxt" x="96" y="214" text-anchor="end">садка</text><line class="dim" x1="100" y1="210" x2="224" y2="160"/><text class="note" x="30" y="270" text-anchor="start">Демонстрационная схема электротермического комплекса. Не изображает конкретную модель.</text></svg></figure>
+  <div class="spread-body">
+    <h3>Электротермические комплексы</h3>
+    <dl class="passport">
+      <div><dt>Назначение</dt><dd>Комплексы электрического нагрева для термической обработки деталей. Состав комплекса зависит от задачи.</dd></div>
+      <div><dt>Характеристики</dt><dd>Технические характеристики уточняются по документации предприятия.</dd></div>
+    </dl>
+    <button type="button" class="btn btn-secondary js-include" data-item="eterm-1" data-title="Электротермические комплексы" aria-pressed="false">Включить в заявку ПТО</button>
+  </div>
+</article>
+</div>
+<div class="eq-panel" role="tabpanel" id="eqp-uz" aria-labelledby="tab-uz" data-cat="uz" hidden>
+  <div class="eq-intro"><h2>Ультразвуковое оборудование</h2><p class="lead">Ультразвуковые ванны кавитационной очистки и ультразвуковые генераторы.</p></div>
+  
+<article class="spread">
+  <figure class="spread-fig"><svg class="figure-svg" viewBox="0 0 640 300" role="img" aria-label="Демонстрационная схема ультразвуковой ванны: ёмкость, раствор, корзина, излучатели, генератор" preserveAspectRatio="xMidYMid meet"><polygon class="ln hatch" points="130,60 130,220 430,220 430,60 418,60 418,208 142,208 142,60"/><rect class="liquid" x="142" y="100" width="276" height="108"/><line class="ln-water" x1="142" y1="100" x2="418" y2="100"/><rect class="ln fill-none" x="200" y="120" width="160" height="56"/><rect class="ln fill-white" x="214" y="134" width="22" height="28"/><rect class="ln fill-white" x="246" y="134" width="22" height="28"/><rect class="ln fill-white" x="278" y="134" width="22" height="28"/><rect class="ln fill-white" x="310" y="134" width="22" height="28"/><line class="ln-thin" x1="200" y1="120" x2="200" y2="60"/><line class="ln-thin" x1="360" y1="120" x2="360" y2="60"/><line class="ln-thin" x1="200" y1="60" x2="360" y2="60"/><rect class="ln fill-piezo" x="170" y="214" width="28" height="14"/><path class="ln-wave" d="M176 204 q8 -7.2 16 0" fill="none"/><path class="ln-wave" d="M168 204 q16 -14.4 32 0" fill="none"/><rect class="ln fill-piezo" x="218" y="214" width="28" height="14"/><path class="ln-wave" d="M224 204 q8 -7.2 16 0" fill="none"/><path class="ln-wave" d="M216 204 q16 -14.4 32 0" fill="none"/><rect class="ln fill-piezo" x="266" y="214" width="28" height="14"/><path class="ln-wave" d="M272 204 q8 -7.2 16 0" fill="none"/><path class="ln-wave" d="M264 204 q16 -14.4 32 0" fill="none"/><rect class="ln fill-piezo" x="314" y="214" width="28" height="14"/><path class="ln-wave" d="M320 204 q8 -7.2 16 0" fill="none"/><path class="ln-wave" d="M312 204 q16 -14.4 32 0" fill="none"/><rect class="ln fill-piezo" x="362" y="214" width="28" height="14"/><path class="ln-wave" d="M368 204 q8 -7.2 16 0" fill="none"/><path class="ln-wave" d="M360 204 q16 -14.4 32 0" fill="none"/><rect class="ln fill-white" x="470" y="90" width="130" height="140"/><rect class="ln-thin fill-none" x="478" y="98" width="114" height="124"/><line class="ln-thin" x1="486" y1="194" x2="584" y2="194"/><line class="ln-thin" x1="486" y1="199" x2="584" y2="199"/><line class="ln-thin" x1="486" y1="204" x2="584" y2="204"/><line class="ln-thin" x1="486" y1="209" x2="584" y2="209"/><line class="ln-thin" x1="486" y1="214" x2="584" y2="214"/><text class="tl-s" x="535.0" y="124" text-anchor="middle">Генератор</text><text class="note" x="535.0" y="140" text-anchor="middle">ультразвуковой</text><path class="ln-bus" d="M470 200 H440 V221 H402" fill="none"/><text class="dimtxt" x="96" y="164" text-anchor="end">ванна</text><line class="dim" x1="100" y1="160" x2="134" y2="160"/><text class="dimtxt" x="96" y="128" text-anchor="end">раствор</text><line class="dim" x1="100" y1="124" x2="172" y2="124"/><line class="dim" x1="300" y1="60" x2="300" y2="36"/><text class="dimtxt" x="300" y="31" text-anchor="middle">корзина с деталями</text><line class="dim" x1="250" y1="228" x2="250" y2="250"/><text class="dimtxt" x="250" y="264" text-anchor="middle">пьезоизлучатели</text><text class="note" x="30" y="292" text-anchor="start">Демонстрационная схема ультразвуковой ванны. Не изображает конкретную модель.</text></svg></figure>
+  <div class="spread-body">
+    <h3>Промышленные ультразвуковые ванны кавитационной очистки</h3>
+    <dl class="passport">
+      <div><dt>Назначение</dt><dd>Очистка деталей в жидкости под действием ультразвуковой кавитации. Детали загружаются в корзину и погружаются в раствор.</dd></div>
+      <div><dt>Характеристики</dt><dd>Технические характеристики уточняются по документации предприятия.</dd></div>
+    </dl>
+    <button type="button" class="btn btn-secondary js-include" data-item="uz-1" data-title="Промышленные ультразвуковые ванны кавитационной очистки" aria-pressed="false">Включить в заявку ПТО</button>
+  </div>
+</article>
+<article class="spread is-flip">
+  <figure class="spread-fig"><svg class="figure-svg" viewBox="0 0 640 280" role="img" aria-label="Демонстрационная схема ультразвукового генератора и пьезоизлучателя" preserveAspectRatio="xMidYMid meet"><rect class="ln fill-white" x="30" y="70" width="190" height="130"/><rect class="ln-thin fill-none" x="38" y="78" width="174" height="114"/><line class="ln-thin" x1="46" y1="164" x2="204" y2="164"/><line class="ln-thin" x1="46" y1="169" x2="204" y2="169"/><line class="ln-thin" x1="46" y1="174" x2="204" y2="174"/><line class="ln-thin" x1="46" y1="179" x2="204" y2="179"/><line class="ln-thin" x1="46" y1="184" x2="204" y2="184"/><text class="tl-s" x="125.0" y="104" text-anchor="middle">Генератор</text><text class="note" x="125.0" y="120" text-anchor="middle">ультразвуковой</text><circle class="ln fill-white" cx="70" cy="170" r="10"/><circle class="ln fill-white" cx="104" cy="170" r="10"/><path class="ln-bus" d="M220 135 H290" fill="none"/><text class="dimtxt" x="255" y="124" text-anchor="middle">кабель</text><rect class="ln fill-white" x="290" y="100" width="24" height="70"/><rect class="ln hatch" x="314" y="100" width="12" height="70"/><rect class="ln fill-piezo" x="326" y="100" width="12" height="70"/><rect class="ln hatch" x="338" y="100" width="12" height="70"/><rect class="ln fill-piezo" x="350" y="100" width="12" height="70"/><rect class="ln hatch" x="362" y="100" width="12" height="70"/><polygon class="ln fill-white" points="374,100 440,118 440,152 374,170"/><rect class="ln fill-white" x="440" y="118" width="64" height="34"/><line class="ctr" x1="270" y1="135" x2="520" y2="135"/><path class="ln-wave" d="M510 123 q12 12 0 24" fill="none"/><path class="ln-wave" d="M514 111 q24 24 0 48" fill="none"/><path class="ln-wave" d="M518 99 q36 36 0 72" fill="none"/><line class="dim" x1="344" y1="100" x2="344" y2="56"/><text class="dimtxt" x="344" y="51" text-anchor="middle">пьезоэлементы</text><line class="dim" x1="406" y1="170" x2="406" y2="214"/><text class="dimtxt" x="406" y="228" text-anchor="middle">концентратор</text><line class="dim" x1="480" y1="118" x2="560" y2="84"/><text class="dimtxt" x="560" y="78" text-anchor="end">излучающая поверхность</text><text class="note" x="30" y="270" text-anchor="start">Демонстрационная схема. Не изображает конкретную модель.</text></svg></figure>
+  <div class="spread-body">
+    <h3>Ультразвуковые генераторы</h3>
+    <dl class="passport">
+      <div><dt>Назначение</dt><dd>Электронные блоки, питающие ультразвуковые излучатели электрическими колебаниями нужной частоты.</dd></div>
+      <div><dt>Характеристики</dt><dd>Технические характеристики уточняются по документации предприятия.</dd></div>
+    </dl>
+    <button type="button" class="btn btn-secondary js-include" data-item="uz-2" data-title="Ультразвуковые генераторы" aria-pressed="false">Включить в заявку ПТО</button>
+  </div>
+</article>
+</div>
+<div class="eq-panel" role="tabpanel" id="eqp-hf" aria-labelledby="tab-hf" data-cat="hf" hidden>
+  <div class="eq-intro"><h2>Высокочастотное оборудование</h2><p class="lead">Высокочастотное промышленное оборудование: преобразователи и установки, использующие токи высокой частоты.</p></div>
+  
+<article class="spread">
+  <figure class="spread-fig"><svg class="figure-svg" viewBox="0 0 660 296" role="img" aria-label="Условная структурная схема высокочастотного оборудования" preserveAspectRatio="xMidYMid meet"><rect class="ln fill-white" x="14" y="100" width="112" height="64"/><text class="tl-s" x="70.0" y="130.0" text-anchor="middle">Сеть</text><text class="note" x="70.0" y="146.0" text-anchor="middle">питание</text><rect class="ln fill-white" x="144" y="100" width="112" height="64"/><text class="tl-s" x="200.0" y="136.0" text-anchor="middle">Выпрямитель</text><rect class="ln fill-white" x="274" y="100" width="112" height="64"/><text class="tl-s" x="330.0" y="130.0" text-anchor="middle">Генератор</text><text class="note" x="330.0" y="146.0" text-anchor="middle">высокой частоты</text><rect class="ln fill-white" x="404" y="100" width="112" height="64"/><text class="tl-s" x="460.0" y="130.0" text-anchor="middle">Согласующий</text><text class="note" x="460.0" y="146.0" text-anchor="middle">контур</text><rect class="ln fill-white" x="534" y="100" width="112" height="64"/><text class="tl-s" x="590.0" y="136.0" text-anchor="middle">Нагрузка</text><line class="ln-bus" x1="126" y1="132" x2="144" y2="132" marker-end="url(#arr-k)"/><line class="ln-bus" x1="256" y1="132" x2="274" y2="132" marker-end="url(#arr-k)"/><line class="ln-bus" x1="386" y1="132" x2="404" y2="132" marker-end="url(#arr-k)"/><line class="ln-bus" x1="516" y1="132" x2="534" y2="132" marker-end="url(#arr-k)"/><rect class="ln fill-white" x="214" y="214" width="160" height="44"/><text class="tl-s" x="294.0" y="240.0" text-anchor="middle">Система управления</text><line class="ln-bus" x1="294" y1="214" x2="294" y2="190"/><line class="ln-bus" x1="294" y1="190" x2="328" y2="190"/><line class="ln-bus" x1="328" y1="190" x2="328" y2="164"/><line class="ln-bus" x1="374" y1="236" x2="590" y2="236"/><line class="ln-bus" x1="590" y1="236" x2="590" y2="164"/><text class="tl" x="330" y="56" text-anchor="middle">Высокочастотный преобразователь</text><text class="note" x="330" y="76" text-anchor="middle">структурная схема (условная)</text><text class="note" x="20" y="288" text-anchor="start">Демонстрационная схема. Состав блоков определяется документацией конкретного оборудования.</text></svg></figure>
+  <div class="spread-body">
+    <h3>Высокочастотное промышленное оборудование</h3>
+    <dl class="passport">
+      <div><dt>Назначение</dt><dd>Оборудование, преобразующее сетевое питание в токи высокой частоты для технологических задач.</dd></div>
+      <div><dt>Характеристики</dt><dd>Технические характеристики уточняются по документации предприятия.</dd></div>
+    </dl>
+    <button type="button" class="btn btn-secondary js-include" data-item="hf-1" data-title="Высокочастотное промышленное оборудование" aria-pressed="false">Включить в заявку ПТО</button>
+  </div>
+</article>
+</div></div>
+</section>
+
+<!-- ===================== 4. ПРОИЗВОДСТВО И ОТК ===================== -->
+<section class="view" id="view-production" data-route="production" aria-labelledby="prod-title" hidden>
+  <div class="page-band">
+    <div class="container page-band-grid">
+      <div class="band-main">
+        <p class="band-no">Раздел 04</p>
+        <h1 id="prod-title">Производство и ОТК</h1>
+      </div>
+      <p class="lead">Материалы раздела показывают, как строится работа с заказом. Фотографии предприятия будут добавлены после съёмки.</p>
+    </div>
+  </div>
+  <div class="container block-tight">
+    <div class="photo-grid"><figure class="photo-slot is-wide" data-reveal>
+  <div class="photo-frame" role="img" aria-label="Заглушка для фотографии: Производственные помещения"><svg class="slot-svg" viewBox="0 0 160 100" role="img" aria-label="" preserveAspectRatio="xMidYMid meet"><rect class="ln-thin fill-none" x="0" y="0" width="160" height="100"/><line class="ln-thin" x1="0" y1="0" x2="160" y2="100"/><line class="ln-thin" x1="160" y1="0" x2="0" y2="100"/></svg></div>
+  <figcaption><strong>Производственные помещения</strong><span>Место для фотографии предприятия. Концептуальная заглушка, заменить реальным снимком.</span></figcaption>
+</figure><figure class="photo-slot " data-reveal>
+  <div class="photo-frame" role="img" aria-label="Заглушка для фотографии: Оборудование и рабочие участки"><svg class="slot-svg" viewBox="0 0 160 100" role="img" aria-label="" preserveAspectRatio="xMidYMid meet"><rect class="ln-thin fill-none" x="0" y="0" width="160" height="100"/><line class="ln-thin" x1="0" y1="0" x2="160" y2="100"/><line class="ln-thin" x1="160" y1="0" x2="0" y2="100"/></svg></div>
+  <figcaption><strong>Оборудование и рабочие участки</strong><span>Место для фотографии предприятия. Концептуальная заглушка, заменить реальным снимком.</span></figcaption>
+</figure><figure class="photo-slot " data-reveal>
+  <div class="photo-frame" role="img" aria-label="Заглушка для фотографии: Контроль качества и готовые детали"><svg class="slot-svg" viewBox="0 0 160 100" role="img" aria-label="" preserveAspectRatio="xMidYMid meet"><rect class="ln-thin fill-none" x="0" y="0" width="160" height="100"/><line class="ln-thin" x1="0" y1="0" x2="160" y2="100"/><line class="ln-thin" x1="160" y1="0" x2="0" y2="100"/></svg></div>
+  <figcaption><strong>Контроль качества и готовые детали</strong><span>Место для фотографии предприятия. Концептуальная заглушка, заменить реальным снимком.</span></figcaption>
+</figure></div>
+  </div>
+
+  <section class="block" aria-labelledby="proc-title">
+    <div class="container">
+      <div class="block-head" data-reveal>
+        <h2 id="proc-title">Сопровождение заказа</h2>
+        <p>Общая схема взаимодействия с заказчиком. Не является регламентом предприятия.</p>
+      </div>
+      <div class="process" data-reveal>
+        <ol class="process-steps" id="otk-steps"><li><button type="button" class="step-btn" data-step="0" aria-pressed="true"><span class="step-num">1</span><span>Получение и предварительный анализ технического задания</span></button></li><li><button type="button" class="step-btn" data-step="1" aria-pressed="false"><span class="step-num">2</span><span>Согласование технических требований и технологического маршрута</span></button></li><li><button type="button" class="step-btn" data-step="2" aria-pressed="false"><span class="step-num">3</span><span>Производство и контроль выполнения операций</span></button></li><li><button type="button" class="step-btn" data-step="3" aria-pressed="false"><span class="step-num">4</span><span>Итоговый контроль и подготовка сопроводительной документации</span></button></li></ol>
+        <div class="process-detail">
+          <div class="process-bar"><span class="process-bar-fill" id="otk-bar"></span></div>
+          <div id="otk-details" aria-live="polite"><div class="step-detail" data-step="0"><h3>Получение и предварительный анализ технического задания</h3><p>Чертежи, модели и требования заказчика передаются в ПТО. Предварительно определяется, что нужно изготовить и какие данные ещё нужны.</p></div><div class="step-detail" data-step="1" hidden><h3>Согласование технических требований и технологического маршрута</h3><p>Уточняются материал, требования чертежа, количество и последовательность операций.</p></div><div class="step-detail" data-step="2" hidden><h3>Производство и контроль выполнения операций</h3><p>Детали проходят операции согласованного маршрута. Выполнение операций контролируется.</p></div><div class="step-detail" data-step="3" hidden><h3>Итоговый контроль и подготовка сопроводительной документации</h3><p>Готовая продукция проверяется на соответствие требованиям, готовится документация по результатам контроля.</p></div></div>
+          <button type="button" class="btn btn-secondary" id="otk-toggle">Остановить показ</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block-cool" aria-labelledby="otk-title">
+    <div class="container split">
+      <div class="split-head" data-reveal>
+        <h2 id="otk-title">Контроль качества</h2>
+        <p>Возможные контрольные точки при изготовлении продукции. Состав проверок для конкретного заказа определяется чертежом и договором. Перечень не подтверждает наличие сертификатов или аккредитаций.</p>
+      </div>
+      <dl class="otk-list" data-reveal><div><dt>Входной контроль материалов</dt><dd>Проверка поступившего материала и заготовок.</dd></div><div><dt>Проверка документации</dt><dd>Сверка чертежей, технических требований и сопроводительных документов.</dd></div><div><dt>Контроль промежуточных операций</dt><dd>Проверка результата выполнения операций маршрута.</dd></div><div><dt>Итоговая проверка</dt><dd>Проверка готовой продукции на соответствие требованиям.</dd></div><div><dt>Документация по результатам контроля</dt><dd>Подготовка документов по итогам проведённых проверок.</dd></div></dl>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="plan-title">
+    <div class="container">
+      <div class="block-head" data-reveal>
+        <h2 id="plan-title">Последовательность участков</h2>
+      </div>
+      <figure class="plan" data-reveal><svg class="figure-svg" viewBox="0 0 640 270" role="img" aria-label="Иллюстрация условной последовательности производственных участков" preserveAspectRatio="xMidYMid meet"><rect class="ln-thin fill-none" x="10" y="20" width="620" height="230"/><rect class="ln fill-white" x="26" y="100" width="104" height="70"/><text class="tl-s" x="78.0" y="133.0" text-anchor="middle">Приёмка</text><text class="note" x="78.0" y="149.0" text-anchor="middle">документации</text><line class="ln-bus" x1="130" y1="135" x2="150" y2="135" marker-end="url(#arr-k)"/><rect class="ln fill-white" x="150" y="100" width="104" height="70"/><text class="tl-s" x="202.0" y="133.0" text-anchor="middle">Механо-</text><text class="note" x="202.0" y="149.0" text-anchor="middle">обработка</text><line class="ln-bus" x1="254" y1="135" x2="274" y2="135" marker-end="url(#arr-k)"/><rect class="ln fill-white" x="274" y="100" width="104" height="70"/><text class="tl-s" x="326.0" y="133.0" text-anchor="middle">Термо-</text><text class="note" x="326.0" y="149.0" text-anchor="middle">обработка, ТВЧ</text><line class="ln-bus" x1="378" y1="135" x2="398" y2="135" marker-end="url(#arr-k)"/><rect class="ln fill-white" x="398" y="100" width="104" height="70"/><text class="tl-s" x="450.0" y="139.0" text-anchor="middle">Шлифование</text><line class="ln-bus" x1="502" y1="135" x2="522" y2="135" marker-end="url(#arr-k)"/><rect class="ln fill-white" x="522" y="100" width="104" height="70"/><text class="tl-s" x="574.0" y="139.0" text-anchor="middle">Контроль</text><text class="tl" x="320" y="62" text-anchor="middle">Условная последовательность участков</text><text class="note" x="40" y="214" text-anchor="start">Иллюстрация общей логики маршрута детали. Не является планом предприятия.</text></svg><figcaption>Иллюстрация. Участки показаны условно, схема не является планом предприятия.</figcaption></figure>
+    </div>
+  </section>
+</section>
+
+<!-- ===================== 5. КОНТАКТЫ И ПТО ===================== -->
+<section class="view" id="view-contacts" data-route="contacts" aria-labelledby="contacts-title" hidden>
+  <div class="page-band">
+    <div class="container page-band-grid">
+      <div class="band-main">
+        <p class="band-no">Раздел 05</p>
+        <h1 id="contacts-title">Контакты и ПТО</h1>
+      </div>
+      <p class="lead">Технический отдел принимает чертежи и технические задания. Заполните форму, прикрепите документы и скачайте сопроводительный лист.</p>
+    </div>
+  </div>
+  <div class="container contacts-grid">
+    <aside class="contact-card" data-reveal>
+      <h2 class="card-title">Реквизиты</h2>
+      <dl class="contact-list">
+        <div><dt>Телефон</dt><dd><a href="tel:+73852529020">+7 (3852) 52-90-20</a></dd></div>
+        <div><dt>Офис</dt><dd>г. Барнаул, ул. П. С. Кулагина, зд. 28, офис 555</dd></div>
+        <div><dt>Производственная площадка</dt><dd>г. Барнаул, ул. П. С. Кулагина, 28/7А</dd></div>
+        <div><dt>Директор</dt><dd>Алексей Костяной</dd></div>
+        <div><dt>ИНН</dt><dd>2224164175</dd></div>
+      </dl>
+      <pre class="visually-hidden" id="req-text">ООО «Ремэнергомаш»
+ИНН: 2224164175
+Директор: Алексей Костяной
+Офис: г. Барнаул, ул. П. С. Кулагина, зд. 28, офис 555
+Производственная площадка: г. Барнаул, ул. П. С. Кулагина, 28/7А
+Телефон: +7 (3852) 52-90-20</pre>
+      <div class="card-foot">
+        <button type="button" class="btn btn-secondary" id="copy-req">Копировать реквизиты</button>
+        <p class="status" id="copy-status" role="status"></p>
+      </div>
+    </aside>
+
+    <div class="pto" data-reveal>
+      <div class="pto-head"><h2>Обращение в ПТО</h2><p>Поля формы формируют сопроводительный лист. Файлы остаются на вашем устройстве.</p></div>
+      <form id="pto-form" novalidate>
+        <fieldset class="form-block">
+          <legend><span class="cell-no">01</span>Данные обращения</legend>
+          <div class="field">
+            <label for="f-direction">Направление обращения</label>
+            <select id="f-direction" name="direction" required aria-describedby="e-direction"><option value="">Выберите направление</option><option>Механообработка по чертежам заказчика</option><option>Закалка ТВЧ и термообработка</option><option>Оборудование ТВЧ</option><option>Электротермическое оборудование</option><option>Ультразвуковое оборудование</option><option>Высокочастотное оборудование</option><option>Другое</option></select>
+            <p class="error" id="e-direction" role="alert"></p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-org">Название организации</label>
+              <input type="text" id="f-org" name="org" autocomplete="organization" required aria-describedby="e-org">
+              <p class="error" id="e-org" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="f-person">Контактное лицо</label>
+              <input type="text" id="f-person" name="person" autocomplete="name" required aria-describedby="e-person">
+              <p class="error" id="e-person" role="alert"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-contact">Телефон или электронная почта</label>
+            <input type="text" id="f-contact" name="contact" autocomplete="email" inputmode="email" required aria-describedby="e-contact">
+            <p class="error" id="e-contact" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="f-task">Описание задачи</label>
+            <textarea id="f-task" name="task" rows="5" required aria-describedby="e-task"></textarea>
+            <p class="error" id="e-task" role="alert"></p>
+          </div>
+          <div id="attached-extras" class="extras" hidden></div>
+        </fieldset>
+
+        <fieldset class="form-block">
+          <legend><span class="cell-no">02</span>Технические файлы</legend>
+          <div class="field">
+            <span class="label" id="files-label">Прикрепить файлы</span>
+            <div class="dropzone" id="dropzone">
+              <input type="file" id="file-input" multiple accept=".pdf,.step,.stp,.dxf,.dwg,.cdw" aria-labelledby="files-label" aria-describedby="files-hint">
+              <p id="files-hint" class="muted">Форматы: PDF, STEP, STP, DXF, DWG, CDW. До 10 файлов, каждый не больше 50 МБ. Файлы можно перетащить в эту область.</p>
+            </div>
+            <ul class="file-list" id="file-list" aria-live="polite"></ul>
+            <p class="error" id="e-files" role="alert"></p>
+          </div>
+          <div class="manifest" id="manifest" hidden>
+            <h3>Предварительная ведомость документации</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th scope="col">№</th><th scope="col">Файл</th><th scope="col">Формат</th><th scope="col">Размер</th></tr></thead>
+                <tbody id="manifest-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-block">
+          <legend><span class="cell-no">03</span>Сопроводительный лист</legend>
+          <div class="notice" role="note">
+            <p>Сайт не отправляет файлы. Они остаются на вашем устройстве. Сформируйте сопроводительный лист и передайте его вместе с файлами способом, который согласуете с предприятием по телефону. Для приёма файлов через сайт потребуется отдельный защищённый сервер предприятия.</p>
+          </div>
+          <div class="btn-row">
+            <button type="submit" class="btn btn-primary">Сформировать сопроводительный лист</button>
+          </div>
+          <p class="status" id="form-status" role="status"></p>
+          <details class="sheet-preview" id="sheet-preview" hidden>
+            <summary>Показать содержимое листа</summary>
+            <pre id="sheet-text"></pre>
+          </details>
+        </fieldset>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-cell footer-brand-cell">
+        <p class="footer-brand">Ремэнергомаш</p>
+        <p>ООО «Ремэнергомаш»<br>ИНН 2224164175<br>Директор: Алексей Костяной</p>
+      </div>
+      <nav class="footer-cell" aria-label="Разделы сайта">
+        <p class="footer-title">Разделы</p>
+        <ul>
+          <li><a href="/" data-link>О заводе</a></li>
+          <li><a href="/machining" data-link>Механообработка по КД</a></li>
+          <li><a href="/equipment" data-link>Оборудование ТВЧ и УЗ</a></li>
+          <li><a href="/production" data-link>Производство и ОТК</a></li>
+          <li><a href="/contacts" data-link>Контакты и ПТО</a></li>
+        </ul>
+      </nav>
+      <div class="footer-cell">
+        <p class="footer-title">Контакты</p>
+        <p><a href="tel:+73852529020">+7 (3852) 52-90-20</a></p>
+        <p>Офис: г. Барнаул, ул. П. С. Кулагина, зд. 28, офис 555</p>
+        <p>Производство: г. Барнаул, ул. П. С. Кулагина, 28/7А</p>
+      </div>
+      <div class="footer-cell">
+        <p class="footer-title">Чертежи и запросы</p>
+        <p>Передайте чертёж или техническое задание в ПТО.</p>
+        <a class="btn btn-primary" href="/contacts" data-link data-cta="drawing">Передать чертёж</a>
+      </div>
+    </div>
+    <p class="footer-note">Схемы и 3D-модель на сайте демонстрационные и не относятся к продукции предприятия.</p>
+  </div>
+</footer>
+
+<dialog class="dialog" id="drawing-dialog" aria-labelledby="dlg-title">
+  <div class="dialog-inner">
+    <div class="dialog-head">
+      <h2 id="dlg-title">Передать чертёж</h2>
+      <button type="button" class="dialog-close" id="dlg-close" aria-label="Закрыть окно">Закрыть</button>
+    </div>
+    <div class="dialog-body">
+      <p>Сайт не принимает файлы: на нём нет сервера для их хранения. Он помогает подготовить обращение и сопроводительный лист.</p>
+      <ol class="dialog-steps">
+        <li><span class="cell-no">01</span><span>Подготовьте документы: PDF, STEP, STP, DXF, DWG или CDW. До 10 файлов, каждый не больше 50 МБ.</span></li>
+        <li><span class="cell-no">02</span><span>Заполните форму ПТО: направление, организация, контактное лицо и описание задачи.</span></li>
+        <li><span class="cell-no">03</span><span>Скачайте сопроводительный лист и передайте его с файлами способом, который согласуете по телефону.</span></li>
+      </ol>
+      <p class="dialog-phone">Телефон: <a href="tel:+73852529020">+7 (3852) 52-90-20</a></p>
+    </div>
+    <div class="dialog-foot">
+      <a class="btn btn-primary" href="/contacts" data-link data-dialog-go>Перейти к форме ПТО</a>
+      <button type="button" class="btn btn-secondary" id="dlg-cancel">Закрыть</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="/scene.js" defer></script>
+<script src="/app.js" defer></script>
+</body>
+</html>
