@@ -14,66 +14,60 @@
       display: flex;
       justify-content: center;
     }
-    .container {
-      width: 100%;
-      max-width: 560px;
-    }
-    h1 {
-      font-size: 22px;
-      margin-bottom: 8px;
-      text-align: center;
-    }
-    p {
-      color: #94a3b8;
-      font-size: 14px;
-      text-align: center;
-      margin-bottom: 24px;
-    }
-    .list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
+    .container { width: 100%; max-width: 600px; }
+    h1 { font-size: 22px; margin-bottom: 8px; text-align: center; }
+    p { color: #94a3b8; font-size: 14px; text-align: center; margin-bottom: 24px; }
+    .list { display: flex; flex-direction: column; gap: 10px; }
     a {
       display: block;
       background: #1e293b;
       color: #38bdf8;
       text-decoration: none;
-      padding: 16px 20px;
-      border-radius: 12px;
+      padding: 14px 18px;
+      border-radius: 10px;
       font-weight: 600;
-      font-size: 16px;
+      font-size: 15px;
       border: 1px solid #334155;
-      transition: 0.2s;
+      word-break: break-all;
     }
-    a:hover {
-      background: #334155;
-      border-color: #38bdf8;
-    }
+    a:hover { background: #334155; border-color: #38bdf8; }
+    .sub { display: block; color: #94a3b8; font-size: 12px; font-weight: 400; margin-top: 4px; }
   </style>
 </head>
 <body>
   <div class="container">
-    <h1>РемЭнергоМаш — варианты сайта</h1>
-    <p>Нажмите на любой вариант, чтобы открыть его в браузере</p>
-    <div class="list">
-      <a href="./РемененегомашкКОДЕКС/dist/">Вариант 1 (Кодекс)</a>
-      <a href="./remenergomashnew/">Вариант 2 (New)</a>
-      <a href="./rem new/">Вариант 3 (Новый)</a>
-      <a href="./рем1гемини/">Вариант 4 (Gemini 1)</a>
-      <a href="./rem1глм/">Вариант 5 (GLM 1)</a>
-      <a href="./rem2/">Вариант 6 (Rem 2)</a>
-      <a href="./rem3/">Вариант 7 (Rem 3)</a>
-      <a href="./рем3клод/">Вариант 8 (Claude 3)</a>
-      <a href="./рем3клодкопия/">Вариант 9 (Claude 3 копия)</a>
-      <a href="./rem5/">Вариант 10 (Rem 5)</a>
-      <a href="./rem6/">Вариант 11 (Rem 6)</a>
-      <a href="./rem7kven/">Вариант 12 (Qwen 7)</a>
-      <a href="./рем8квенкопия/">Вариант 13 (Qwen 8 копия)</a>
-      <a href="./ремэмл2/">Вариант 14 (ЭМЛ 2)</a>
-      <a href="./ремклод9/">Вариант 15 (Claude 9)</a>
-      <a href="./ремэнергомаш/">Вариант 16 (Основной)</a>
-    </div>
+    <h1>РемЭнергоМаш — все варианты</h1>
+    <p id="status">Загружаю список всех рабочих страниц...</p>
+    <div class="list" id="list"></div>
   </div>
+
+  <script>
+    async function loadPages() {
+      const list = document.getElementById('list');
+      const status = document.getElementById('status');
+      try {
+        const res = await fetch('https://github.com');
+        const data = await res.json();
+        const htmlFiles = data.tree.filter(item =>
+          item.type === 'blob' &&
+          item.path.endsWith('.html') &&
+          item.path !== 'index.html'
+        );
+
+        status.textContent = `Найдено страниц: ${htmlFiles.length}. Нажмите на любую для просмотра:`;
+
+        htmlFiles.forEach(file => {
+          const a = document.createElement('a');
+          a.href = './' + file.path;
+          const folder = file.path.split('/')[0];
+          a.innerHTML = `${folder}<span class="sub">${file.path}</span>`;
+          list.appendChild(a);
+        });
+      } catch (e) {
+        status.textContent = 'Не удалось загрузить список файлов. Обновите страницу через минуту.';
+      }
+    }
+    loadPages();
+  </script>
 </body>
 </html>
