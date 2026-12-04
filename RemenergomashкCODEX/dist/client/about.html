@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="color-scheme" content="only light"><meta name="viewport" content="width=device-width, initial-scale=1"><title>О предприятии · Ремэнергомаш · Барнаул</title><style>
+*{box-sizing:border-box}
+:root{--blue:#1746b8;--ink:#18283f;--line:#ced9e6;--paper:#f4f7fb;--head:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;--mono:"IBM Plex Mono",Consolas,monospace}
+body{margin:0;color:var(--ink);font:1rem/1.55 "IBM Plex Sans",Arial,sans-serif}
+.wrap{width:min(90%,1400px);margin:auto}
+header{border-bottom:1px solid var(--line);background:white;position:sticky;top:0;z-index:3}
+.bar,nav,.actions,.filters,.segments,.caption{display:flex;align-items:center;gap:1.3rem}
+.bar{justify-content:space-between;height:82px;gap:12px}
+a{color:inherit;text-decoration:none}
+a:hover,[aria-current],.topic,.eyebrow{color:var(--blue)}
+.brand{display:inline-flex;align-items:center;gap:9px;font:700 1.35rem var(--head);letter-spacing:-.04em}
+.brand i{width:37px;height:34px;background:var(--blue);clip-path:polygon(0 100%,25% 0,87% 0,100% 20%,92% 52%,72% 68%,41% 68%,47% 44%,69% 44%,75% 25%,44% 25%,25% 100%)}
+.phone{font-weight:600;white-space:nowrap}
+nav,.bar button{font-size:.94rem;font-weight:500}
+button,.button{display:inline-block;background:white;color:var(--ink);border:1px solid var(--line);border-radius:5px;font:inherit;font-weight:500;padding:11px 19px;cursor:pointer}
+button:hover,.button:hover{border-color:var(--blue);color:var(--blue)}
+.primary,[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:white}
+.primary:hover,[aria-pressed=true]:hover{background:#11368e;color:white}
+button:disabled{opacity:.6}
+#menu,#mobile,[hidden]{display:none!important}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.08;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(2.4rem,4.25vw,4.4rem)}
+h2{font-size:clamp(1.8rem,2.7vw,2.6rem);margin-bottom:26px}
+h3{font-size:1.45rem}
+p,small,.row span,.hint,.crumb{color:#4d6078}
+p{max-width:64ch}
+small,.hint,.crumb{font-size:.88rem}
+.hero,.split,.pair,.three,.gallery,.row,ol{display:grid;gap:24px}
+.hero{grid-template-columns:1fr 1fr;align-items:center;padding:clamp(36px,4vw,70px) 0;background:var(--paper);box-shadow:0 0 0 100vmax var(--paper);clip-path:inset(0 -100vmax)}
+.hero>*,.split>*,.pair>*{min-width:0}
+.eyebrow,.caption b{font: .88rem var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.eyebrow{margin-bottom:22px}
+.intro p,.lead{font-size:clamp(1.07rem,1.4vw,1.32rem);max-width:44ch;margin:22px 0 32px}
+.actions,.filters{flex-wrap:wrap;gap:12px}
+.actions>*{padding:15px 25px}
+.viewer{position:relative;border:1px solid #bdcfe2;border-radius:7px;background-color:#edf3fa;background-image:linear-gradient(#c9d8ea66 1px,transparent 1px),linear-gradient(90deg,#c9d8ea66 1px,transparent 1px);background-size:24px 24px;padding:18px}
+.segments{gap:0;width:fit-content}
+.segments button,.reset{padding:7px 15px;font-size:.9rem}
+.segments button:first-child{border-radius:4px 0 0 4px}
+.segments button:last-child{border-radius:0 4px 4px 0}
+.reset,.close{position:absolute;right:18px;top:18px;font-size:1.45rem;padding:1px 10px}
+canvas{display:block;width:100%;aspect-ratio:1.72;cursor:grab;touch-action:none;filter:drop-shadow(4px 20px 12px #18396139)}
+canvas:active{cursor:grabbing}
+canvas.plan{cursor:auto;touch-action:auto;filter:none}
+.caption{justify-content:space-between;gap:6px;flex-wrap:wrap}
+section{margin:72px 0;scroll-margin-top:100px}
+.tasks{margin-top:44px}
+.three{grid-template-columns:repeat(3,1fr);gap:16px}
+.three button{text-align:left;padding:24px 18px}
+.three b{display:block;font:600 1.32rem var(--head);letter-spacing:-.02em}
+.icon{color:var(--blue);font-size:2rem;float:left;margin-right:16px;line-height:1.4}
+.row,.split{grid-template-columns:2fr 3fr}
+.row{border-top:1px solid var(--line);padding:28px 0;margin:0}
+.row p:first-child,.row>p{margin-top:0}
+.row h2{font-size:1.9rem}
+.gallery,ol{grid-template-columns:repeat(4,1fr);margin:26px 0}
+.filters+.gallery{grid-template-columns:repeat(2,1fr)}
+article img{width:100%;aspect-ratio:1.65;object-fit:cover;background:var(--paper);border-radius:5px;margin-bottom:14px}
+article{margin-bottom:14px}
+ol{padding:0;list-style-position:inside}
+li{border-top:2px solid var(--blue);padding-top:18px}
+li::marker{color:var(--blue);font-family:var(--mono)}
+.facts{color:var(--blue)}
+.box{background:var(--paper);padding:4%;border-radius:8px}
+.pair{grid-template-columns:1fr 1fr;gap:14px}
+form,label{display:grid;gap:6px;font-size:.95rem}
+form{gap:15px;grid-template-columns:minmax(0,1fr)}
+input,textarea{border:1px solid #b9c8db;padding:10px;border-radius:4px;font:inherit;font-size:1rem;width:100%;min-width:0}
+textarea{resize:vertical}
+.upload{border:1px dashed #7994b5;padding:12px;background:white}
+.upload input{border:0;padding:0}
+.consent{display:flex;font-size:.88rem;align-items:flex-start}
+.consent input{width:auto;margin-top:5px}
+.topic:empty,output:empty{display:none}
+output{color:var(--blue)}
+dialog{color:inherit;border:0;border-radius:8px;width:min(560px,94vw);padding:28px;max-height:92dvh}
+dialog h2{font-size:1.65rem;padding-right:38px}
+dialog::backdrop{background:#10244299}
+body:has(dialog[open]){overflow:hidden}
+.crumb{margin:32px 0 20px}
+.contacts{margin-top:36px}
+iframe{width:100%;height:360px;border:1px solid var(--line)}
+footer{background:var(--paper);margin-top:65px;padding:44px 0;border-top:1px solid var(--line)}
+footer nav{flex-wrap:wrap;align-content:start;justify-content:end}
+footer p{font:.88rem/1.8 var(--mono)}
+@media(max-width:1200px){
+.bar nav{display:none}
+#menu{display:block!important}
+#mobile:not([hidden]){display:grid!important;position:absolute;background:white;padding:24px 5%;width:100%;gap:16px;border-bottom:1px solid var(--line)}
+.bar .brand{margin-right:auto}
+.gallery,ol{grid-template-columns:repeat(2,1fr)}
+.icon{float:none}
+}
+@media(max-width:900px){
+.hero,.split,.row,.three{grid-template-columns:1fr}
+.hero{gap:32px}
+.icon{float:left}
+.bar .phone{display:none}
+footer nav{justify-content:start}
+.row{gap:12px}
+.row h2{margin:0}
+}
+@media(max-width:600px){
+.bar{height:64px}
+.bar .primary{display:none}
+h1{font-size:clamp(1.95rem,8vw,2.8rem)}
+.actions>*{padding:12px 14px}
+.viewer{padding:12px}
+.reset{top:12px;right:12px}
+.gallery,.filters+.gallery,.pair,ol{grid-template-columns:1fr}
+section{margin:46px 0}
+dialog{padding:20px}
+.caption{display:grid}
+.filters button{font-size:.9rem;padding:8px 10px}
+}
+
+:root{color-scheme:only light;--ink:#142237;--blue:#164dc6;--head:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif}
+html,body,dialog,input,textarea,#mobile,main{background:#fff;color:var(--ink)}
+body{overflow-x:clip}
+.wrap{width:min(91%,1480px)}
+.bar{height:78px}
+.brand i{width:42px;height:38px}
+button,.button{border-radius:3px;transition:background .18s,color .18s,border-color .18s}
+.hero{position:relative;isolation:isolate;clip-path:none;box-shadow:none;background:none;grid-template-columns:44% 56%;gap:0;padding:38px 0 0}
+.hero:before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;background:radial-gradient(ellipse at 76% 35%,#fff 0%,#e6edf5 39%,transparent 70%),linear-gradient(110deg,#f0f4f9,#d3dfea)}
+.intro{padding:20px 0 40px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-weight:600}
+.eyebrow:before{content:"";width:32px;height:4px;background:var(--blue)}
+h1{font-weight:600;line-height:1.01;letter-spacing:-.055em}
+.intro h1{font-size:min(4.22vw,69px)}
+.intro h1 em{font-style:normal;color:var(--blue)}
+.intro p{max-width:40ch;color:#354960}
+.actions>*{padding:15px 22px}
+.viewer{background:none;border:none;padding:0;border-radius:0}
+.scene{position:relative}
+.scene:before{content:"";position:absolute;bottom:1%;left:12%;width:78%;height:12%;background:radial-gradient(ellipse,#37577736,transparent 70%);pointer-events:none}
+.scene:has(.plan):before{display:none}
+canvas{position:relative;aspect-ratio:1.55;filter:none}
+canvas.plan{background-image:linear-gradient(#5475a314 1px,transparent 1px),linear-gradient(90deg,#5475a314 1px,transparent 1px);background-size:22px 22px}
+.tools{display:flex;align-items:center;justify-content:center;gap:8px;margin:10px auto 16px}
+.reset{position:static;padding:0 9px}
+.segments button,.explode{font-size:.92rem;padding:8px 14px}
+.caption{justify-content:center;gap:6px 16px;text-align:center;margin-top:12px}
+.caption b{color:var(--blue);font-weight:600}
+.hint{color:#394d65}
+.labels button{position:absolute;white-space:nowrap;padding:4px 8px;font-size:.85rem;border-color:#a5bad5;line-height:1.35}
+.labels button:nth-child(n+4){white-space:normal;width:105px}
+.consent{gap:12px;align-items:center;cursor:pointer;min-height:48px;padding:6px 0;font-size:1rem}
+.consent input{appearance:none;display:grid;place-content:center;flex:0 0 30px;width:30px;height:30px;padding:0;margin:0;border:2px solid #526984;border-radius:5px;cursor:pointer}
+.consent input:checked{background:var(--blue);border-color:var(--blue)}
+.consent input:checked:after{content:"";width:9px;height:17px;border:solid white;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.consent input:focus-visible,canvas:focus-visible{outline:3px solid #175aca;outline-offset:4px}
+canvas:focus:not(:focus-visible){outline:none}
+@media(forced-colors:active){.consent input{appearance:auto}.consent input:checked:after{display:none}}
+.map-card{background:var(--paper);padding:28px;border-left:3px solid var(--blue)}
+.map-card summary{cursor:pointer;color:var(--blue);padding:14px 0}
+.specs{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #adc1d6;margin-top:28px;padding:25px 0 32px}
+.specs div+div{border-left:1px solid #adc1d6;padding-left:10%}
+.specs small{display:block;color:#415670}
+.specs b{font:600 clamp(1.15rem,1.65vw,1.65rem) var(--head)}
+.tasks{margin-top:64px}
+.three button{background:var(--paper);border:none;border-top:3px solid var(--blue);padding:28px 22px}
+.three button:hover{background:#e4edfc}
+.three b{font-size:1.45rem}
+.row{padding:34px 0}
+main>.crumb{margin:0;padding:42px 0 22px}
+main>h1{border-bottom:3px solid var(--blue);padding-bottom:32px;margin-bottom:32px}
+.lead{max-width:60ch}
+.gallery article{border-bottom:1px solid var(--line);padding-bottom:24px}
+.gallery img{border-radius:2px}
+.box{border-top:3px solid var(--blue);border-radius:0}
+footer{background:#eaf0f7}
+@media(max-width:1050px){
+.hero{grid-template-columns:1fr}
+.intro{padding:0 0 26px}
+.intro h1{font-size:clamp(2rem,8.6vw,4.5rem)}
+.intro p{max-width:56ch}
+.viewer{width:min(100%,730px);margin:auto}
+}
+@media(max-width:600px){
+.bar{height:64px}
+.hero{padding-top:28px}
+.eyebrow{margin-bottom:15px;font-size:.82rem}
+.intro h1{font-size:8.65vw}
+.intro p{margin:18px 0 22px}
+.actions{gap:8px}
+.actions>*{padding:11px 12px;font-size:.92rem}
+canvas{aspect-ratio:1.35;min-height:240px}
+.tools{gap:5px}
+.segments button,.explode{font-size:.85rem;padding:8px 9px}
+.labels button{font-size:.76rem;padding:4px}
+.specs{grid-template-columns:1fr;padding:10px 0}
+.specs div,.specs div+div{border:0;padding:7px 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.specs b{font-size:1.05rem;text-align:right}
+.tasks{margin-top:40px}
+.three button{padding:18px 12px}
+.three b{font-size:1.15rem}
+.row h2{font-size:1.6rem}
+footer p{overflow-wrap:anywhere}
+}
+@media(max-width:370px){.tools{flex-wrap:wrap}.labels button{letter-spacing:-.04em}}
+</style><link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"></head>
+<body><header><div class="wrap bar"><a class="brand" href="index.html"><i></i>РЕМЭНЕРГОМАШ</a><nav><a  href="services.html">Услуги</a><a aria-current="page" href="about.html">О предприятии</a><a  href="projects.html">Примеры работ</a><a  href="contacts.html">Контакты</a></nav><a class="phone" href="tel:+73852529020">+7 (3852) 52-90-20</a><button class="primary" data-topic="">Отправить чертеж</button><button id="menu" aria-label="Меню" aria-expanded="false">☰</button></div><div id="mobile" hidden><a  href="index.html">Главная</a><a  href="services.html">Услуги</a><a aria-current="page" href="about.html">О предприятии</a><a  href="projects.html">Примеры работ</a><a  href="contacts.html">Контакты</a><a class="phone" href="tel:+73852529020">+7 (3852) 52-90-20</a><button class="primary" data-topic="">Отправить чертеж</button></div></header>
+<main class="wrap"><div class="crumb"><a href="index.html">Главная</a> / О предприятии</div><h1>О предприятии</h1><p class="lead">С 2013 года ООО «Ремэнергомаш» в Барнауле изготавливает детали для предприятий и ремонтирует промышленное и энергетическое оборудование.</p>
+<section class="row"><h2>Производство в Барнауле</h2><p>Токарные, фрезерные и слесарные работы позволяют пройти путь от заготовки до собранного узла. Принимаем заказы на нестандартные запчасти, машины и оборудование общего назначения.</p></section>
+<section class="row"><h2>Контроль качества</h2><p>Перед обработкой согласовываем ответственные размеры, посадки и требования к поверхности. При работе по образцу уточняем, где износ изменил геометрию. Готовые детали проверяем по согласованным размерам, узлы — по сопряжению деталей.</p></section>
+<section class="row"><h2>Реквизиты</h2><div>ООО «Ремэнергомаш»<br>ИНН 2224164175 · ОГРН 1132224007574<p>Офис приёма заказов<br>Барнаул, ул. П. С. Кулагина, 28/7А, офис 555</p><button class="primary" data-topic="">Отправить чертеж</button></div></section></main>
+<footer><div class="wrap split"><div><a class="brand" href="index.html"><i></i>РЕМЭНЕРГОМАШ</a><p>ООО «Ремэнергомаш»<br>ИНН 2224164175 · ОГРН 1132224007574</p>Барнаул, ул. П. С. Кулагина, 28/7А, офис 555<br><a class="phone" href="tel:+73852529020">+7 (3852) 52-90-20</a> · Пн–Пт, 08:00–17:00</div><nav><a  href="index.html">Главная</a><a  href="services.html">Услуги</a><a aria-current="page" href="about.html">О предприятии</a><a  href="projects.html">Примеры работ</a><a  href="contacts.html">Контакты</a></nav></div></footer>
+<dialog><button class="close" aria-label="Закрыть">×</button><h2>Отправить чертеж на расчёт</h2><form><input type="hidden" name="topic"><strong class="topic"></strong>
+<div class="pair"><label>Имя<input required name="name" maxlength="90" autocomplete="name"></label><label>Телефон<input required type="tel" autocomplete="tel" name="phone" maxlength="32"></label></div>
+<label>Описание задачи<textarea name="message" rows="3" maxlength="3000" placeholder="Деталь, материал, количество или характер неисправности"></textarea></label>
+<label class="upload">Прикрепить чертежи или фото<input type="file" name="files" multiple accept=".pdf,.dwg,.dxf,.jpg,.jpeg"><small>PDF, DWG, DXF, JPG · до 5 файлов, всего до 20 МБ</small></label><button type="button" class="clear" hidden>Убрать файлы</button>
+<label class="consent"><input type="checkbox" name="consent" required>Согласен на обработку ООО «Ремэнергомаш» указанных данных и файлов для рассмотрения заявки и связи со мной.</label>
+<button class="primary" type="submit">Отправить заявку</button><output aria-live="polite"></output></form></dialog><script>const modal=document.querySelector('dialog')
+const photos=new Map()
+document.querySelectorAll('[data-photo]').forEach(img=>{
+ const url=img.dataset.photo
+ if(!photos.has(url)){
+  const photo=new Image()
+  photo.src=url
+  photos.set(url,photo.decode().then(()=>true,()=>false))
+ }
+ photos.get(url).then(loaded=>{
+  if(!loaded)return
+  const fallback=img.src,alt=img.alt
+  img.onerror=()=>{img.onerror=null;img.src=fallback;img.alt=alt}
+  img.src=url;img.alt=img.dataset.alt
+ })
+})
+document.querySelectorAll('[data-map]').forEach(widget=>{
+ widget.parentElement.ontoggle=()=>{
+  if(widget.parentElement.open&&!widget.hasAttribute('src'))widget.src=widget.dataset.map
+ }
+})
+const menu=document.querySelector('#menu')
+const mobile=document.querySelector('#mobile')
+menu.onclick=()=>{
+ mobile.hidden=!mobile.hidden
+ menu.setAttribute('aria-expanded',!mobile.hidden)
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mobile.hidden)menu.click()})
+document.querySelectorAll('[data-topic]').forEach(btn=>btn.onclick=()=>{
+ if(!mobile.hidden)menu.click()
+ const form=modal.querySelector('form')
+ if(!form.querySelector('[type=submit]').disabled){
+  if(form.elements.topic.value!==btn.dataset.topic)delete form.dataset.id
+  form.elements.topic.value=btn.dataset.topic
+  form.querySelector('.topic').textContent=btn.dataset.topic
+  form.querySelector('output').textContent=''
+ }
+ modal.showModal()
+})
+modal.querySelector('.close').onclick=()=>modal.close()
+document.querySelectorAll('[data-filter]').forEach(btn=>btn.onclick=()=>{
+ document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',b===btn))
+ btn.closest('main').querySelectorAll('article').forEach(card=>card.hidden=btn.dataset.filter!=='-1'&&card.dataset.kind!==btn.dataset.filter)
+})
+document.querySelectorAll('form').forEach(form=>{
+ const picker=form.elements.files
+ const clear=form.querySelector('.clear')
+ const out=form.querySelector('output')
+ form.oninput=()=>{delete form.dataset.id;out.textContent=''}
+ picker.onchange=()=>clear.hidden=!picker.files.length
+ clear.onclick=()=>{picker.value='';picker.onchange();form.oninput()}
+ form.onsubmit=async e=>{
+  e.preventDefault()
+  const files=[...picker.files]
+  if(files.length>5||files.reduce((s,f)=>s+f.size,0)>20*1024*1024||files.some(f=>!f.size||!/\.(pdf|dwg|dxf|jpe?g)$/i.test(f.name))){
+   out.textContent='Проверьте формат и размер файлов. Допустимо до 5 непустых файлов, всего до 20 МБ.'
+   return
+  }
+  if(location.protocol==='file:'){
+   out.textContent='В режиме просмотра отправка недоступна. Для заказа позвоните +7 (3852) 52-90-20.'
+   return
+  }
+  const body=new FormData(form)
+  body.set('id',form.dataset.id??=crypto.randomUUID())
+  const controls=[...form.querySelectorAll('button,input,textarea')]
+  controls.forEach(c=>c.disabled=true)
+  out.textContent='Отправляем заявку…'
+  try{
+   const response=await fetch('/api/order',{method:'POST',body,signal:AbortSignal.timeout(120000)})
+   const data=await response.json()
+   if(!response.ok||!data.number){out.textContent=data.error||'Ошибка сохранения. Повторите отправку.';return}
+   form.reset()
+   clear.hidden=true
+   delete form.dataset.id
+   out.textContent=(data.local?'Тестовая заявка сохранена на этом компьютере. ':'Заявка принята. ')+'Номер '+data.number
+  }catch{out.textContent='Нет подтверждения отправки. Повторите попытку или позвоните +7 (3852) 52-90-20.'}
+  finally{controls.forEach(c=>c.disabled=false)}
+ }
+})
+</script></body></html>

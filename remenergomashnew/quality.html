@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Процесс и ОТК — Ремэнергомаш</title>
+<meta name="description" content="Входной, межоперационный и приёмочный контроль. Чек-лист проверки готовности конструкторской документации по ЕСКД и регламент ответственных заказов.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/print.css">
+</head>
+<body class="page">
+
+<a class="sr-only" href="#main">Перейти к содержанию</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="Ремэнергомаш — на главную">
+      <span class="brand__name">Ремэнергомаш</span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html">О заводе</a>
+      <a href="machining.html">Механообработка</a>
+      <a href="equipment.html">Оборудование</a>
+      <a href="quality.html" aria-current="page">Процесс и ОТК</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="head-actions">
+      <button class="tz-pill" data-tz-open type="button">
+        <span>Сборщик ТЗ</span>
+        <span class="tz-pill__count" data-tz-count data-empty="true">0</span>
+      </button>
+      <button class="btn btn--sm" data-modal-open="drawing-modal" type="button">Передать чертёж</button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" data-open="false" aria-label="Мобильная навигация">
+  <a href="index.html">О заводе</a>
+  <a href="machining.html">Механообработка</a>
+  <a href="equipment.html">Оборудование</a>
+  <a href="quality.html">Процесс и ОТК</a>
+  <a href="contacts.html">Контакты</a>
+  <div class="mobile-nav__foot">
+    <a href="tel:+73852529020">+7 (3852) 52-90-20</a>
+    <a href="contacts.html">г. Барнаул, ул. П. С. Кулагина, зд. 28, оф. 555</a>
+  </div>
+</nav>
+
+<main id="main">
+
+<section class="phero">
+  <div class="wrap">
+    <div class="phero__crumb">
+      <a href="index.html">Главная</a><i>/</i><span>Процесс и ОТК</span>
+    </div>
+    <div class="phero__grid">
+      <h1>Контроль<br><em>по маршруту</em></h1>
+      <p class="phero__lead">Три рубежа контроля — до, между и после операций — плюс проверка КД
+        до запуска. Ниже: как это устроено и что нужно, чтобы чертёж приняли в работу.</p>
+    </div>
+    <div class="phero__meta">
+      <span>Входной контроль</span>
+      <span>Межоперационный</span>
+      <span>Приёмочный</span>
+      <span>Чек-лист ЕСКД</span>
+    </div>
+  </div>
+</section>
+
+  <!-- ============ СХЕМА КОНТРОЛЯ ============ -->
+  <section class="sec" id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Где стоит<br>контроль</h2>
+        </div>
+        <p>Каждый рубеж отвечает на свой вопрос: тот ли материал пришёл, та ли геометрия
+           получается, можно ли отдавать заказчику.</p>
+      </div>
+
+      <div class="q-flow">
+        <div class="q-stage">
+          <span class="q-stage__no">1 — ДО ПРОИЗВОДСТВА</span>
+          <h3>Входной контроль</h3>
+          <p>Проверяем то, что приходит на площадку: сопроводительные документы на материал,
+            соответствие марки и профиля, состояние заготовок.</p>
+          <ul>
+            <li>Сертификаты и маркировка</li>
+            <li>Марка и профиль материала</li>
+            <li>Внешний осмотр заготовок</li>
+            <li>Комплектность КД</li>
+          </ul>
+          <span class="q-stage__mark"><i></i>Результат фиксируется в журнале</span>
+        </div>
+
+        <div class="q-stage">
+          <span class="q-stage__no">2 — В ПРОЦЕССЕ</span>
+          <h3>Межоперационный контроль</h3>
+          <p>После критических операций замеряем то, что дальше исправить будет нельзя или дорого:
+            посадки, биение, профиль, твёрдость.</p>
+          <ul>
+            <li>Размеры после точения</li>
+            <li>Профиль шлицев и зубьев</li>
+            <li>Биение посадочных шеек</li>
+            <li>Твёрдость после ТВЧ</li>
+          </ul>
+          <span class="q-stage__mark"><i></i>Отметка в маршрутном листе</span>
+        </div>
+
+        <div class="q-stage">
+          <span class="q-stage__no">3 — ПЕРЕД ОТГРУЗКОЙ</span>
+          <h3>Приёмочный контроль</h3>
+          <p>Финальная проверка готовой детали или узла по требованиям чертежа и комплектности
+            документов перед упаковкой.</p>
+          <ul>
+            <li>Размеры по КД</li>
+            <li>Посадки в сборке</li>
+            <li>Комплект документов</li>
+            <li>Консервация и упаковка</li>
+          </ul>
+          <span class="q-stage__mark"><i></i>Приёмочный акт / паспорт</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ЧЕК-ЛИСТ КД ============ -->
+  <section class="sec sec--tight" id="checklist" style="background:var(--paper-2);border-top:1px solid var(--line-paper);border-bottom:1px solid var(--line-paper)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Проверьте<br>чертёж</h2>
+        </div>
+        <p>Двенадцать пунктов, которые чаще всего тормозят запуск. Отметьте выполненные —
+           это сократит переписку с ПТО. Чек-лист можно приложить к ТЗ.</p>
+      </div>
+
+      <div class="tool-layout">
+        <div class="panel">
+          <div class="checklist" id="kd-checklist"></div>
+
+          <div class="chk-meter">
+            <div class="chk-meter__bar"><i id="chk-bar"></i></div>
+            <b id="chk-count">0 / 12</b>
+          </div>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+            <button class="btn btn--sm" type="button" id="chk-add">Добавить в ТЗ</button>
+            <button class="btn btn--ghost btn--sm" type="button" id="chk-print">Печать акта проверки</button>
+          </div>
+        </div>
+
+        <div>
+          <div class="panel panel--ink">
+            <div class="panel__head">
+              <h3>Что делать с замечаниями</h3>
+              <span class="mono mono--dim">Порядок</span>
+            </div>
+            <div class="reg-list" style="background:transparent;border:0;gap:0">
+              <div class="reg" style="background:transparent;border-bottom:1px solid var(--line-ink)">
+                <span class="reg__no">1</span>
+                <h4 style="color:var(--on-ink)">ПТО фиксирует замечания</h4>
+                <p style="color:var(--on-ink-dim)">Формулировки по пунктам чек-листа, без общих слов —
+                  чтобы правка была однозначной.</p>
+              </div>
+              <div class="reg" style="background:transparent;border-bottom:1px solid var(--line-ink)">
+                <span class="reg__no">2</span>
+                <h4 style="color:var(--on-ink)">Заказчик вносит правку</h4>
+                <p style="color:var(--on-ink-dim)">Новая ревизия чертежа с изменёнными позициями;
+                  старые ревизии не используются.</p>
+              </div>
+              <div class="reg" style="background:transparent;border-bottom:1px solid var(--line-ink)">
+                <span class="reg__no">3</span>
+                <h4 style="color:var(--on-ink)">Повторная проверка</h4>
+                <p style="color:var(--on-ink-dim)">Сверяем ревизию и снимаем замечания; только после этого
+                  запускаем в производство.</p>
+              </div>
+              <div class="reg" style="background:transparent">
+                <span class="reg__no">4</span>
+                <h4 style="color:var(--on-ink)">Фиксация ревизии</h4>
+                <p style="color:var(--on-ink-dim)">В маршрутном листе указывается ревизия КД, по которой
+                  изготавливается партия.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ РЕГЛАМЕНТ ============ -->
+  <section class="sec" id="regulations">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Как ведём<br>заказ</h2>
+        </div>
+        <p>Ответственный заказ — это не статус в CRM, а режим работы: больше согласований
+           до запуска и больше фиксации по ходу производства.</p>
+      </div>
+
+      <div class="reg-list">
+        <div class="reg"><span class="reg__no">1</span>
+          <h4>Единая точка входа</h4>
+          <p>Заявка, КД и вопросы идут через ПТО. Технолог и мастер получают уже согласованную
+             и проверенную документацию, а не черновик в переписке.</p></div>
+        <div class="reg"><span class="reg__no">2</span>
+          <h4>Техпроработка до запуска</h4>
+          <p>До старта фиксируем способ получения заготовки, маршрут операций, средства контроля
+             и критичные параметры. Всё, что требует решения заказчика, выносится отдельно.</p></div>
+        <div class="reg"><span class="reg__no">3</span>
+          <h4>Ревизия КД</h4>
+          <p>Каждая партия изготавливается по конкретной ревизии чертежа. Изменение ревизии
+             в процессе — отдельное согласование, а не правка на словах.</p></div>
+        <div class="reg"><span class="reg__no">4</span>
+          <h4>Контроль по маршруту</h4>
+          <p>Результаты межоперационного контроля заносятся в маршрутный лист. Расхождение —
+             повод остановить операцию, а не дотянуть до отгрузки.</p></div>
+        <div class="reg"><span class="reg__no">5</span>
+          <h4>Приёмка и документы</h4>
+          <p>Приёмочный контроль, комплект документов, консервация и упаковка — по согласованному
+             перечню. Передача сопровождается актом.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-band">
+    <div class="wrap cta-band__in">
+      <div>
+        <h2>Чертёж готов —<br>проверим за один заход</h2>
+        <p>Приложите КД и заполненный чек-лист: ПТО вернётся с конкретными замечаниями,
+           а не с общим «нужно уточнить».</p>
+      </div>
+      <div class="cta-band__actions">
+        <button class="btn" type="button" data-modal-open="drawing-modal">Передать чертёж</button>
+        <a class="btn btn--ghost" href="contacts.html#files">Загрузить файлы</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="foot-title">Ремэнергомаш</div>
+        <p>Машиностроительное предприятие в Барнауле: механообработка по КД,
+           оборудование ТВЧ и УЗ, контроль и инженерная поддержка ПТО.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="index.html">О заводе</a></li>
+          <li><a href="machining.html">Механообработка</a></li>
+          <li><a href="equipment.html">Оборудование</a></li>
+          <li><a href="quality.html">Процесс и ОТК</a></li>
+          <li><a href="contacts.html">Контакты и ПТО</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Площадки</h4>
+        <address>
+          Офис и ПТО<br>г. Барнаул, ул. П. С. Кулагина,<br>зд. 28, офис 555
+        </address>
+        <address style="margin-top:12px">
+          Производство<br>г. Барнаул,<br>ул. П. С. Кулагина, 28/7А
+        </address>
+      </div>
+      <div class="foot-col">
+        <h4>Реквизиты</h4>
+        <div class="foot-req">
+          <b>ООО «Ремэнергомаш»</b><br>
+          ИНН 2224164175<br>
+          ОГРН 1132224007574<br>
+          ОКВЭД 28.29<br>
+          <a href="tel:+73852529020" style="display:inline-block;margin-top:10px;color:var(--on-ink);font-size:14px">+7 (3852) 52-90-20</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>© <span class="foot-year">2026</span> ООО «Ремэнергомаш»</span>
+      <span class="foot-note">Сведения на сайте носят справочный характер и приведены для предварительного
+        ознакомления до финального утверждения владельцем. Перечень операций, состав оборудования,
+        материалы, допуски и сроки уточняются ПТО по конкретной конструкторской документации
+        до заключения договора.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-scrim" id="tz-scrim" data-open="false"></div>
+<aside class="drawer" id="tz-drawer" data-open="false" role="dialog" aria-modal="true" aria-labelledby="tz-title">
+  <div class="drawer__head">
+    <div>
+      <div class="drawer__title" id="tz-title">Техническое задание</div>
+    </div>
+    <button class="close-x" type="button" data-drawer-close aria-label="Закрыть сборщик ТЗ"></button>
+  </div>
+  <div class="drawer__body" id="tz-list"></div>
+  <div class="drawer__foot">
+    <button class="btn btn--block" type="button" id="tz-print-btn">Сформировать бланк А4</button>
+    <a class="btn btn--ghost btn--block" href="contacts.html">Передать в ПТО</a>
+    <button class="btn btn--ghost btn--block" type="button" id="tz-clear-btn">Очистить</button>
+    <p class="notice">Позиции сохраняются в этом браузере (localStorage) и не отправляются на сервер.
+      Бланк формируется локально средствами печати браузера.</p>
+  </div>
+</aside>
+
+<div class="modal" id="drawing-modal" data-open="false" role="dialog" aria-modal="true" aria-labelledby="drawing-title">
+  <div class="modal__panel">
+    <div class="modal__head">
+      <div>
+        <div class="modal__title" id="drawing-title">Передать чертёж</div>
+      </div>
+      <button class="close-x" type="button" data-modal-close aria-label="Закрыть окно"></button>
+    </div>
+    <div class="modal__body">
+      <form data-local-form="drawing" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="dm-company">Организация</label>
+            <input id="dm-company" name="company" type="text" autocomplete="organization" placeholder="ООО «…»" required>
+            <span class="field__err">Укажите организацию</span></div>
+          <div class="field"><label for="dm-person">Контактное лицо</label>
+            <input id="dm-person" name="person" type="text" autocomplete="name" placeholder="Фамилия, имя" required>
+            <span class="field__err">Укажите контактное лицо</span></div>
+          <div class="field"><label for="dm-phone">Телефон</label>
+            <input id="dm-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+            <span class="field__err">Укажите телефон</span></div>
+          <div class="field"><label for="dm-email">E-mail</label>
+            <input id="dm-email" name="email" type="email" autocomplete="email" placeholder="name@company.ru"></div>
+          <div class="field span-2"><label for="dm-task">Задача</label>
+            <textarea id="dm-task" name="task" placeholder="Что нужно изготовить, материал, количество, требования по контролю"></textarea></div>
+        </div>
+        <p class="notice" style="margin-top:18px">Файл чертежа прикрепите на странице «Контакты» — там же
+          доступен локальный предпросмотр STEP/STL/SVG/DXF/PDF и печать бланка-спецификации.
+          Отправка происходит после вашего подтверждения по телефону или почте ПТО.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+          <button class="btn" type="submit">Сохранить заявку</button>
+          <a class="btn btn--ghost" href="contacts.html">Перейти к загрузке файлов</a>
+        </div>
+        <p id="drawing-status" class="mono mono--dim" style="margin-top:16px;text-transform:none;letter-spacing:.02em" hidden></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div id="print-sheet" aria-hidden="true"></div>
+
+<script src="js/app.js"></script>
+<script src="js/quality.js"></script>
+<script>document.querySelectorAll('.foot-year').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
+</body>
+</html>

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ремэнергомаш — машиностроительное производство, Барнаул</title>
+<meta name="description" content="ООО «Ремэнергомаш», г. Барнаул: механообработка по конструкторской документации, оборудование ТВЧ и УЗ, входной и приёмочный контроль, ПТО.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/print.css">
+</head>
+<body class="home">
+
+<a class="sr-only" href="#main">Перейти к содержанию</a>
+
+<header class="site-head" data-ink="true">
+  <div class="wrap head-in">
+    <a class="brand" href="index.html" aria-label="Ремэнергомаш — на главную">
+      <span class="brand__name">Ремэнергомаш</span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html" aria-current="page">О заводе</a>
+      <a href="machining.html">Механообработка</a>
+      <a href="equipment.html">Оборудование</a>
+      <a href="quality.html">Процесс и ОТК</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <div class="head-actions">
+      <button class="tz-pill" data-tz-open type="button">
+        <span>Сборщик ТЗ</span>
+        <span class="tz-pill__count" data-tz-count data-empty="true">0</span>
+      </button>
+      <button class="btn btn--sm" data-modal-open="drawing-modal" type="button">Передать чертёж</button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" data-open="false" aria-label="Мобильная навигация">
+  <a href="index.html">О заводе</a>
+  <a href="machining.html">Механообработка</a>
+  <a href="equipment.html">Оборудование</a>
+  <a href="quality.html">Процесс и ОТК</a>
+  <a href="contacts.html">Контакты</a>
+  <div class="mobile-nav__foot">
+    <a href="tel:+73852529020">+7 (3852) 52-90-20</a>
+    <a href="contacts.html">г. Барнаул, ул. П. С. Кулагина, зд. 28, оф. 555</a>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- ============ 3D-СТОРИТЕЛЛИНГ ============ -->
+  <section class="stage" id="stage" aria-label="Узел сборки: этапы производства">
+    <div class="stage__pin">
+      <div class="stage__grid" aria-hidden="true"></div>
+      <div id="assembly" role="img" aria-label="Интерактивная 3D-модель сборочного узла: шлицевой вал, зубчатое колесо, подшипниковая обойма, прижимной фланец и медный виток индуктора ТВЧ"></div>
+
+      <div class="schematic" id="schematic-fallback" hidden aria-hidden="true">
+        <svg viewBox="0 0 760 300" fill="none" stroke="currentColor" stroke-width="1.1">
+          <line x1="20" y1="150" x2="740" y2="150" stroke-dasharray="2 6" opacity=".28"/>
+          <rect x="60" y="126" width="70" height="48"/>
+          <rect x="130" y="108" width="14" height="84"/>
+          <rect x="144" y="132" width="150" height="36"/>
+          <g opacity=".85">
+            <rect x="160" y="118" width="8" height="14"/><rect x="182" y="118" width="8" height="14"/>
+            <rect x="204" y="118" width="8" height="14"/><rect x="226" y="118" width="8" height="14"/>
+            <rect x="248" y="118" width="8" height="14"/><rect x="270" y="118" width="8" height="14"/>
+            <rect x="160" y="168" width="8" height="14"/><rect x="182" y="168" width="8" height="14"/>
+            <rect x="204" y="168" width="8" height="14"/><rect x="226" y="168" width="8" height="14"/>
+            <rect x="248" y="168" width="8" height="14"/><rect x="270" y="168" width="8" height="14"/>
+          </g>
+          <circle cx="228" cy="150" r="52" stroke-dasharray="3 5" opacity=".7"/>
+          <circle cx="228" cy="150" r="34"/>
+          <circle cx="228" cy="150" r="14"/>
+          <rect x="294" y="104" width="16" height="92"/>
+          <rect x="330" y="120" width="18" height="60"/>
+          <rect x="366" y="98" width="18" height="104"/>
+          <rect x="390" y="118" width="34" height="64"/>
+          <path d="M440 96c24 10 24 98 0 108M470 90c30 12 30 108 0 120" opacity=".85"/>
+          <line x1="488" y1="150" x2="560" y2="150" opacity=".45"/>
+          <text x="566" y="146" fill="currentColor" stroke="none" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.5">ИНДУКТОР ТВЧ</text>
+          <text x="60" y="212" fill="currentColor" stroke="none" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="1.4" opacity=".7">ВАЛ · 1</text>
+          <text x="380" y="216" fill="currentColor" stroke="none" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="1.4" opacity=".7">ФЛАНЕЦ · 4</text>
+          <text x="206" y="92" fill="currentColor" stroke="none" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="1.4" opacity=".7">КОЛЕСО · 2</text>
+        </svg>
+        <p class="schematic__note">WebGL недоступен — показана векторная схема узла</p>
+      </div>
+
+      <div class="stage__vignette" aria-hidden="true"></div>
+
+      <div id="scene-labels" class="scene-labels" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <h1 class="hero-title">
+          <span class="hero-title__line">Металл,</span>
+          <span class="hero-title__line">который</span>
+          <span class="hero-title__line"><em>держит</em> <span class="thin">нагрузку</span></span>
+        </h1>
+        <div class="hero-sub">
+          <p>Механообработка по конструкторской документации, оборудование ТВЧ и УЗ,
+             входной и приёмочный контроль. Узел на экране показывает маршрут детали
+             от чертежа до приёмки — прокрутите, чтобы пройти его вместе с нами.</p>
+          <dl class="hero-facts">
+            <div><dt>В работе</dt><dd>По КД</dd></div>
+            <div><dt>Направление</dt><dd>28.29</dd></div>
+            <div><dt>Площадка</dt><dd>Барнаул</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="step-rail" aria-hidden="true">
+        <span>Сборка</span><span>Точение</span><span>ТВЧ</span><span>Контроль</span><span>Схема</span><span>Готово</span>
+      </div>
+
+      <div class="steps">
+        <article class="step-card">
+          <div class="step-card__no">1</div>
+          <h3>Механообработка</h3>
+          <p>Ступени вала, шлицы и посадочные шейки получают свой размер на токарной группе.
+             Дальше — фрезерование шлицев и зубообработка.</p>
+          <dl>
+            <div><dt>База</dt><dd>Ось вала</dd></div>
+            <div><dt>Контроль</dt><dd>Биение, профиль</dd></div>
+          </dl>
+        </article>
+        <article class="step-card">
+          <div class="step-card__no">2</div>
+          <h3>Нагрев ТВЧ</h3>
+          <p>Медный виток охватывает посадку колеса. Индукционный нагрев выполняется
+             без контакта с деталью — зона нагрева задаётся профилем витка.</p>
+          <dl>
+            <div><dt>Охлаждение</dt><dd>Водяной контур</dd></div>
+            <div><dt>Контакт</dt><dd>Бесконтактный</dd></div>
+          </dl>
+        </article>
+        <article class="step-card">
+          <div class="step-card__no">3</div>
+          <h3>Контроль и сборка</h3>
+          <p>Размеры, биение и посадки проверяются до сборки. Фланец фиксирует обойму
+             шестью болтовыми позициями по схеме затяжки.</p>
+          <dl>
+            <div><dt>ОТК</dt><dd>Входной / приёмочный</dd></div>
+            <div><dt>Фиксация</dt><dd>6 болтов</dd></div>
+          </dl>
+        </article>
+        <article class="step-card">
+          <div class="step-card__no">4</div>
+          <h3>Узел в разрезе</h3>
+          <p>Взрыв-схема раскрывает пять позиций сборки с выносками.
+             Нажмите на любую деталь, чтобы увидеть её технологию.</p>
+          <dl>
+            <div><dt>Режим</dt><dd>Разнесение</dd></div>
+            <div><dt>Выноски</dt><dd>5 позиций</dd></div>
+          </dl>
+        </article>
+        <article class="step-card">
+          <div class="step-card__no">5</div>
+          <h3>Узел собран</h3>
+          <p>Все позиции возвращаются на свои места: посадки, крепёж, посадка колеса
+             с нагревом. Деталь готова к приёмке и отгрузке.</p>
+          <dl>
+            <div><dt>Состояние</dt><dd>Сборочная единица</dd></div>
+            <div><dt>Далее</dt><dd>Приёмка ОТК</dd></div>
+          </dl>
+        </article>
+      </div>
+
+      <div class="part-card" id="part-card" data-open="false" role="dialog" aria-label="Технология детали"></div>
+
+      <div class="scene-ui">
+        <div class="scene-modes" role="group" aria-label="Режим отображения модели">
+          <button type="button" data-scene-mode="assembly" aria-pressed="true">Сборка</button>
+          <button type="button" data-scene-mode="explode" aria-pressed="false">Взрыв</button>
+          <button type="button" data-scene-mode="wire" aria-pressed="false">Каркас</button>
+        </div>
+        <p class="scene-hint" id="scene-hint">Потяните мышью · выберите деталь</p>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true"><i></i><span>Прокрутка</span></div>
+    </div>
+  </section>
+
+
+  <!-- ============ НАПРАВЛЕНИЯ ============ -->
+  <section class="dirs" id="directions">
+    <div class="wrap">
+      <div class="dirs__head">
+        <h2>Чем занят<br>завод</h2>
+        <p>Четыре направления, которые закрывают путь детали от вашего чертежа до готового узла.
+           Мы не публикуем каталог станков — состав оборудования и допуски согласуются под конкретную КД.</p>
+      </div>
+
+      <div class="dir-list">
+        <a class="dir-row" href="machining.html">
+          <div class="dir-row__title">
+            Механообработка по&nbsp;КД
+          </div>
+          <div class="dir-row__body">
+            Токарные, фрезерные и зубообрабатывающие операции по конструкторской документации заказчика.
+            <ul><li>Точение</li><li>Фрезерование</li><li>Шлицы</li><li>Зубчатые венцы</li></ul>
+          </div>
+          <span class="dir-row__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+
+        <a class="dir-row" href="equipment.html">
+          <div class="dir-row__title">
+            Оборудование ТВЧ и&nbsp;УЗ
+          </div>
+          <div class="dir-row__body">
+            Промышленные установки индукционного нагрева, ультразвуковой очистки и электротермии —
+            подбор по опросному листу.
+            <ul><li>ТВЧ</li><li>УЗ-ванны</li><li>Электротермия</li></ul>
+          </div>
+          <span class="dir-row__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+
+        <a class="dir-row" href="quality.html">
+          <div class="dir-row__title">
+            Процесс и&nbsp;ОТК
+          </div>
+          <div class="dir-row__body">
+            Входной контроль материалов и КД, межоперационный контроль размеров и приёмочные испытания
+            перед отгрузкой.
+            <ul><li>Входной</li><li>Межоперационный</li><li>Приёмочный</li></ul>
+          </div>
+          <span class="dir-row__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+
+        <a class="dir-row" href="contacts.html">
+          <div class="dir-row__title">
+            ПТО и&nbsp;приём заявок
+          </div>
+          <div class="dir-row__body">
+            Технологическая проработка чертежа, уточнение посадок и материалов, формирование
+            спецификации до запуска в производство.
+            <ul><li>ПТО</li><li>Спецификация</li><li>Заявка</li></ul>
+          </div>
+          <span class="dir-row__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ПРОИЗВОДСТВЕННЫЙ ЦИКЛ ============ -->
+  <section class="cycle" id="cycle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>От файла<br>до отгрузки</h2>
+        </div>
+        <p>Маршрут построен так, чтобы каждый следующий шаг опирался на проверенный предыдущий.
+           Сроки и состав операций зависят от КД и согласуются в ПТО.</p>
+      </div>
+
+      <div class="cycle-grid">
+        <div class="cycle-cell"><h3>Приём чертежа</h3><p>STEP, DXF, DWG, PDF — с указанием материала, посадок и требований контроля.</p></div>
+        <div class="cycle-cell"><h3>Техпроработка</h3><p>Проверка технологичности, уточнение допусков и способа получения заготовки.</p></div>
+        <div class="cycle-cell"><h3>Материал и заготовка</h3><p>Подбор по марке сплава и профилю; входной контроль сопроводительных документов.</p></div>
+        <div class="cycle-cell"><h3>Механообработка</h3><p>Точение, фрезерование, шлицы, зубчатые венцы — по операционной карте.</p></div>
+        <div class="cycle-cell"><h3>ТВЧ / термообработка</h3><p>Индукционный нагрев, закалка и отпуск в соответствии с требованиями чертежа.</p></div>
+        <div class="cycle-cell"><h3>Межоперационный ОТК</h3><p>Замеры после критических операций, фиксация результатов в маршрутном листе.</p></div>
+        <div class="cycle-cell"><h3>Сборка и приёмка</h3><p>Сборка узла, проверка посадок и биения, приёмочный контроль ОТК.</p></div>
+        <div class="cycle-cell"><h3>Упаковка и передача</h3><p>Консервация, упаковка, комплект документов и передача заказчику.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-band">
+    <div class="wrap cta-band__in">
+      <div>
+        <h2>Пришлите чертёж —<br>вернёмся с вопросами по делу</h2>
+        <p>ПТО посмотрит конструкцию, посадки и материал, уточнит, что нужно для запуска,
+           и соберёт спецификацию. Без обязательств и без «средних сроков по отрасли».</p>
+      </div>
+      <div class="cta-band__actions">
+        <button class="btn" type="button" data-modal-open="drawing-modal">Передать чертёж</button>
+        <a class="btn btn--ghost" href="machining.html#calculator">Калькулятор массы</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="foot-title">Ремэнергомаш</div>
+        <p>Машиностроительное предприятие в Барнауле: механообработка по КД,
+           оборудование ТВЧ и УЗ, контроль и инженерная поддержка ПТО.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Разделы</h4>
+        <ul>
+          <li><a href="index.html">О заводе</a></li>
+          <li><a href="machining.html">Механообработка</a></li>
+          <li><a href="equipment.html">Оборудование</a></li>
+          <li><a href="quality.html">Процесс и ОТК</a></li>
+          <li><a href="contacts.html">Контакты и ПТО</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Площадки</h4>
+        <address>
+          Офис и ПТО<br>г. Барнаул, ул. П. С. Кулагина,<br>зд. 28, офис 555
+        </address>
+        <address style="margin-top:12px">
+          Производство<br>г. Барнаул,<br>ул. П. С. Кулагина, 28/7А
+        </address>
+      </div>
+      <div class="foot-col">
+        <h4>Реквизиты</h4>
+        <div class="foot-req">
+          <b>ООО «Ремэнергомаш»</b><br>
+          ИНН 2224164175<br>
+          ОГРН 1132224007574<br>
+          ОКВЭД 28.29<br>
+          <a href="tel:+73852529020" style="display:inline-block;margin-top:10px;color:var(--on-ink);font-size:14px">+7 (3852) 52-90-20</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bar">
+      <span>© <span class="foot-year">2026</span> ООО «Ремэнергомаш»</span>
+      <span class="foot-note">Сведения на сайте носят справочный характер и приведены для предварительного
+        ознакомления до финального утверждения владельцем. Перечень операций, состав оборудования,
+        материалы, допуски и сроки уточняются ПТО по конкретной конструкторской документации
+        до заключения договора.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-scrim" id="tz-scrim" data-open="false"></div>
+<aside class="drawer" id="tz-drawer" data-open="false" role="dialog" aria-modal="true" aria-labelledby="tz-title">
+  <div class="drawer__head">
+    <div>
+      <div class="drawer__title" id="tz-title">Техническое задание</div>
+    </div>
+    <button class="close-x" type="button" data-drawer-close aria-label="Закрыть сборщик ТЗ"></button>
+  </div>
+  <div class="drawer__body" id="tz-list"></div>
+  <div class="drawer__foot">
+    <button class="btn btn--block" type="button" id="tz-print-btn">Сформировать бланк А4</button>
+    <a class="btn btn--ghost btn--block" href="contacts.html">Передать в ПТО</a>
+    <button class="btn btn--ghost btn--block" type="button" id="tz-clear-btn">Очистить</button>
+    <p class="notice">Позиции сохраняются в этом браузере (localStorage) и не отправляются на сервер.
+      Бланк формируется локально средствами печати браузера.</p>
+  </div>
+</aside>
+
+<div class="modal" id="drawing-modal" data-open="false" role="dialog" aria-modal="true" aria-labelledby="drawing-title">
+  <div class="modal__panel">
+    <div class="modal__head">
+      <div>
+        <div class="modal__title" id="drawing-title">Передать чертёж</div>
+      </div>
+      <button class="close-x" type="button" data-modal-close aria-label="Закрыть окно"></button>
+    </div>
+    <div class="modal__body">
+      <form data-local-form="drawing" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="dm-company">Организация</label>
+            <input id="dm-company" name="company" type="text" autocomplete="organization" placeholder="ООО «…»" required>
+            <span class="field__err">Укажите организацию</span></div>
+          <div class="field"><label for="dm-person">Контактное лицо</label>
+            <input id="dm-person" name="person" type="text" autocomplete="name" placeholder="Фамилия, имя" required>
+            <span class="field__err">Укажите контактное лицо</span></div>
+          <div class="field"><label for="dm-phone">Телефон</label>
+            <input id="dm-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+            <span class="field__err">Укажите телефон</span></div>
+          <div class="field"><label for="dm-email">E-mail</label>
+            <input id="dm-email" name="email" type="email" autocomplete="email" placeholder="name@company.ru"></div>
+          <div class="field span-2"><label for="dm-task">Задача</label>
+            <textarea id="dm-task" name="task" placeholder="Что нужно изготовить, материал, количество, требования по контролю"></textarea></div>
+        </div>
+        <p class="notice" style="margin-top:18px">Файл чертежа прикрепите на странице «Контакты» — там же
+          доступен локальный предпросмотр STEP/STL/SVG/DXF/PDF и печать бланка-спецификации.
+          Отправка происходит после вашего подтверждения по телефону или почте ПТО.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+          <button class="btn" type="submit">Сохранить заявку</button>
+          <a class="btn btn--ghost" href="contacts.html">Перейти к загрузке файлов</a>
+        </div>
+        <p id="drawing-status" class="mono mono--dim" style="margin-top:16px;text-transform:none;letter-spacing:.02em" hidden></p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div id="print-sheet" aria-hidden="true"></div>
+
+<script src="js/vendor/three.min.js"></script>
+<script src="js/app.js"></script>
+<script src="js/scene.js"></script>
+<script>document.querySelectorAll('.foot-year').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
+</body>
+</html>
