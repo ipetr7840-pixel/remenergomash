@@ -45,34 +45,33 @@
     async function loadPages() {
       const list = document.getElementById('list');
       const status = document.getElementById('status');
-      const branches = ['master', 'main'];
 
-      for (const branch of branches) {
-        try {
-          const res = await fetch(`https://github.com{branch}?recursive=1`);
-          if (!res.ok) continue;
-          const data = await res.json();
-          if (!data.tree) continue;
+      try {
+        const repoRes = await fetch('https://github.com');
+        const repoData = await repoRes.json();
+        const defaultBranch = encodeURIComponent(repoData.default_branch || 'main');
 
-          const htmlFiles = data.tree.filter(item =>
-            item.type === 'blob' &&
-            item.path.endsWith('.html') &&
-            item.path !== 'index.html'
-          );
+        const res = await fetch(`https://github.com{defaultBranch}?recursive=1`);
+        const data = await res.json();
 
-          status.textContent = `Найдено страниц: ${htmlFiles.length}. Нажмите на любую для просмотра:`;
+        const htmlFiles = data.tree.filter(item =>
+          item.type === 'blob' &&
+          item.path.endsWith('.html') &&
+          item.path !== 'index.html'
+        );
 
-          htmlFiles.forEach(file => {
-            const a = document.createElement('a');
-            a.href = './' + encodeURI(file.path);
-            const folder = file.path.split('/')[0];
-            a.innerHTML = `${folder}<span class="sub">${file.path}</span>`;
-            list.appendChild(a);
-          });
-          return;
-        } catch (e) {}
+        status.textContent = `Найдено страниц: ${htmlFiles.length}. Нажмите на любую для просмотра:`;
+
+        htmlFiles.forEach(file => {
+          const a = document.createElement('a');
+          a.href = './' + encodeURI(file.path);
+          const folder = file.path.split('/')[0];
+          a.innerHTML = `${folder}<span class="sub">${file.path}</span>`;
+          list.appendChild(a);
+        });
+      } catch (e) {
+        status.textContent = 'Ошибка загрузки. Проверьте, что репозиторий Public (публичный).';
       }
-      status.textContent = 'Не удалось загрузить список. Подождите минуту и обновите страницу.';
     }
     loadPages();
   </script>
