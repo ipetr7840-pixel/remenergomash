@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ремэнергомаш — механообработка по чертежам и промышленное оборудование, Барнаул</title>
+<meta name="description" content="ООО «Ремэнергомаш», Барнаул: изготовление деталей, валов и сборочных узлов по чертежам заказчика, закалка ТВЧ, выпуск ультразвукового, электротермического и высокочастотного оборудования.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/700.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/scene.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html">РЕМЭНЕРГОМАШ</a>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <a href="index.html" data-nav="home">О заводе</a>
+      <a href="machining.html" data-nav="machining">Механообработка</a>
+      <a href="equipment.html" data-nav="equipment">Оборудование</a>
+      <a href="quality.html" data-nav="quality">Процесс и ОТК</a>
+      <a href="contacts.html" data-nav="contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="search-open" type="button" aria-label="Поиск по сайту" title="Поиск (Ctrl+K)">
+        <svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true"><circle cx="7.2" cy="7.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="11.2" y1="11.2" x2="15.6" y2="15.6" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+      <button class="tz-chip" type="button" data-open-modal aria-label="Открыть сформированное ТЗ">ТЗ <span class="tz-count" id="tz-count">0</span></button>
+      <button class="btn btn-primary header-cta" type="button" data-open-modal>Передать КД</button>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow mono">ООО «Ремэнергомаш» · Барнаул</p>
+        <h1>Механическая обработка металлов по чертежам и производство промышленного оборудования</h1>
+        <p class="lead">Изготавливаем детали, валы и сборочные узлы по конструкторской документации заказчика. Выпускаем собственное оборудование: индукционный нагрев ТВЧ, ультразвук, электротермию. Работаем с ответственными заказами, включая ОПК, по открытой части документации.</p>
+        <div class="btn-row">
+          <button class="btn btn-primary btn-lg" type="button" data-open-modal>Передать КД в ПТО</button>
+          <a class="btn btn-ghost btn-lg" href="machining.html">Механообработка по КД</a>
+        </div>
+        <dl class="hero-facts">
+          <div><dt class="mono">Приём КД</dt><dd>STEP · DXF · DWG · PDF (ЕСКД)</dd></div>
+          <div><dt class="mono">Партийность</dt><dd>От опытных образцов до серии</dd></div>
+          <div><dt class="mono">Кооперация</dt><dd>Промышленные и ответственные заказы</dd></div>
+        </dl>
+      </div>
+
+      <div class="viewer" id="viewer">
+        <div class="viewer-stage" id="scene-container">
+          <span class="tick tl"></span><span class="tick tr"></span><span class="tick bl"></span><span class="tick br"></span>
+          <div class="scene-labels" id="scene-labels" aria-hidden="true">
+            <div class="part-label" data-part="shaft" data-side="up"><span>Вал шлицевой</span></div>
+            <div class="part-label" data-part="gear" data-side="up"><span>Колесо зубчатое</span></div>
+            <div class="part-label" data-part="sleeve" data-side="down"><span>Обойма</span></div>
+            <div class="part-label" data-part="inductor" data-side="up"><span>Индуктор ТВЧ</span></div>
+            <div class="part-label" data-part="flange" data-side="down"><span>Фланец</span></div>
+          </div>
+          <div class="viewer-hud mono"><span id="hud-mode">Твёрдотельная модель</span><span class="hud-hint">ЛКМ — вращение · колесо — масштаб</span></div>
+          <div class="scene-fallback" id="scene-fallback" hidden>
+            <svg viewBox="0 0 660 360" role="img" aria-label="Резервная аксонометрическая схема узла">
+              <rect x="8" y="8" width="644" height="344" fill="#FFFFFF" stroke="#D8DDE1"/>
+              <text x="18" y="28" font-size="9" fill="#5C6670" letter-spacing="1">АКСОНОМЕТРИЯ / РАЗБОРНЫЙ ВИД</text>
+              <line x1="51.5" y1="289.3" x2="626.9" y2="102.3" stroke="#1F5C99" stroke-dasharray="12 4 3 4"/>
+              <g fill="#FFFFFF" stroke="none"><path d="M84.9,295.2 L151.5,273.6 L141.6,243.2 L75.1,264.8 Z"/><path d="M153.4,279.3 L210.4,260.8 L196.8,218.9 L139.8,237.4 Z"/><path d="M209.5,257.9 L285.6,233.2 L273.9,197 L197.8,221.8 Z"/><path d="M288.1,240.8 L326.1,228.4 L309.4,177.1 L271.4,189.4 Z"/><path d="M322.7,218 L398.8,193.2 L388.9,162.8 L312.8,187.5 Z"/></g>
+              <g fill="none" stroke="#1B2126" stroke-width="1.3"><path d="M84.9,295.2 L151.5,273.6 M75.1,264.8 L141.6,243.2"/><path d="M153.4,279.3 L210.4,260.8 M139.8,237.4 L196.8,218.9"/><path d="M209.5,257.9 L285.6,233.2 M197.8,221.8 L273.9,197"/><path d="M288.1,240.8 L326.1,228.4 M271.4,189.4 L309.4,177.1"/><path d="M322.7,218 L398.8,193.2 M312.8,187.5 L388.9,162.8"/><path d="M212,217.1 L213.9,222.8 L261.4,207.4 L259.6,201.7"/></g>
+              <g fill="#FFFFFF" stroke="#1B2126" stroke-width="1.3"><ellipse cx="80" cy="280" rx="16" ry="6.4" transform="rotate(72 80 280)"/><ellipse cx="146.6" cy="258.4" rx="16" ry="6.4" transform="rotate(72 146.6 258.4)"/><ellipse cx="203.6" cy="239.8" rx="22" ry="8.8" transform="rotate(72 203.6 239.8)"/><ellipse cx="279.7" cy="215.1" rx="19" ry="7.6" transform="rotate(72 279.7 215.1)"/><ellipse cx="317.8" cy="202.7" rx="27" ry="10.8" transform="rotate(72 317.8 202.7)"/><ellipse cx="393.8" cy="178" rx="16" ry="6.4" transform="rotate(72 393.8 178)"/></g>
+              <path d="M450.7,191.1 L469.7,184.9 L451.2,127.9 L432.1,134 Z" fill="#FFFFFF"/>
+              <ellipse cx="460.4" cy="156.4" rx="30" ry="12" transform="rotate(72 460.4 156.4)" fill="#FFFFFF" stroke="#1B2126" stroke-width="1.3"/>
+              <path d="M480.2,217.3 L518.2,204.9 L478.7,83.2 L440.6,95.5 Z" fill="#FFFFFF"/>
+              <ellipse cx="498.5" cy="144" rx="64" ry="25.6" transform="rotate(72 498.5 144)" fill="#FFFFFF" stroke="#1B2126" stroke-width="1.3"/>
+              <ellipse cx="498.5" cy="144" rx="56" ry="22.4" transform="rotate(72 498.5 144)" fill="none" stroke="#5C6670"/>
+              <path d="M518.2,204.9 L520.4,211.6 M523.9,200.8 L526.6,207 M527.8,192.8 L531,198.1 M529.7,181.5 L533.1,185.6 M529.4,167.6 L532.8,170.2 M527.1,152.1 L530.2,153 M522.8,136.1 L525.5,135.3 M516.9,120.6 L518.9,118.1 M509.7,106.7 L510.9,102.7 M501.7,95.4 L502,90.1 M493.5,87.4 L493,81.2 M485.7,83.2 L484.3,76.5 M478.7,83.2 L476.5,76.5 M473.1,87.3 L470.3,81.1 M469.2,95.3 L466,89.9 M467.3,106.6 L463.9,102.5 M467.5,120.4 L464.1,117.9 M469.8,135.9 L466.7,135 M474.1,151.9 L471.5,152.8 M480.1,167.4 L478.1,170 M487.3,181.3 L486,185.4 M495.2,192.7 L494.9,198 M503.4,200.7 L504,206.9 M511.3,204.9 L512.7,211.5" fill="none" stroke="#1B2126" stroke-width="1.2"/>
+              <ellipse cx="498.5" cy="144" rx="12" ry="4.8" transform="rotate(72 498.5 144)" fill="#FFFFFF" stroke="#1B2126" stroke-width="1.2"/>
+              <ellipse cx="565" cy="122.4" rx="24" ry="9.6" transform="rotate(72 565 122.4)" fill="#FFFFFF" stroke="#1B2126" stroke-width="1.3"/>
+              <path d="M581.1,171.9 L600.1,165.7 L568,66.8 L549,72.9 Z" fill="#FFFFFF"/>
+              <ellipse cx="584.1" cy="116.2" rx="52" ry="20.8" transform="rotate(72 584.1 116.2)" fill="#FFFFFF" stroke="#1B2126" stroke-width="1.3"/>
+              <g fill="#FFFFFF" stroke="#1B2126" stroke-width="1.1"><ellipse cx="601.5" cy="145.2" rx="6" ry="2.4" transform="rotate(72 601.5 145.2)"/><ellipse cx="598.5" cy="111.5" rx="6" ry="2.4" transform="rotate(72 598.5 111.5)"/><ellipse cx="581.1" cy="82.6" rx="6" ry="2.4" transform="rotate(72 581.1 82.6)"/><ellipse cx="566.7" cy="87.3" rx="6" ry="2.4" transform="rotate(72 566.7 87.3)"/><ellipse cx="569.6" cy="120.9" rx="6" ry="2.4" transform="rotate(72 569.6 120.9)"/><ellipse cx="587" cy="149.9" rx="6" ry="2.4" transform="rotate(72 587 149.9)"/><ellipse cx="584.1" cy="116.2" rx="11" ry="4.4" transform="rotate(72 584.1 116.2)"/></g>
+              <rect x="8" y="318" width="644" height="34" fill="#FFFFFF" stroke="#D8DDE1"/>
+              <text x="18" y="339" font-size="9" font-weight="700" fill="#1B2126">РЕЗЕРВНАЯ СХЕМА УЗЛА</text>
+              <text x="250" y="339" font-size="9" fill="#1B2126">ВАЛ + КОЛЕСО + ОБОЙМА + ИНДУКТОР + ФЛАНЕЦ</text>
+              <text x="560" y="339" font-size="9" fill="#5C6670">РАЗМЕРЫ — ПО КД</text>
+            </svg>
+            <p class="mono">Трёхмерный просмотр недоступен. Показана резервная аксонометрическая схема.</p>
+          </div>
+        </div>
+        <div class="viewer-controls" role="group" aria-label="Управление моделью">
+          <div class="vc-row">
+            <div class="seg" role="group" aria-label="Режим отображения">
+              <button class="seg-btn is-on" type="button" id="ctl-solid" aria-pressed="true">Твёрдотельная</button>
+              <button class="seg-btn" type="button" id="ctl-cad" aria-pressed="false">Сетка CAD</button>
+            </div>
+            <button class="chip" type="button" id="ctl-explode" aria-pressed="false">Взрыв-схема</button>
+            <button class="chip" type="button" id="ctl-grid" aria-pressed="false">Координатная сетка</button>
+            <button class="chip is-on" type="button" id="ctl-auto" aria-pressed="true">Автоповорот</button>
+          </div>
+          <div class="vc-row vc-row-2">
+            <label class="vc-slider"><span class="mono">Разнесение</span><input type="range" id="ctl-spread" min="0" max="100" value="0" step="1"></label>
+            <label class="vc-slider"><span class="mono">Свет</span><input type="range" id="ctl-light" min="20" max="160" value="100" step="1"></label>
+            <label class="vc-select"><span class="mono">Подсветка</span>
+              <select id="ctl-preset"><option value="studio">Студия</option><option value="tvch">Нагрев ТВЧ</option><option value="uz">УЗ-среда</option></select>
+            </label>
+            <div class="vc-zoom">
+              <button class="chip chip-sq" type="button" id="ctl-zoom-out" aria-label="Отдалить">−</button>
+              <button class="chip chip-sq" type="button" id="ctl-zoom-in" aria-label="Приблизить">+</button>
+              <button class="chip" type="button" id="ctl-reset">Сброс вида</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="napravleniya">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2>Два направления завода</h2>
+        <p class="section-lead">Приём конструкторской документации и выпуск промышленного оборудования — в одном производственном контуре.</p>
+      </div>
+      <div class="dir-grid">
+        <article class="dir-block" data-reveal>
+          <p class="eyebrow mono">Направление А</p>
+          <h3>Механообработка и сборка по КД заказчика</h3>
+          <p>Детали, валы и сборочные узлы по чертежам: токарная и фрезерная обработка с ЧПУ, зуборезные и шлицевые операции, круглая и плоская шлифовка, термическая обработка и поверхностная закалка ТВЧ на оборудовании собственного выпуска.</p>
+          <ul class="ledger">
+            <li>Токарная обработка с ЧПУ</li><li>Фрезерная обработка с ЧПУ</li>
+            <li>Зуборезные операции</li><li>Шлицевые операции</li>
+            <li>Круглая шлифовка</li><li>Плоская шлифовка</li>
+            <li>Термообработка, закалка ТВЧ</li><li>Сборка узлов по спецификации</li>
+          </ul>
+          <a class="text-link" href="machining.html">Каталог операций и расчёт массы заготовки →</a>
+        </article>
+        <article class="dir-block" data-reveal>
+          <p class="eyebrow mono">Направление Б</p>
+          <h3>Разработка и выпуск оборудования ТВЧ, УЗ и электротермии</h3>
+          <p>Проектируем и производим ультразвуковое, электротермическое и высокочастотное промышленное оборудование. Исполнение и параметры согласуются по опросному листу и техническому заданию под задачи производства заказчика.</p>
+          <div class="fam-rows">
+            <div><strong>Ультразвуковое оборудование</strong><span>Очистка и обработка деталей в составе технологических линий.</span></div>
+            <div><strong>Электротермическое оборудование</strong><span>Электронагрев для термических процессов производства.</span></div>
+            <div><strong>Высокочастотное оборудование (ТВЧ)</strong><span>Индукционный нагрев под закалку, пайку и термообработку.</span></div>
+          </div>
+          <a class="text-link" href="equipment.html">Каталог и конфигуратор опросного листа →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint" id="cikl">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2>Производственный цикл</h2>
+        <p class="section-lead">Сквозной маршрут заказа: от приёма документации до отгрузки с сопроводительными документами.</p>
+      </div>
+      <ol class="cycle" data-reveal>
+        <li><span class="mono">01</span><strong>Приём и анализ КД</strong><em>Комплектность, нормоконтроль</em></li>
+        <li><span class="mono">02</span><strong>Техподготовка ПТО</strong><em>Маршрут и оснастка</em></li>
+        <li><span class="mono">03</span><strong>Механообработка и ТВЧ</strong><em>По техпроцессу</em></li>
+        <li><span class="mono">04</span><strong>Контроль ОТК</strong><em>По КД заказчика</em></li>
+        <li><span class="mono">05</span><strong>Упаковка и отгрузка</strong><em>Сопроводительные документы</em></li>
+      </ol>
+      <div class="cross-grid" data-reveal>
+        <a class="cross-card" href="machining.html"><strong>Механообработка по КД</strong><span>Каталог операций, чертежи, калькулятор массы</span><i>→</i></a>
+        <a class="cross-card" href="equipment.html"><strong>Оборудование ТВЧ и УЗ</strong><span>Серии установок и опросный лист</span><i>→</i></a>
+        <a class="cross-card" href="quality.html"><strong>Процесс и ОТК</strong><span>Этапы контроля и чек-лист готовности КД</span><i>→</i></a>
+        <a class="cross-card" href="contacts.html"><strong>Контакты и ПТО</strong><span>Адреса, реквизиты, форма заявки</span><i>→</i></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div><p class="foot-logo">РЕМЭНЕРГОМАШ</p><p class="foot-note">Механообработка по конструкторской документации и промышленное оборудование ТВЧ, УЗ, электротермии.</p></div>
+    <nav class="foot-nav" aria-label="Разделы в подвале">
+      <a href="index.html">О заводе</a><a href="machining.html">Механообработка</a><a href="equipment.html">Оборудование</a><a href="quality.html">Процесс и ОТК</a><a href="contacts.html">Контакты</a>
+    </nav>
+    <div><p class="foot-h mono">Связь</p><a class="foot-tel mono" href="tel:+73852529020">+7 (3852) 52-90-20</a><p class="foot-note">Офис и ПТО: ул. П. С. Кулагина, зд. 28, оф. 555<br>Производство: ул. П. С. Кулагина, 28/7А</p></div>
+    <div><p class="foot-h mono">Реквизиты</p><p class="foot-note">ООО «Ремэнергомаш»<br>ИНН 2224164175<br>г. Барнаул, Алтайский край</p></div>
+  </div>
+  <div class="wrap foot-disclaimer mono">Реквизиты и сведения носят справочный характер и подлежат финальной проверке владельцем перед публикацией. Материалы с грифом секретности через сайт не запрашиваются и не принимаются. Схемы и 3D-модель демонстрационные.</div>
+  <div class="wrap foot-bar mono"><span>© ООО «Ремэнергомаш» · Барнаул</span><span>Сайт не отправляет файлы на сервер</span></div>
+</footer>
+
+<div class="search-scrim" id="search-scrim" hidden>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Поиск по сайту">
+    <div class="search-head">
+      <svg width="16" height="16" viewBox="0 0 17 17" aria-hidden="true"><circle cx="7.2" cy="7.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="11.2" y1="11.2" x2="15.6" y2="15.6" stroke="currentColor" stroke-width="1.6"/></svg>
+      <input id="search-input" type="text" placeholder="Операции, оборудование, разделы, инструменты…" autocomplete="off">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="search-results" id="search-results"></ul>
+    <div class="search-foot mono">↑ ↓ — выбор · Enter — перейти · Ctrl+K — поиск</div>
+  </div>
+</div>
+
+<div class="scrim" id="kd-scrim" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="kd-title">
+    <div class="modal-head">
+      <div><h3 id="kd-title">Передать КД в ПТО</h3><p class="mono">Сформированное ТЗ и сопроводительный лист</p></div>
+      <button class="modal-x" type="button" id="kd-close" aria-label="Закрыть"><svg width="12" height="12" viewBox="0 0 12 12"><line x1="1" y1="1" x2="11" y2="11" stroke="currentColor" stroke-width="1.6"/><line x1="11" y1="1" x2="1" y2="11" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    </div>
+    <div class="modal-body">
+      <div class="tz-block">
+        <div class="tz-block-head"><h4>Сформированное ТЗ</h4><button class="link-btn" type="button" data-tz-clear>Очистить</button></div>
+        <div data-tz-list></div>
+      </div>
+      <div id="modal-form-root"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/tz-builder.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

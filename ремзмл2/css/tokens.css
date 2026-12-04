@@ -1,0 +1,68 @@
+/* ============================================================
+   REMENERGOMASH · design tokens
+   Тёплая архитектурная бумага + глубокий графит;
+   акценты: медь индуктора ТВЧ и чертёжная сталь.
+   ============================================================ */
+:root{
+  /* — палитра — */
+  --paper:#F2F0EB;          /* основной тёплый фон */
+  --paper-2:#FAF9F6;        /* светлые панели и карточки */
+  --paper-3:#E9E6DE;        /* заглублённые зоны на светлом */
+  --ink:#16191E;            /* глубокий графит: текст и тёмные ленты */
+  --ink-2:#232830;          /* графит-2: тёмные карточки */
+  --ink-soft:#3D434D;       /* вторичный текст на светлом */
+  --ink-fade:#68707C;       /* подписи, сноски */
+  --copper:#B86230;         /* медь индуктора ТВЧ — главный акцент */
+  --copper-2:#D4814A;       /* светлая медь: hover, подсветки */
+  --copper-deep:#8F4A22;    /* тёмная медь: текст на светлом фоне */
+  --steel:#1D4ED8;          /* чертёжный стальной синий */
+  --steel-soft:#3B66E0;     /* hover стали */
+  --ok:#2E7D32;             /* позитивный статус */
+  --err:#B3261E;            /* ошибка / предупреждение */
+
+  /* — линии — */
+  --line:#D8D3C8;           /* хрупкие линии на бумаге */
+  --line-strong:#B9B2A4;
+  --line-dark:#2C313B;      /* линии на графите */
+  --line-dark-2:#3A4150;
+
+  /* — типографика — */
+  --font-display:"Source Serif 4","Georgia","Times New Roman",serif;
+  --font-body:"Inter",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --font-mono:"JetBrains Mono","SFMono-Regular",Consolas,"Courier New",monospace;
+
+  /* шкала размеров заголовков */
+  --fs-h1:clamp(2.35rem,4.6vw,4.05rem);
+  --fs-h2:clamp(1.7rem,2.9vw,2.5rem);
+  --fs-h3:clamp(1.2rem,1.7vw,1.45rem);
+  --fs-lead:clamp(1.02rem,1.35vw,1.18rem);
+
+  /* — ритм — */
+  --gap-1:.5rem;  --gap-2:.85rem; --gap-3:1.25rem;
+  --gap-4:1.75rem; --gap-5:2.4rem; --gap-6:3.4rem;
+  --pad-section:clamp(3rem,6vw,5.2rem);
+  --w-container:1360px;
+  --radius:3px;
+  --radius-lg:6px;
+
+  /* — тени (едва заметные, без «мыла») — */
+  --shadow-1:0 1px 2px rgba(22,25,30,.06),0 2px 10px rgba(22,25,30,.05);
+  --shadow-2:0 6px 24px rgba(22,25,30,.12);
+  --shadow-pop:0 16px 48px rgba(22,25,30,.22);
+
+  /* — переходы — */
+  --ease-out:cubic-bezier(.22,.61,.36,1);
+  --ease-inout:cubic-bezier(.65,.05,.36,1);
+  --t-fast:.18s;
+  --t-med:.32s;
+
+  /* — слои — */
+  --z-header:60;
+  --z-drawer:80;
+  --z-modal:90;
+  --z-toast:100;
+
+  color-scheme:light; /* нативные select/inputs — всегда светлые, контраст задан явно */
+}
+/* тёмные зоны: нативные контролы внутри них рендерятся под графит */
+.theme-dark{color-scheme:dark;}
