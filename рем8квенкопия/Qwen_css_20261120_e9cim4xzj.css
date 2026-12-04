@@ -1,0 +1,76 @@
+/* FILE: css/base.css */
+/* Основа: тёплый архитектурный серый, графитовые полосы, медь и технический синий.
+   Нативные элементы форм принудительно светлые — исключаем белый текст на белом фоне. */
+:root{
+  color-scheme:light;
+  --paper:#F2F1ED; --paper-2:#E7E4DC; --surface:#FBFAF7; --surface-2:#F7F5F0;
+  --ink:#181B20; --muted:#6B6F76;
+  --line:#DCD8CE; --line-2:#C4BFB2;
+  --graphite:#181B20; --graphite-2:#22262D; --graphite-3:#2E333B; --graphite-4:#3A4048;
+  --on-dark:#F2F1ED; --on-dark-2:#B4AFA4; --on-dark-3:#9A958B;
+  --blue:#1F5C99; --blue-deep:#123B63; --blue-soft:#E4EBF3; --blue-lt:#7FB0DE;
+  --copper:#B4552B; --copper-lt:#D98A55; --copper-dk:#8A3F1E; --copper-soft:#F3E5DA;
+  --heat:#C4571F; --heat-soft:#F7E9DF; --uz:#0E7C86; --uz-soft:#E1F1F2;
+  --ok:#2E7D4F; --warn:#B7791F; --danger:#B3372E;
+  --sans:"Golos Text",-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --head-h:66px; --max:1320px; --gutter:34px; --r:2px;
+  --rule:2px solid var(--ink);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:auto;scroll-padding-top:calc(var(--head-h) + 26px);-webkit-text-size-adjust:100%;scrollbar-color:var(--line-2) var(--paper-2);scrollbar-width:thin}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font:400 15.5px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background-image:
+    radial-gradient(1200px 620px at 92% -12%, rgba(180,85,43,.10) 0%, rgba(180,85,43,0) 58%),
+    radial-gradient(1000px 560px at -14% 26%, rgba(31,92,153,.09) 0%, rgba(31,92,153,0) 56%),
+    linear-gradient(180deg,#F4F3EF 0%,#F2F1ED 40%,#EDEBE5 100%);
+  background-attachment:fixed;
+}
+body::after{content:"";position:fixed;inset:0;z-index:998;pointer-events:none;opacity:.028;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+::selection{background:var(--graphite);color:#F7F5F0}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:var(--paper-2)}
+::-webkit-scrollbar-thumb{background:var(--line-2);border:3px solid var(--paper-2);border-radius:0}
+::-webkit-scrollbar-thumb:hover{background:var(--graphite-3)}
+::-webkit-scrollbar-corner{background:var(--paper-2)}
+h1,h2,h3,h4{margin:0;color:var(--ink);font-weight:800;letter-spacing:-.03em;line-height:1.1;overflow-wrap:break-word}
+h1{font-size:clamp(33px,5vw,62px);line-height:1.02;letter-spacing:-.038em}
+h2{font-size:clamp(25px,3.3vw,42px);line-height:1.06;letter-spacing:-.034em}
+h3{font-size:clamp(18px,1.7vw,23px);font-weight:700;letter-spacing:-.022em;line-height:1.2}
+h4{font-size:16px;font-weight:700;letter-spacing:-.015em}
+p{margin:0 0 15px;max-width:68ch;overflow-wrap:break-word}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--blue-deep)}
+ul,ol{margin:0;padding:0;list-style:none}
+dl,dd,dt{margin:0}
+img,svg{max-width:100%;display:block}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+strong{font-weight:700}
+.mono{font-family:var(--mono);font-variant-ligatures:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.lead{font-size:clamp(16px,1.35vw,18.5px);line-height:1.6;color:var(--muted);max-width:62ch}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+main:focus{outline:none}
+[hidden]{display:none!important}
+.skip-link{position:absolute;left:18px;top:-70px;z-index:300;background:var(--graphite);color:#F7F5F0;padding:12px 18px;font-weight:600}
+.skip-link:focus{top:12px}
+[data-reveal]{opacity:1;transform:none}
+[data-reveal].in{opacity:1;transform:none}
+
+/* Нативные списки выбора: явные контрастные пары фон/текст */
+select{color:var(--ink);background-color:#FFFFFF}
+option{background-color:#FFFFFF;color:#181B20}
+option:checked,option:hover{background-color:#E4EBF3;color:#123B63}
+optgroup{background-color:#F2F1ED;color:#6B6F76;font-style:normal}
+input,textarea,select{color-scheme:light}
+input::placeholder,textarea::placeholder{color:#6B6F76;opacity:1}
+input[type="number"]{-moz-appearance:textfield}
+table{max-width:100%}
+th,td{overflow-wrap:break-word}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}

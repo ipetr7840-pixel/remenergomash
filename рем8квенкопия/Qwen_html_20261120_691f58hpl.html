@@ -1,0 +1,435 @@
+<!-- FILE: machining.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Механообработка по КД — Ремэнергомаш, Барнаул</title>
+<meta name="description" content="Токарная и фрезерная обработка с ЧПУ, зуборезные и шлицевые операции, круглая и плоская шлифовка, закалка ТВЧ. Расчёт массы заготовки и формирование ТЗ.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/700.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/scene.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="machining">
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html">РЕМЭНЕРГОМАШ</a>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <a href="index.html" data-nav="home">О заводе</a>
+      <a href="machining.html" data-nav="machining" class="is-active" aria-current="page">Механообработка</a>
+      <a href="equipment.html" data-nav="equipment">Оборудование</a>
+      <a href="quality.html" data-nav="quality">Процесс и ОТК</a>
+      <a href="contacts.html" data-nav="contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="search-open" type="button" aria-label="Поиск по сайту" title="Поиск (Ctrl+K)">
+        <svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true"><circle cx="7.2" cy="7.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="11.2" y1="11.2" x2="15.6" y2="15.6" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+      <button class="tz-chip" type="button" data-open-modal aria-label="Открыть сформированное ТЗ">ТЗ <span class="tz-count" id="tz-count">0</span></button>
+      <button class="btn btn-primary header-cta" type="button" data-open-modal>Передать КД</button>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="page-intro">
+    <div class="wrap page-head">
+      <h1>Механообработка по конструкторской документации</h1>
+      <p class="lead">Изготовление деталей, валов и сборочных узлов по чертежам заказчика. Состав операций, размеры и допуски определяются КД и согласуются с ПТО. Отмечайте нужные операции — они попадут в сквозное ТЗ.</p>
+      <div class="intro-facts">
+        <div><span>Приём КД</span><strong>STEP · DXF · DWG · PDF (ЕСКД)</strong></div>
+        <div><span>Партийность</span><strong>От опытных образцов до серии</strong></div>
+        <div><span>Размеры и допуски</span><strong>Только по чертежу заказчика</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap machining-layout">
+    <aside class="ops-aside">
+      <div class="ops-aside-in">
+        <p class="aside-title">Операции</p>
+        <nav class="ops-nav" aria-label="Перечень операций">
+          <a href="#op-turning" data-op-link="turning">Токарная с ЧПУ</a>
+          <a href="#op-milling" data-op-link="milling">Фрезерная с ЧПУ</a>
+          <a href="#op-gear" data-op-link="gear">Зуборезные</a>
+          <a href="#op-spline" data-op-link="spline">Шлицевые</a>
+          <a href="#op-heat" data-op-link="heat">Закалка ТВЧ</a>
+          <a href="#op-grinding" data-op-link="grinding">Шлифовка</a>
+          <a href="#calculator" data-op-link="calculator">Калькулятор массы</a>
+        </nav>
+        <div class="aside-note">
+          <p class="mono">Приём КД</p>
+          <p>STEP · DXF · DWG · PDF (ЕСКД)</p>
+          <button class="btn btn-primary btn-block" type="button" data-open-modal>Передать КД</button>
+        </div>
+      </div>
+    </aside>
+
+    <div class="ops-main">
+      <div class="ops-toolbar">
+        <div class="filter-chips" role="group" aria-label="Фильтр по операциям">
+          <button class="chip is-on" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="chip" type="button" data-filter="cut" aria-pressed="false">Точение и фрезерование</button>
+          <button class="chip" type="button" data-filter="teeth" aria-pressed="false">Зубья и шлицы</button>
+          <button class="chip" type="button" data-filter="heat" aria-pressed="false">Термообработка</button>
+          <button class="chip" type="button" data-filter="grind" aria-pressed="false">Шлифовка</button>
+        </div>
+        <p class="ops-count" id="ops-count"></p>
+      </div>
+
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+          <marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#181B20"/></marker>
+          <pattern id="ht" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#6B6F76" stroke-width="0.9"/></pattern>
+          <pattern id="htb" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" stroke="#1F5C99" stroke-width="1"/></pattern>
+        </defs>
+      </svg>
+
+      <article class="op-card" id="op-turning" data-cat="cut" data-op="turning">
+        <div class="op-head">
+          <div><h3>Токарная обработка с ЧПУ</h3><p>Тела вращения: наружные и внутренние поверхности, торцы, канавки, резьбы, посадочные места по чертежу заказчика.</p></div>
+          <div class="op-actions"><button class="btn btn-ghost" type="button" data-tz-add data-id="op-turning" data-kind="op" data-title="Токарная обработка с ЧПУ">Включить операцию в ТЗ</button><button class="acc-trigger" type="button" aria-expanded="false"><span class="acc-label">Спецификация</span><span class="acc-icon"></span></button></div>
+        </div>
+        <div class="acc-panel"><div class="acc-inner"><div class="acc-content">
+          <div class="acc-grid">
+            <div>
+              <table class="spec-table"><tbody>
+                <tr><th>Исходные данные</th><td>КД заказчика (ЕСКД)</td></tr>
+                <tr><th>Размеры и допуски</th><td>по КД</td></tr>
+                <tr><th>Материалы</th><td>по КД и согласованию ПТО</td></tr>
+                <tr><th>Партийность</th><td>опытные образцы — серия</td></tr>
+              </tbody></table>
+              <p class="spec-note">Последовательность операций согласует ПТО по чертежу. Стоимость и сроки на сайте не рассчитываются.</p>
+            </div>
+            <figure class="op-fig">
+              <svg viewBox="0 0 560 300" role="img" aria-label="Параметрическая схема ступенчатого вала со шпоночным пазом">
+                <rect x="8" y="8" width="544" height="284" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <line x1="48" y1="130" x2="480" y2="130" stroke="#1F5C99" stroke-dasharray="12 4 3 4"/>
+                <path d="M64,114 L67,111 H133 V104 H220 V108 H236 V114 H324 V108 H339 V98 H389 V111 H461 L464,114 V146 L461,149 H389 V162 H339 V152 H220 V156 H133 V149 H67 L64,146 Z" fill="#FFFFFF" stroke="#181B20" stroke-width="1.4"/>
+                <g stroke="#6B6F76" stroke-width="0.8"><line x1="64" y1="152" x2="64" y2="212"/><line x1="464" y1="152" x2="464" y2="212"/><line x1="133" y1="160" x2="133" y2="190"/><line x1="220" y1="160" x2="220" y2="190"/><line x1="339" y1="166" x2="339" y2="190"/><line x1="389" y1="166" x2="389" y2="190"/></g>
+                <g stroke="#6B6F76"><line x1="64" y1="186" x2="133" y2="186" marker-start="url(#ar)" marker-end="url(#ar)"/><line x1="133" y1="186" x2="220" y2="186" marker-start="url(#ar)" marker-end="url(#ar)"/><line x1="220" y1="186" x2="339" y2="186" marker-start="url(#ar)" marker-end="url(#ar)"/><line x1="339" y1="186" x2="389" y2="186" marker-start="url(#ar)" marker-end="url(#ar)"/><line x1="389" y1="186" x2="464" y2="186" marker-start="url(#ar)" marker-end="url(#ar)"/><line x1="64" y1="208" x2="464" y2="208" marker-start="url(#ar)" marker-end="url(#ar)"/></g>
+                <g font-size="10" fill="#181B20" text-anchor="middle"><text x="98" y="182">L1</text><text x="176" y="182">L2</text><text x="279" y="182">L3</text><text x="364" y="182">L4</text><text x="426" y="182">L5</text><text x="264" y="204" font-weight="700">L — по КД</text></g>
+                <g stroke="#6B6F76"><line x1="92" y1="80" x2="98" y2="108" marker-end="url(#ar)"/><line x1="176" y1="66" x2="176" y2="101" marker-end="url(#ar)"/><line x1="312" y1="80" x2="306" y2="111" marker-end="url(#ar)"/><line x1="426" y1="80" x2="426" y2="108" marker-end="url(#ar)"/></g>
+                <g font-size="10" fill="#181B20" text-anchor="middle"><text x="92" y="76">Ød1</text><text x="176" y="62">Ød2</text><text x="312" y="76">ПАЗ — ПО КД</text><text x="426" y="76">Ød3</text></g>
+                <text x="64" y="232" font-size="9" fill="#6B6F76">Неуказанные элементы — по КД заказчика</text>
+                <rect x="8" y="248" width="544" height="44" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <text x="16" y="266" font-size="10" font-weight="700" fill="#181B20">СХЕМА · ВАЛ</text><text x="16" y="282" font-size="8" fill="#6B6F76">Параметрическая</text>
+                <text x="200" y="266" font-size="10" fill="#181B20">Вал ступенчатый · шпоночный паз</text><text x="200" y="282" font-size="8" fill="#6B6F76">Материал — по КД</text>
+                <text x="470" y="266" font-size="9" fill="#181B20">Без масштаба</text><text x="470" y="282" font-size="8" fill="#6B6F76">Лист 1</text>
+              </svg>
+              <figcaption>Схема параметрическая: значения назначает КД.</figcaption>
+            </figure>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="op-card" id="op-milling" data-cat="cut" data-op="milling">
+        <div class="op-head">
+          <div><h3>Фрезерная обработка с ЧПУ</h3><p>Плоскости, пазы, уступы, карманы и контурные поверхности корпусных и призматических деталей.</p></div>
+          <div class="op-actions"><button class="btn btn-ghost" type="button" data-tz-add data-id="op-milling" data-kind="op" data-title="Фрезерная обработка с ЧПУ">Включить операцию в ТЗ</button><button class="acc-trigger" type="button" aria-expanded="false"><span class="acc-label">Спецификация</span><span class="acc-icon"></span></button></div>
+        </div>
+        <div class="acc-panel"><div class="acc-inner"><div class="acc-content">
+          <div class="acc-grid">
+            <div>
+              <table class="spec-table"><tbody>
+                <tr><th>Базирование</th><td>по КД и техпроцессу</td></tr>
+                <tr><th>Плоскости и карманы</th><td>по КД</td></tr>
+                <tr><th>Крепёжные отверстия</th><td>по КД</td></tr>
+                <tr><th>Контроль</th><td>межоперационный, по КД</td></tr>
+              </tbody></table>
+              <p class="spec-note">Для запуска нужен чертёж с базами и техническими требованиями.</p>
+            </div>
+            <figure class="op-fig">
+              <svg viewBox="0 0 560 300" role="img" aria-label="Схема корпусной детали с карманами и крепёжными отверстиями">
+                <rect x="8" y="8" width="544" height="284" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <rect x="90" y="60" width="240" height="160" fill="#FFFFFF" stroke="#181B20" stroke-width="1.4"/>
+                <rect x="130" y="95" width="160" height="90" fill="url(#ht)" stroke="#181B20" stroke-width="1.1"/>
+                <g fill="#FFFFFF" stroke="#181B20" stroke-width="1.2"><circle cx="112" cy="82" r="9"/><circle cx="308" cy="82" r="9"/><circle cx="112" cy="198" r="9"/><circle cx="308" cy="198" r="9"/></g>
+                <line x1="60" y1="140" x2="360" y2="140" stroke="#1F5C99" stroke-dasharray="12 4 3 4"/>
+                <line x1="210" y1="40" x2="210" y2="240" stroke="#1F5C99" stroke-dasharray="12 4 3 4"/>
+                <g stroke="#6B6F76"><line x1="90" y1="232" x2="330" y2="232" marker-start="url(#ar)" marker-end="url(#ar)"/><line x1="352" y1="60" x2="352" y2="220" marker-start="url(#ar)" marker-end="url(#ar)"/></g>
+                <text x="210" y="228" font-size="10" fill="#181B20" text-anchor="middle">A — по КД</text>
+                <text x="362" y="144" font-size="10" fill="#181B20">B — по КД</text>
+                <text x="392" y="90" font-size="9" fill="#181B20">КАРМАН — ПО КД</text><line x1="388" y1="94" x2="292" y2="120" stroke="#6B6F76" marker-end="url(#ar)"/>
+                <text x="392" y="180" font-size="9" fill="#181B20">ОТВЕРСТИЯ — ПО КД</text><line x1="388" y1="184" x2="316" y2="196" stroke="#6B6F76" marker-end="url(#ar)"/>
+                <rect x="8" y="248" width="544" height="44" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <text x="16" y="266" font-size="10" font-weight="700" fill="#181B20">СХЕМА · КОРПУС</text><text x="16" y="282" font-size="8" fill="#6B6F76">Параметрическая</text>
+                <text x="200" y="266" font-size="10" fill="#181B20">Плита с карманом и крепежом</text><text x="200" y="282" font-size="8" fill="#6B6F76">Фрезерование с ЧПУ</text>
+                <text x="470" y="266" font-size="9" fill="#181B20">Без масштаба</text><text x="470" y="282" font-size="8" fill="#6B6F76">Лист 1</text>
+              </svg>
+              <figcaption>Схема параметрическая: значения назначает КД.</figcaption>
+            </figure>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="op-card" id="op-gear" data-cat="teeth" data-op="gear">
+        <div class="op-head">
+          <div><h3>Зуборезные операции</h3><p>Нарезание зубчатых венцов по параметрам чертежа: модуль, число зубьев, профиль и посадки — из КД.</p></div>
+          <div class="op-actions"><button class="btn btn-ghost" type="button" data-tz-add data-id="op-gear" data-kind="op" data-title="Зуборезные операции">Включить операцию в ТЗ</button><button class="acc-trigger" type="button" aria-expanded="false"><span class="acc-label">Спецификация</span><span class="acc-icon"></span></button></div>
+        </div>
+        <div class="acc-panel"><div class="acc-inner"><div class="acc-content">
+          <div class="acc-grid">
+            <div>
+              <table class="spec-table"><tbody>
+                <tr><th>Профиль и модуль</th><td>по КД</td></tr>
+                <tr><th>Посадочное отверстие</th><td>по КД</td></tr>
+                <tr><th>Последующие операции</th><td>ТВЧ, шлифовка по маршруту</td></tr>
+                <tr><th>Контроль</th><td>по КД, межоперационный</td></tr>
+              </tbody></table>
+              <p class="spec-note">Для расчёта маршрута нужен чертёж с параметрами зацепления.</p>
+            </div>
+            <figure class="op-fig">
+              <svg viewBox="0 0 560 300" role="img" aria-label="Схема зубчатого колеса, параметры по КД">
+                <rect x="8" y="8" width="544" height="284" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <g transform="translate(280,140)">
+                  <circle r="71" fill="#FFFFFF" stroke="#181B20" stroke-width="1.2"/>
+                  <g fill="#FFFFFF" stroke="#181B20" stroke-width="1.2">
+                    <path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8"/><path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8" transform="rotate(30)"/><path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8" transform="rotate(60)"/><path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8" transform="rotate(90)"/><path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8" transform="rotate(120)"/><path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8" transform="rotate(150)"/><path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8" transform="rotate(180)"/><path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8" transform="rotate(210)"/><path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8" transform="rotate(240)"/><path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8" transform="rotate(270)"/><path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8" transform="rotate(300)"/><path d="M-4.5,-70.8 L-3.1,-85.7 L3.1,-85.7 L4.5,-70.8" transform="rotate(330)"/>
+                  </g>
+                  <circle r="79" fill="none" stroke="#1F5C99" stroke-width="0.9" stroke-dasharray="4 3" opacity="0.6"/>
+                  <path d="M13,-42.04 A44,44 0 1 1 -13,-42.04 L-13,-36 L13,-36 Z" fill="#FFFFFF" stroke="#181B20" stroke-width="1.3"/>
+                  <circle cx="40.66" cy="-40.66" r="9.5" fill="#FFFFFF" stroke="#181B20" stroke-width="1.1"/><circle cx="40.66" cy="40.66" r="9.5" fill="#FFFFFF" stroke="#181B20" stroke-width="1.1"/><circle cx="-40.66" cy="40.66" r="9.5" fill="#FFFFFF" stroke="#181B20" stroke-width="1.1"/><circle cx="-40.66" cy="-40.66" r="9.5" fill="#FFFFFF" stroke="#181B20" stroke-width="1.1"/>
+                  <line x1="-104" y1="0" x2="104" y2="0" stroke="#1F5C99" stroke-dasharray="12 4 3 4"/><line x1="0" y1="-104" x2="0" y2="104" stroke="#1F5C99" stroke-dasharray="12 4 3 4"/>
+                </g>
+                <text x="60" y="40" font-size="9.5" font-weight="700" fill="#181B20">ВЕНЕЦ: z, m — ПО КД</text>
+                <text x="420" y="60" font-size="9.5" fill="#181B20">ØD — ПО КД</text><line x1="416" y1="64" x2="316" y2="108" stroke="#6B6F76" marker-end="url(#ar)"/>
+                <text x="60" y="232" font-size="9" fill="#181B20">ОТВЕРСТИЯ — ПО КД</text><line x1="104" y1="226" x2="240" y2="182" stroke="#6B6F76" marker-end="url(#ar)"/>
+                <rect x="8" y="248" width="544" height="44" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <text x="16" y="266" font-size="10" font-weight="700" fill="#181B20">СХЕМА · КОЛЕСО</text><text x="16" y="282" font-size="8" fill="#6B6F76">Параметрическая</text>
+                <text x="200" y="266" font-size="10" fill="#181B20">Зубчатый венец · паз · отверстия</text><text x="200" y="282" font-size="8" fill="#6B6F76">Профили — по КД</text>
+                <text x="470" y="266" font-size="9" fill="#181B20">Без масштаба</text><text x="470" y="282" font-size="8" fill="#6B6F76">Лист 1</text>
+              </svg>
+              <figcaption>Схема параметрическая: значения назначает КД.</figcaption>
+            </figure>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="op-card" id="op-spline" data-cat="teeth" data-op="spline">
+        <div class="op-head">
+          <div><h3>Шлицевые операции</h3><p>Формирование шлицевых профилей на валах и втулках по КД; посадки и профиль согласуются ПТО.</p></div>
+          <div class="op-actions"><button class="btn btn-ghost" type="button" data-tz-add data-id="op-spline" data-kind="op" data-title="Шлицевые операции">Включить операцию в ТЗ</button><button class="acc-trigger" type="button" aria-expanded="false"><span class="acc-label">Спецификация</span><span class="acc-icon"></span></button></div>
+        </div>
+        <div class="acc-panel"><div class="acc-inner"><div class="acc-content">
+          <div class="acc-grid">
+            <div>
+              <table class="spec-table"><tbody>
+                <tr><th>Профиль шлицев</th><td>по КД</td></tr>
+                <tr><th>Посадки</th><td>по КД</td></tr>
+                <tr><th>Термообработка</th><td>по маршруту</td></tr>
+                <tr><th>Контроль</th><td>по КД</td></tr>
+              </tbody></table>
+              <p class="spec-note">Укажите в КД профиль, число шлицев и посадки сопрягаемой детали.</p>
+            </div>
+            <figure class="op-fig">
+              <svg viewBox="0 0 560 300" role="img" aria-label="Схема шлицевого профиля, параметры по КД">
+                <rect x="8" y="8" width="544" height="284" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <g transform="translate(280,140)">
+                  <circle r="46" fill="#FFFFFF" stroke="#181B20" stroke-width="1.2"/>
+                  <g fill="#FFFFFF" stroke="#181B20" stroke-width="1.2">
+                    <path d="M-9,-44 L-9,-62 L9,-62 L9,-44"/><path d="M-9,-44 L-9,-62 L9,-62 L9,-44" transform="rotate(45)"/><path d="M-9,-44 L-9,-62 L9,-62 L9,-44" transform="rotate(90)"/><path d="M-9,-44 L-9,-62 L9,-62 L9,-44" transform="rotate(135)"/><path d="M-9,-44 L-9,-62 L9,-62 L9,-44" transform="rotate(180)"/><path d="M-9,-44 L-9,-62 L9,-62 L9,-44" transform="rotate(225)"/><path d="M-9,-44 L-9,-62 L9,-62 L9,-44" transform="rotate(270)"/><path d="M-9,-44 L-9,-62 L9,-62 L9,-44" transform="rotate(315)"/>
+                  </g>
+                  <circle r="62" fill="none" stroke="#6B6F76" stroke-width="0.9" stroke-dasharray="4 3"/>
+                  <line x1="-84" y1="0" x2="84" y2="0" stroke="#1F5C99" stroke-dasharray="12 4 3 4"/><line x1="0" y1="-84" x2="0" y2="84" stroke="#1F5C99" stroke-dasharray="12 4 3 4"/>
+                </g>
+                <text x="280" y="46" font-size="9.5" fill="#181B20" text-anchor="middle">ШЛИЦЫ — ПО КД</text><line x1="280" y1="50" x2="280" y2="74" stroke="#6B6F76" marker-end="url(#ar)"/>
+                <text x="420" y="140" font-size="9.5" fill="#181B20">Ø — ПО КД</text><line x1="416" y1="136" x2="330" y2="136" stroke="#6B6F76" marker-end="url(#ar)"/>
+                <rect x="8" y="248" width="544" height="44" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <text x="16" y="266" font-size="10" font-weight="700" fill="#181B20">СХЕМА · ШЛИЦЫ</text><text x="16" y="282" font-size="8" fill="#6B6F76">Параметрическая</text>
+                <text x="200" y="266" font-size="10" fill="#181B20">Шлицевой профиль вала</text><text x="200" y="282" font-size="8" fill="#6B6F76">Посадки — по КД</text>
+                <text x="470" y="266" font-size="9" fill="#181B20">Без масштаба</text><text x="470" y="282" font-size="8" fill="#6B6F76">Лист 1</text>
+              </svg>
+              <figcaption>Схема параметрическая: значения назначает КД.</figcaption>
+            </figure>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="op-card" id="op-heat" data-cat="heat" data-op="heat">
+        <div class="op-head">
+          <div><h3>Закалка ТВЧ и термическая обработка</h3><p>Поверхностное упрочнение индукционным нагревом на оборудовании собственного выпуска; глубина слоя и твёрдость — из КД.</p></div>
+          <div class="op-actions"><button class="btn btn-ghost" type="button" data-tz-add data-id="op-heat" data-kind="op" data-title="Закалка ТВЧ и термическая обработка">Включить операцию в ТЗ</button><button class="acc-trigger" type="button" aria-expanded="false"><span class="acc-label">Спецификация</span><span class="acc-icon"></span></button></div>
+        </div>
+        <div class="acc-panel"><div class="acc-inner"><div class="acc-content">
+          <div class="acc-grid">
+            <div>
+              <table class="spec-table"><tbody>
+                <tr><th>Метод</th><td>индукционный нагрев ТВЧ</td></tr>
+                <tr><th>Глубина слоя</th><td>по КД</td></tr>
+                <tr><th>Твёрдость</th><td>по КД</td></tr>
+                <tr><th>Оснастка</th><td>индуктор под деталь</td></tr>
+              </tbody></table>
+              <p class="spec-note">Индуктор проектируется под деталь; режимы согласуются по техпроцессу.</p>
+            </div>
+            <figure class="op-fig">
+              <svg viewBox="0 0 560 300" role="img" aria-label="Схема индукционной закалки: индуктор и закалённый слой">
+                <rect x="8" y="8" width="544" height="284" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <line x1="100" y1="140" x2="440" y2="140" stroke="#1F5C99" stroke-dasharray="12 4 3 4"/>
+                <rect x="120" y="108" width="300" height="64" fill="#FFFFFF" stroke="#181B20" stroke-width="1.4"/>
+                <rect x="120" y="108" width="300" height="10" fill="url(#htb)"/><rect x="120" y="162" width="300" height="10" fill="url(#htb)"/>
+                <line x1="120" y1="118" x2="420" y2="118" stroke="#1F5C99"/><line x1="120" y1="162" x2="420" y2="162" stroke="#1F5C99"/>
+                <path d="M245,108 V80 H335 V108 M245,172 V200 H335 V172" fill="none" stroke="#B4552B" stroke-width="1.6"/>
+                <g stroke="#B4552B" stroke-width="1.4"><line x1="265" y1="84" x2="265" y2="104"/><line x1="290" y1="84" x2="290" y2="104"/><line x1="315" y1="84" x2="315" y2="104"/><line x1="265" y1="176" x2="265" y2="196"/><line x1="290" y1="176" x2="290" y2="196"/><line x1="315" y1="176" x2="315" y2="196"/></g>
+                <rect x="60" y="34" width="80" height="34" fill="#FFFFFF" stroke="#181B20" stroke-width="1.3"/><text x="100" y="55" font-size="8.5" fill="#181B20" text-anchor="middle">ГЕНЕРАТОР</text>
+                <path d="M140,51 H200 V80 H245" fill="none" stroke="#6B6F76" stroke-width="1.2"/>
+                <text x="290" y="224" font-size="9.5" fill="#181B20" text-anchor="middle">ИНДУКТОР — ПОД ДЕТАЛЬ</text><line x1="290" y1="218" x2="290" y2="203" stroke="#6B6F76" marker-end="url(#ar)"/>
+                <text x="120" y="240" font-size="9" fill="#181B20">ЗАКАЛЁННЫЙ СЛОЙ — ГЛУБИНА ПО КД</text><line x1="200" y1="234" x2="182" y2="170" stroke="#6B6F76" marker-end="url(#ar)"/>
+                <rect x="8" y="248" width="544" height="44" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <text x="16" y="266" font-size="10" font-weight="700" fill="#181B20">СХЕМА · ТВЧ</text><text x="16" y="282" font-size="8" fill="#6B6F76">Параметрическая</text>
+                <text x="200" y="266" font-size="10" fill="#181B20">Индукционный нагрев · слой по КД</text><text x="200" y="282" font-size="8" fill="#6B6F76">Оборудование собственного выпуска</text>
+                <text x="470" y="266" font-size="9" fill="#181B20">Без масштаба</text><text x="470" y="282" font-size="8" fill="#6B6F76">Лист 1</text>
+              </svg>
+              <figcaption>Схема параметрическая: значения назначает КД.</figcaption>
+            </figure>
+          </div>
+        </div></div></div>
+      </article>
+
+      <article class="op-card" id="op-grinding" data-cat="grind" data-op="grinding">
+        <div class="op-head">
+          <div><h3>Круглая и плоская шлифовка</h3><p>Финишная обработка поверхностей вращения и базовых плоскостей после точения и термообработки.</p></div>
+          <div class="op-actions"><button class="btn btn-ghost" type="button" data-tz-add data-id="op-grinding" data-kind="op" data-title="Круглая и плоская шлифовка">Включить операцию в ТЗ</button><button class="acc-trigger" type="button" aria-expanded="false"><span class="acc-label">Спецификация</span><span class="acc-icon"></span></button></div>
+        </div>
+        <div class="acc-panel"><div class="acc-inner"><div class="acc-content">
+          <div class="acc-grid">
+            <div>
+              <table class="spec-table"><tbody>
+                <tr><th>Круглая шлифовка</th><td>поверхности вращения</td></tr>
+                <tr><th>Плоская шлифовка</th><td>базовые плоскости</td></tr>
+                <tr><th>Шероховатость</th><td>по КД</td></tr>
+                <tr><th>Маршрут</th><td>после ТВЧ — по техпроцессу</td></tr>
+              </tbody></table>
+              <p class="spec-note">Припуски и шероховатость назначаются КД и техпроцессом.</p>
+            </div>
+            <figure class="op-fig">
+              <svg viewBox="0 0 560 300" role="img" aria-label="Схемы круглой и плоской шлифовки">
+                <rect x="8" y="8" width="544" height="284" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <circle cx="165" cy="112" r="48" fill="url(#ht)" stroke="#181B20" stroke-width="1.4"/><circle cx="165" cy="112" r="10" fill="#FFFFFF" stroke="#181B20" stroke-width="1.2"/>
+                <rect x="95" y="160" width="140" height="22" fill="#FFFFFF" stroke="#181B20" stroke-width="1.4"/>
+                <line x1="80" y1="171" x2="250" y2="171" stroke="#1F5C99" stroke-dasharray="12 4 3 4"/>
+                <path d="M215.2,83 A58,58 0 0 1 215.2,141" fill="none" stroke="#6B6F76" stroke-width="1.2" marker-end="url(#ar)"/>
+                <text x="165" y="42" font-size="9.5" fill="#181B20" text-anchor="middle">КРУГ</text><line x1="165" y1="46" x2="165" y2="60" stroke="#6B6F76" marker-end="url(#ar)"/>
+                <text x="165" y="212" font-size="9.5" fill="#181B20" text-anchor="middle">ДЕТАЛЬ</text><line x1="165" y1="206" x2="165" y2="186" stroke="#6B6F76" marker-end="url(#ar)"/>
+                <circle cx="430" cy="98" r="42" fill="url(#ht)" stroke="#181B20" stroke-width="1.4"/><circle cx="430" cy="98" r="9" fill="#FFFFFF" stroke="#181B20" stroke-width="1.2"/>
+                <rect x="360" y="140" width="150" height="16" fill="#FFFFFF" stroke="#181B20" stroke-width="1.4"/>
+                <rect x="345" y="156" width="180" height="18" fill="#FFFFFF" stroke="#181B20" stroke-width="1.4"/>
+                <path d="M475,72 A52,52 0 0 1 475,124" fill="none" stroke="#6B6F76" stroke-width="1.2" marker-end="url(#ar)"/>
+                <line x1="352" y1="192" x2="518" y2="192" stroke="#6B6F76" stroke-width="1.2" marker-end="url(#ar)"/>
+                <text x="435" y="208" font-size="8.5" fill="#6B6F76" text-anchor="middle">ПОДАЧА СТОЛА</text>
+                <text x="165" y="238" font-size="9.5" fill="#6B6F76" text-anchor="middle">Круглая шлифовка</text><text x="435" y="238" font-size="9.5" fill="#6B6F76" text-anchor="middle">Плоская шлифовка</text>
+                <rect x="8" y="248" width="544" height="44" fill="#FFFFFF" stroke="#DCD8CE"/>
+                <text x="16" y="266" font-size="10" font-weight="700" fill="#181B20">СХЕМА · ШЛИФОВКА</text><text x="16" y="282" font-size="8" fill="#6B6F76">Параметрическая</text>
+                <text x="200" y="266" font-size="10" fill="#181B20">Круглая · плоская</text><text x="200" y="282" font-size="8" fill="#6B6F76">Припуски — по техпроцессу</text>
+                <text x="470" y="266" font-size="9" fill="#181B20">Без масштаба</text><text x="470" y="282" font-size="8" fill="#6B6F76">Лист 1</text>
+              </svg>
+              <figcaption>Схема параметрическая: значения назначает КД.</figcaption>
+            </figure>
+          </div>
+        </div></div></div>
+      </article>
+
+      <section class="calc" id="calculator">
+        <div class="calc-head"><h2>Калькулятор массы заготовки</h2><span class="mono">Справочные плотности</span></div>
+        <p class="calc-note">Расчёт массы по габаритам в миллиметрах. Плотности справочные; фактическая масса зависит от материала поставки и припусков. Результат можно добавить в ТЗ.</p>
+        <form id="calc-form">
+          <div class="seg calc-shapes" role="group" aria-label="Форма заготовки">
+            <button class="seg-btn is-on" type="button" data-shape="round" aria-pressed="true">Круг / вал</button>
+            <button class="seg-btn" type="button" data-shape="tube" aria-pressed="false">Труба</button>
+            <button class="seg-btn" type="button" data-shape="hex" aria-pressed="false">Шестигранник</button>
+            <button class="seg-btn" type="button" data-shape="plate" aria-pressed="false">Плита</button>
+          </div>
+          <div class="calc-grid">
+            <div class="calc-fields">
+              <div class="calc-shape-fields" data-shape-fields="round">
+                <label class="field"><span>Диаметр, мм</span><input type="number" id="c-round-d" min="1" step="1" value="40" inputmode="decimal"></label>
+                <label class="field"><span>Длина, мм</span><input type="number" id="c-round-l" min="1" step="1" value="200" inputmode="decimal"></label>
+              </div>
+              <div class="calc-shape-fields" data-shape-fields="tube" hidden>
+                <label class="field"><span>Наружный диаметр, мм</span><input type="number" id="c-tube-D" min="1" step="1" value="60" inputmode="decimal"></label>
+                <label class="field"><span>Стенка, мм</span><input type="number" id="c-tube-t" min="0.5" step="0.5" value="5" inputmode="decimal"></label>
+                <label class="field"><span>Длина, мм</span><input type="number" id="c-tube-l" min="1" step="1" value="300" inputmode="decimal"></label>
+              </div>
+              <div class="calc-shape-fields" data-shape-fields="hex" hidden>
+                <label class="field"><span>Размер под ключ, мм</span><input type="number" id="c-hex-s" min="1" step="1" value="36" inputmode="decimal"></label>
+                <label class="field"><span>Длина, мм</span><input type="number" id="c-hex-l" min="1" step="1" value="150" inputmode="decimal"></label>
+              </div>
+              <div class="calc-shape-fields" data-shape-fields="plate" hidden>
+                <label class="field"><span>Длина, мм</span><input type="number" id="c-plate-a" min="1" step="1" value="200" inputmode="decimal"></label>
+                <label class="field"><span>Ширина, мм</span><input type="number" id="c-plate-b" min="1" step="1" value="100" inputmode="decimal"></label>
+                <label class="field"><span>Толщина, мм</span><input type="number" id="c-plate-h" min="1" step="1" value="20" inputmode="decimal"></label>
+              </div>
+              <div class="field-row">
+                <label class="field"><span>Материал</span><select id="c-alloy"></select></label>
+                <label class="field"><span>Количество, шт.</span><input type="number" id="c-qty" min="1" step="1" value="1" inputmode="numeric"></label>
+              </div>
+              <p class="error" id="calc-error" role="alert"></p>
+            </div>
+            <div class="calc-result" id="calc-result" aria-live="polite"></div>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" type="button" id="calc-add">Добавить заготовку в ТЗ</button>
+            <button class="btn btn-ghost" type="button" id="calc-reset">Сбросить</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div><p class="foot-logo">РЕМЭНЕРГОМАШ</p><p class="foot-note">Механообработка по конструкторской документации и промышленное оборудование ТВЧ, УЗ, электротермии.</p></div>
+    <nav class="foot-nav" aria-label="Разделы в подвале"><a href="index.html">О заводе</a><a href="machining.html">Механообработка</a><a href="equipment.html">Оборудование</a><a href="quality.html">Процесс и ОТК</a><a href="contacts.html">Контакты</a></nav>
+    <div><p class="foot-h">Связь</p><a class="foot-tel mono" href="tel:+73852529020">+7 (3852) 52-90-20</a><p class="foot-note">Офис и ПТО: ул. П. С. Кулагина, зд. 28, оф. 555<br>Производство: ул. П. С. Кулагина, 28/7А</p></div>
+    <div><p class="foot-h">Реквизиты</p><p class="foot-note">ООО «Ремэнергомаш»<br>ИНН 2224164175<br>г. Барнаул, Алтайский край</p></div>
+  </div>
+  <div class="wrap foot-disclaimer">Реквизиты и сведения носят справочный характер и подлежат финальной проверке владельцем перед публикацией. Материалы с грифом секретности через сайт не запрашиваются и не принимаются. Схемы и 3D-модель демонстрационные.</div>
+  <div class="wrap foot-bar"><span>© ООО «Ремэнергомаш» · Барнаул</span><span>Сайт не отправляет файлы на сервер</span></div>
+</footer>
+
+<div class="search-scrim" id="search-scrim" hidden>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Поиск по сайту">
+    <div class="search-head">
+      <svg width="16" height="16" viewBox="0 0 17 17" aria-hidden="true"><circle cx="7.2" cy="7.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="11.2" y1="11.2" x2="15.6" y2="15.6" stroke="currentColor" stroke-width="1.6"/></svg>
+      <input id="search-input" type="text" placeholder="Операции, оборудование, разделы, инструменты…" autocomplete="off">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="search-results" id="search-results"></ul>
+    <div class="search-foot">↑ ↓ — выбор · Enter — перейти · Ctrl+K — поиск</div>
+  </div>
+</div>
+
+<div class="scrim" id="kd-scrim" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="kd-title">
+    <div class="modal-head">
+      <div><h3 id="kd-title">Передать КД в ПТО</h3><p>Сформированное ТЗ и сопроводительный лист</p></div>
+      <button class="modal-x" type="button" id="kd-close" aria-label="Закрыть"><svg width="12" height="12" viewBox="0 0 12 12"><line x1="1" y1="1" x2="11" y2="11" stroke="currentColor" stroke-width="1.6"/><line x1="11" y1="1" x2="1" y2="11" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    </div>
+    <div class="modal-body">
+      <div class="tz-block"><div class="tz-block-head"><h4>Сформированное ТЗ</h4><button class="link-btn" type="button" data-tz-clear>Очистить</button></div><div data-tz-list></div></div>
+      <div id="modal-form-root"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/tz-builder.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

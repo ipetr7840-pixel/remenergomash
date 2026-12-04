@@ -1,0 +1,162 @@
+<!-- FILE: quality.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Процесс и ОТК — Ремэнергомаш, Барнаул</title>
+<meta name="description" content="Входной, межоперационный и приёмочный контроль, чек-лист готовности чертежей перед отправкой в ПТО, регламент работы с ответственными заказами.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/golos-text@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/700.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/scene.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="quality">
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="index.html">РЕМЭНЕРГОМАШ</a>
+    <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+      <a href="index.html" data-nav="home">О заводе</a>
+      <a href="machining.html" data-nav="machining">Механообработка</a>
+      <a href="equipment.html" data-nav="equipment">Оборудование</a>
+      <a href="quality.html" data-nav="quality" class="is-active" aria-current="page">Процесс и ОТК</a>
+      <a href="contacts.html" data-nav="contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="search-open" type="button" aria-label="Поиск по сайту" title="Поиск (Ctrl+K)">
+        <svg width="17" height="17" viewBox="0 0 17 17" aria-hidden="true"><circle cx="7.2" cy="7.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="11.2" y1="11.2" x2="15.6" y2="15.6" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+      <button class="tz-chip" type="button" data-open-modal aria-label="Открыть сформированное ТЗ">ТЗ <span class="tz-count" id="tz-count">0</span></button>
+      <button class="btn btn-primary header-cta" type="button" data-open-modal>Передать КД</button>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="page-intro">
+    <div class="wrap page-head">
+      <h1>Процесс и ОТК</h1>
+      <p class="lead">Маршрут заказа от приёма КД до отгрузки. Контроль — по чертежу и согласованной документации. Перечень контрольных точек не подтверждает наличие сертификатов или аккредитаций.</p>
+      <div class="intro-facts">
+        <div><span>Контроль</span><strong>Входной · межоперационный · приёмочный</strong></div>
+        <div><span>Форматы КД</span><strong>STEP · DXF · DWG · PDF (ЕСКД)</strong></div>
+        <div><span>Ограничение</span><strong>Только открытая часть документации</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="qc-grid" data-reveal>
+      <article class="qc-card"><span class="qc-index mono">К-01</span><h3>Входной контроль</h3><p>Проверка поступившего металла и заготовок: марка, состояние поставки, сертификаты на материал до запуска в работу.</p><p class="qc-fix">Фиксация: сертификаты на металл</p></article>
+      <article class="qc-card"><span class="qc-index mono">К-02</span><h3>Межоперационный контроль</h3><p>Контроль размеров и переходов по маршрутной технологии на каждой операции, включая термообработку и шлифовку.</p><p class="qc-fix">Фиксация: отметки в маршрутной карте</p></article>
+      <article class="qc-card"><span class="qc-index mono">К-03</span><h3>Приёмочный контроль ОТК</h3><p>Приёмка готовых деталей и узлов по КД заказчика с оформлением сопроводительной документации.</p><p class="qc-fix">Фиксация: приёмочные документы ОТК</p></article>
+    </div>
+
+    <div class="quality-grid">
+      <section class="checklist" id="checklist" data-reveal>
+        <div class="calc-head"><h2>Чек-лист готовности КД</h2><span class="mono" id="chk-count">0 / 8</span></div>
+        <p class="calc-note">Отметьте, что подготовлено перед отправкой в ПТО. Отметки сохраняются в браузере и попадают в ТЗ как отметка о готовности.</p>
+        <div class="chk-bar" aria-hidden="true"><span id="chk-bar"></span></div>
+        <form id="chk-form">
+          <label class="check"><input type="checkbox" name="chk" value="STEP-модель актуальной ревизии"><span>STEP-модель актуальной ревизии</span></label>
+          <label class="check"><input type="checkbox" name="chk" value="Чертежи PDF по ЕСКД"><span>Чертежи PDF по ЕСКД</span></label>
+          <label class="check"><input type="checkbox" name="chk" value="Контуры DXF / DWG для резки и программирования"><span>Контуры DXF / DWG для резки и программирования</span></label>
+          <label class="check"><input type="checkbox" name="chk" value="Указаны материал и допустимые замены"><span>Указаны материал и допустимые замены</span></label>
+          <label class="check"><input type="checkbox" name="chk" value="Проставлены допуски и посадки"><span>Проставлены допуски и посадки</span></label>
+          <label class="check"><input type="checkbox" name="chk" value="Указана шероховатость поверхностей"><span>Указана шероховатость поверхностей</span></label>
+          <label class="check"><input type="checkbox" name="chk" value="Технические требования, покрытия, термообработка"><span>Технические требования, покрытия, термообработка</span></label>
+          <label class="check"><input type="checkbox" name="chk" value="Количество, серийность и срок поставки"><span>Количество, серийность и срок поставки</span></label>
+        </form>
+        <p class="chk-status" id="chk-status" role="status"></p>
+        <div class="btn-row">
+          <button class="btn btn-primary" type="button" id="chk-add">Добавить отметку в ТЗ</button>
+          <button class="btn btn-ghost" type="button" id="chk-reset">Сбросить</button>
+        </div>
+      </section>
+
+      <section class="table-card" data-reveal>
+        <h3>Требования к принимаемой КД</h3>
+        <table class="doc-table"><tbody>
+          <tr><th scope="row">3D-модели</th><td>STEP — нейтральный формат обмена</td></tr>
+          <tr><th scope="row">Чертежи</th><td>DXF, DWG, PDF — оформление по ЕСКД</td></tr>
+          <tr><th scope="row">Состав</th><td>Сборочные чертежи, спецификации, технические требования</td></tr>
+          <tr><th scope="row">Комплектность</th><td>Уточняется ПТО при приёме заявки</td></tr>
+          <tr><th scope="row">Ограничение</th><td>Только открытая часть КД; материалы с грифом секретности через сайт не принимаются</td></tr>
+        </tbody></table>
+      </section>
+    </div>
+  </div>
+
+  <section class="reglament" data-reveal>
+    <div class="wrap">
+      <h2>Регламент работы с ответственными заказами</h2>
+      <ol class="steps-list">
+        <li><strong>Заявка и открытая часть КД.</strong> Передача через форму ПТО или по телефону; состав документации согласуется заранее.</li>
+        <li><strong>Проработка ПТО.</strong> Нормоконтроль комплектности, технологичность, маршрут изготовления и оснастка.</li>
+        <li><strong>Согласование.</strong> Сроки, стоимость, партийность; при необходимости — соглашение о конфиденциальности.</li>
+        <li><strong>Изготовление и контроль.</strong> Межоперационный контроль и приёмка ОТК по КД.</li>
+        <li><strong>Отгрузка.</strong> Упаковка и сопроводительные документы по результатам контроля.</li>
+      </ol>
+      <div class="opk-note">
+        <span class="opk-title">Ответственные заказы · ОПК</span>
+        <p>Предприятие работает с ответственными промышленными заказами, в том числе со сферой ОПК. Обмен сведениями через сайт ведётся только по открытой части КД; закрытая информация не запрашивается и не передаётся.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div><p class="foot-logo">РЕМЭНЕРГОМАШ</p><p class="foot-note">Механообработка по конструкторской документации и промышленное оборудование ТВЧ, УЗ, электротермии.</p></div>
+    <nav class="foot-nav" aria-label="Разделы в подвале"><a href="index.html">О заводе</a><a href="machining.html">Механообработка</a><a href="equipment.html">Оборудование</a><a href="quality.html">Процесс и ОТК</a><a href="contacts.html">Контакты</a></nav>
+    <div><p class="foot-h">Связь</p><a class="foot-tel mono" href="tel:+73852529020">+7 (3852) 52-90-20</a><p class="foot-note">Офис и ПТО: ул. П. С. Кулагина, зд. 28, оф. 555<br>Производство: ул. П. С. Кулагина, 28/7А</p></div>
+    <div><p class="foot-h">Реквизиты</p><p class="foot-note">ООО «Ремэнергомаш»<br>ИНН 2224164175<br>г. Барнаул, Алтайский край</p></div>
+  </div>
+  <div class="wrap foot-disclaimer">Реквизиты и сведения носят справочный характер и подлежат финальной проверке владельцем перед публикацией. Материалы с грифом секретности через сайт не запрашиваются и не принимаются. Схемы и 3D-модель демонстрационные.</div>
+  <div class="wrap foot-bar"><span>© ООО «Ремэнергомаш» · Барнаул</span><span>Сайт не отправляет файлы на сервер</span></div>
+</footer>
+
+<div class="search-scrim" id="search-scrim" hidden>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="Поиск по сайту">
+    <div class="search-head">
+      <svg width="16" height="16" viewBox="0 0 17 17" aria-hidden="true"><circle cx="7.2" cy="7.2" r="5.4" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="11.2" y1="11.2" x2="15.6" y2="15.6" stroke="currentColor" stroke-width="1.6"/></svg>
+      <input id="search-input" type="text" placeholder="Операции, оборудование, разделы, инструменты…" autocomplete="off">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="search-results" id="search-results"></ul>
+    <div class="search-foot">↑ ↓ — выбор · Enter — перейти · Ctrl+K — поиск</div>
+  </div>
+</div>
+
+<div class="scrim" id="kd-scrim" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="kd-title">
+    <div class="modal-head">
+      <div><h3 id="kd-title">Передать КД в ПТО</h3><p>Сформированное ТЗ и сопроводительный лист</p></div>
+      <button class="modal-x" type="button" id="kd-close" aria-label="Закрыть"><svg width="12" height="12" viewBox="0 0 12 12"><line x1="1" y1="1" x2="11" y2="11" stroke="currentColor" stroke-width="1.6"/><line x1="11" y1="1" x2="1" y2="11" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    </div>
+    <div class="modal-body">
+      <div class="tz-block"><div class="tz-block-head"><h4>Сформированное ТЗ</h4><button class="link-btn" type="button" data-tz-clear>Очистить</button></div><div data-tz-list></div></div>
+      <div id="modal-form-root"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/tz-builder.js"></script>
+<script src="js/tools.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

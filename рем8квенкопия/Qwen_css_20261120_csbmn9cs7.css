@@ -1,0 +1,42 @@
+/* FILE: css/print.css */
+/* Печатный бланк-спецификация заказа: А4, только инженерный документ. */
+#print-root{display:none}
+
+@media print{
+  @page{size:A4 portrait;margin:14mm 14mm 16mm}
+  html,body{background:#FFFFFF!important;color:#000000!important;font-size:10.5pt;line-height:1.4}
+  body{background-image:none!important;overflow:visible!important}
+  body::after{display:none!important;content:none!important}
+  body>*:not(#print-root){display:none!important}
+  #print-root{display:block!important;color:#000}
+  .ps{font-family:"Golos Text",Arial,Helvetica,sans-serif;color:#000}
+  .ps-head{display:table;width:100%;border-bottom:2pt solid #000;padding-bottom:6pt;margin-bottom:10pt}
+  .ps-head>div{display:table-cell;vertical-align:top}
+  .ps-brand{width:38%;font-weight:800;font-size:15pt;letter-spacing:.1em}
+  .ps-brand span{display:block;font-weight:400;font-size:8pt;letter-spacing:0;margin-top:4pt;color:#333}
+  .ps-req{width:37%;font-size:8pt;line-height:1.45;padding-right:8pt}
+  .ps-doc{width:25%;text-align:right;font-size:8.5pt;line-height:1.5}
+  .ps-doc b{display:block;font-size:10pt}
+  h1.ps-title{font-size:14pt;font-weight:800;margin:0 0 3pt;letter-spacing:-.01em;line-height:1.2}
+  .ps-sub{font-size:8.5pt;color:#333;margin:0 0 10pt}
+  h2.ps-h{font-size:10.5pt;font-weight:800;margin:12pt 0 5pt;padding-bottom:2pt;border-bottom:.6pt solid #000;text-transform:none}
+  table.ps-t{width:100%;border-collapse:collapse;font-size:9pt;page-break-inside:auto}
+  table.ps-t th,table.ps-t td{border:.5pt solid #666;padding:4pt 5pt;text-align:left;vertical-align:top;word-wrap:break-word}
+  table.ps-t thead th{background:#EFEFEF!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-weight:700;font-size:8.5pt}
+  table.ps-t tr{page-break-inside:avoid}
+  table.ps-t td.n{width:8%;text-align:center;font-family:"JetBrains Mono",monospace}
+  table.ps-t td.num{font-family:"JetBrains Mono",monospace;white-space:nowrap;text-align:right}
+  .ps-kv{width:100%;border-collapse:collapse;font-size:9.5pt}
+  .ps-kv th{width:32%;text-align:left;font-weight:700;padding:3pt 6pt 3pt 0;vertical-align:top;border-bottom:.4pt solid #BBB}
+  .ps-kv td{padding:3pt 0;border-bottom:.4pt solid #BBB;vertical-align:top}
+  .ps-task{font-size:9.5pt;border:.5pt solid #666;padding:6pt;min-height:36pt;white-space:pre-wrap}
+  .ps-empty{font-size:9pt;color:#444;margin:4pt 0}
+  .ps-sign{display:table;width:100%;margin-top:14pt;page-break-inside:avoid}
+  .ps-sign>div{display:table-cell;width:50%;vertical-align:top;padding-right:12pt}
+  .ps-sign>div:last-child{padding-right:0;padding-left:12pt}
+  .ps-sign .cap{font-size:8pt;color:#333;margin-bottom:16pt;font-weight:700}
+  .ps-line{border-bottom:.6pt solid #000;height:16pt;margin-bottom:3pt}
+  .ps-hint{font-size:7.5pt;color:#444}
+  .ps-foot{margin-top:12pt;padding-top:5pt;border-top:.6pt solid #000;font-size:7.5pt;line-height:1.45;color:#333}
+  .ps-mono{font-family:"JetBrains Mono",monospace}
+}
